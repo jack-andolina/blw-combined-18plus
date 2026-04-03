@@ -2,3 +2,4 @@ pandas
 pyreadstat
 psycopg2-binary
 python-dotenv
+rich

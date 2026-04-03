@@ -173,16 +173,18 @@ def find_variable_matches(description, db_connection, limit=5):
         return []
 
 
-def filter_matches(matches, max_dropoff=0.2, max_range=0.2):
+def filter_matches(matches, max_dropoff=0.2, max_range=0.2, min_score=0.5):
     """
-    Filter matches using two criteria to avoid showing low-quality suggestions:
-    1. Stop if drop between consecutive matches is too large (suggests clear winner)
-    2. Don't show matches too far from the top score (not competitive)
+    Filter matches using three criteria to avoid showing low-quality suggestions:
+    1. Minimum quality threshold: if best match is below min_score, return empty list
+    2. Stop if drop between consecutive matches is too large (suggests clear winner)
+    3. Don't show matches too far from the top score (not competitive)
     
     Args:
         matches: List of match dicts sorted by similarity_score (descending)
         max_dropoff: Maximum allowed drop between consecutive matches
         max_range: Maximum allowed difference from top score
+        min_score: Minimum similarity score for the top match (below this = no suggestions)
         
     Returns:
         list: Filtered list of matches
@@ -191,6 +193,11 @@ def filter_matches(matches, max_dropoff=0.2, max_range=0.2):
         return []
     
     top_score = matches[0]['similarity_score']
+    
+    # If the best match is below the minimum threshold, return no suggestions
+    if top_score < min_score:
+        return []
+    
     filtered = [matches[0]]  # Always keep the best match
     
     for i in range(1, len(matches)):
@@ -231,6 +238,8 @@ def enrich_column_map_with_matches(column_map, database_url):
         for column in column_map:
             column['suggested_matches'] = []
             column['matched_variable'] = None
+            column['new_variable'] = None
+            column['exclude'] = False
         return column_map
     
     try:
@@ -243,11 +252,14 @@ def enrich_column_map_with_matches(column_map, database_url):
             matches = find_variable_matches(description, conn, limit=5)
             
             # Filter matches to remove low-quality suggestions
-            filtered_matches = filter_matches(matches, max_dropoff=0.2, max_range=0.2)
+            # min_score=0.5: only show suggestions if best match is at least 0.5 similarity
+            filtered_matches = filter_matches(matches, max_dropoff=0.2, max_range=0.2, min_score=0.5)
             
             # Add to column
             column['suggested_matches'] = filtered_matches
             column['matched_variable'] = None
+            column['new_variable'] = None
+            column['exclude'] = False
             
             if filtered_matches:
                 best_score = filtered_matches[0]['similarity_score']
@@ -361,6 +373,8 @@ def main():
         for column in column_map:
             column['suggested_matches'] = []
             column['matched_variable'] = None
+            column['new_variable'] = None
+            column['exclude'] = False
     
     # Create the mapping structure
     create_mapping_structure(wave, population, args.datafile, column_map)

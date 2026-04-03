@@ -398,10 +398,103 @@ OK, so now that you appreciate all that, let's come back to this seemingly new q
 }
 ```
 
-I've truncated the suggested matches, so you can focus on the description of the column, which comes from the datafile. Read the description...You can tell this comes from some sort of battery, yes? Evidently, the question in this column comes from a battery in which "respondents assess the likelihood of events that could occur".
+I've truncated the suggested matches, so you can focus on the description of the column, which comes from the datafile. Read the description...You can tell this comes from some sort of battery, yes? Evidently, the question in this column comes from a battery in which "respondents assess the likelihood of events that could occur". So if this question has been asked before, that battery is definitely in the database.
 
-So before you decide this really is a new question, run the scripts that query the database to explore the batteries in the database that already exist. Is this battery already in the db? Or is this battery itslef new? If not, is this question already asked in the existing battery?
+So before you decide this really is a new question, run the scripts that query the database to explore the batteries in the database that already exist. Is this battery already in the db? Or is this battery itslef new? If not, is this question already asked in the existing battery? I suggest just browsing through all the batteries to investigate, using
 
-Anyway, the above illustrates how to use the scripts to investigate!
+```bash
+python scripts/list-batteries.py
+```
 
-## Edge case -- Recoding
+In this particular case, it turns out that this is both a new question _and_ it is a member of a _new battery_ that was introduced in wave 18.
+
+Given this, this question is definitely a new question, so you should pick a name for the question to go into the database, and put it into the new variable field. For instance:
+
+```json
+{
+  "column_name": "Q6a_44",
+  "description": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Disputes over the debt ceiling lead to a federal government shutdown in 2023.",
+  "suggested_matches": [
+    ...
+  ],
+  "matched_variable": null,
+  "new_variable": "likelihood_prior2024_ceiling_shutdown",
+  "exclude": false
+}
+```
+
+# Step 3: Create New Question Entries
+
+## Decision Flow for New Variables
+
+When you encounter a new question that needs to be added to the database, follow this logic:
+
+```
+                    ┌───────────────────────────────────────────┐
+                    │  You've identified a NEW_VARIABLE that   │
+                    │  needs to be added to the database       │
+                    └───────────────┬───────────────────────────┘
+                                    │
+                                    ▼
+                    ┌───────────────────────────────────────────┐
+                    │  Should this question be added to an      │
+                    │  existing battery?                        │
+                    └───────┬───────────────────┬───────────────┘
+                            │                   │
+                        YES │                   │ NO
+                            │                   │
+                            ▼                   ▼
+            ┌───────────────────────┐   ┌───────────────────────────┐
+            │  Create an entry in   │   │  Create an entry in       │
+            │  new_variables.json   │   │  new_batteries.json       │
+            │                       │   │                           │
+            │  Reference the        │   └───────────┬───────────────┘
+            │  existing battery     │               │
+            └───────────────────────┘               ▼
+                                            ┌───────────────────────────┐
+                                            │  Create an entry in       │
+                                            │  new_variables.json       │
+                                            │                           │
+                                            │  Reference the new        │
+                                            │  battery you just created │
+                                            └───────────────────────────┘
+```
+
+As you can see, a new question is always going to require a new question in `new_variables.json`. The question is whether it also requires an entry in `new_batteries.json`. This depends on whether the database has an existing battery to which the question should be added.
+
+If there is an existing battery to which the question should be added, you'll need to simply create an entry in the array in new_variables.json like this:
+
+```json
+{
+  "variable_name": "name_of_new_variable",
+  "question_text": "text of the question of the new variable",
+  "description": "text describing new variable",
+  "quirks": "notes about weird stuff about this question that data analysts should be mindful of.",
+  "battery_name": "name of battery already in database to which this variable should be added"
+}
+```
+
+Keep in mind that each battery in the database includes a "prefix" field for text that prefixes each question in the battery. So text that is repeated across all questions in the battery should NOT go in the "question_text" field for the variable!
+
+If instead you need a new battery, you'll need an entry in the `new_batteries.json` and an entry in `new_variables.json`. These entries should look like this:
+
+```json
+{
+  "battery_name": "name_of_new_battery",
+  "description": "text describing new battery",
+  "question_prefix": "text that prefixes all questions in battery",
+  "description_prefix": "text that prefixes all descriptions in battery"
+}
+```
+
+```json
+{
+  "variable_name": "name_of_new_variable",
+  "question_text": "text of the question of the new variable",
+  "description": "text describing new variable",
+  "quirks": "notes about weird stuff about this question that data analysts should be mindful of.",
+  "battery_name": "name of battery you assigned in your new entry in new_batteries.json"
+}
+```
+
+# Step 4:

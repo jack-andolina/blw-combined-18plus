@@ -497,4 +497,4 @@ If instead you need a new battery, you'll need an entry in the `new_batteries.js
 }
 ```
 
-# Step 4:
+# Step 4: Validate Column Map and Populate VVLs

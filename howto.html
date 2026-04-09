@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.26">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>howto</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="howto_files/libs/clipboard/clipboard.min.js"></script>
+<script src="howto_files/libs/quarto-html/quarto.js" type="module"></script>
+<script src="howto_files/libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="howto_files/libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="howto_files/libs/quarto-html/popper.min.js"></script>
+<script src="howto_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="howto_files/libs/quarto-html/anchor.min.js"></script>
+<link href="howto_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="howto_files/libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="howto_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="howto_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="howto_files/libs/bootstrap/bootstrap-36194f1458d0f0118d803494ee29806d.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent quarto-light">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+
+
+
+<section id="why" class="level1">
+<h1>Why?</h1>
+<p>Here’s one of the Bright Line Watch survey questions:</p>
+<blockquote class="blockquote">
+<p>How well does the following statement describe the United States as of today? Politicians who lose free and fair elections will concede defeat.</p>
+</blockquote>
+<p>Like many of BLW’s questions, this one is asked in multiple survey waves, to both samples of experts and samples of the general public. So we can compare responses to this question between experts and the general public, between members of the public who differ in any of a whole variety of characteristics like partisanship, and within these groups over time.</p>
+<p>Suppose we want to do that. More specifically, suppose we’d like to see how responses to this question before January of 2021 differ from those after January 2021, and we’d like to see whether those over-time differences vary by partisanship among members of the public. To do this, we’re going to need to get the data from the Bright Line Watch surveys that include this question. With this in mind, take a look at BLW’s data page here: https://brightlinewatch.org/survey-data-and-replication-material/. Notice that there is a separate datafile for each individual wave of the BLW surveys. In fact, for each wave there are in <strong>two</strong> datafiles – one from the expert survey and one from the survey of the general public. So, in order to examine how responses to that question change over time, we’re going to have to collect responses from multiple datafiles. This is of course do-able (the BLW PIs and RAs do it all the time to generate graphics for BLW’s reports!), but it’s difficult, especially for a person that doesn’t have extensive knowledge of the BLW surveys and how responses to all the survey questions are encoded in the raw data generated by each survey. To give you a sense of the problems you have to solve to merge the data across surveys, here’s a table showing the name of the variable in which responses to this question are stored in each datafile from waves 12 through 17:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">wave</th>
+<th style="text-align: left;">population</th>
+<th style="text-align: left;">variable name</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">12</td>
+<td style="text-align: left;">experts</td>
+<td style="text-align: left;">Q2.6_30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">12</td>
+<td style="text-align: left;">public</td>
+<td style="text-align: left;">statements_30</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">13</td>
+<td style="text-align: left;">experts</td>
+<td style="text-align: left;">Q2.6_30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">13</td>
+<td style="text-align: left;">public</td>
+<td style="text-align: left;">statements_30</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">14</td>
+<td style="text-align: left;">experts</td>
+<td style="text-align: left;">Q2.6_30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">14</td>
+<td style="text-align: left;">public</td>
+<td style="text-align: left;">statements_US_7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">15</td>
+<td style="text-align: left;">experts</td>
+<td style="text-align: left;">Q2.6_30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">15</td>
+<td style="text-align: left;">public</td>
+<td style="text-align: left;">statements_US_7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">16</td>
+<td style="text-align: left;">experts</td>
+<td style="text-align: left;">Q2.6_30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">16</td>
+<td style="text-align: left;">public</td>
+<td style="text-align: left;">statements_US_7</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">17</td>
+<td style="text-align: left;">experts</td>
+<td style="text-align: left;">Q2.6_30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">17</td>
+<td style="text-align: left;">public</td>
+<td style="text-align: left;">statements_US_7</td>
+</tr>
+</tbody>
+</table>
+<p>How would you go about figuring out the name of the variable in each separate datafile storing responses to the particular question you’re interested in? How would you go about making sure the responses are encoded in that variable in a way that is consistent from one wave to another and across populations? Again, all of that is do-able, but difficult.</p>
+<p>That is the problem the BLW Combined Database is trying to solve. It aims to provide a single source in which one can relatively easily identify and retrieve responses to <em>all</em> the survey question asked in <em>all</em> the BLW surveys. Moreover, it aims to allow users to access arbitrary subsets of the data, selecting responses from specific surveys, population samples and subsets of population samples.</p>
+<p>So far, we’ve populated the database with questions and responses from all the surveys fielded up through wave 17. You’re job is start adding the remaining waves, starting with wave 18.</p>
+</section>
+<section id="step-0-tools-and-code" class="level1">
+<h1>Step 0: Tools and code</h1>
+<p>You’ll need the following software:</p>
+<ol type="1">
+<li><a href="https://code.visualstudio.com/">VSCode</a></li>
+<li><a href="https://git-scm.com/">Git</a></li>
+<li><a href="https://www.python.org/">Python 3</a> (The latest stable version is fine, but anything at or more recent than 3.12 will work too.)</li>
+</ol>
+<p>Once you have these tools up and running on your machine, create a local clone this repo…</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> clone https://github.com/stuvjordan-uroc/blw-combined-18plus.git</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>…and open the clone (which will be in <code>blw-combined-18plus</code> folder) in VSCode.</p>
+<p>Once you’re inside the clone, do the following:</p>
+<p><strong>Get the .env</strong>: Get the <code>.env</code> file from Stu. Put it in the root of your clone. The scripts in the project will need it in order to access the database. <em>NEVER</em> share the .env with anyone, as it contains information that could be used to wreak havok and run up a huge bill.</p>
+<p><strong>Create a venv</strong>: Open a terminal and use it to create a Python virtual environment in your local clone:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> <span class="at">-m</span> venv .venv</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Activate the venv</strong>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="bu">source</span> .venv/bin/activate</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Install dependencies</strong>:</p>
+<p>Using the terminal in which the virtual environment is active:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="ex">pip</span> install <span class="at">-r</span> requirements.txt</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p><strong>Do not repeat!</strong></p>
+<p>Now that you’ve copied the <code>.env</code> and installed the dependences in your local virtual environment, all you’ll need to do is activate the virtual environment (<code>source .venv/bin/activate</code>) whenever you want to work in this repo.</p>
+</section>
+<section id="step-1-branch" class="level1">
+<h1>Step 1: Branch</h1>
+<p>This and all the following steps are what you should follow when you want to add a single wave-population to the database, such as the wave 23 public survey.</p>
+<p>There are two rules you should always follow when adding a given wave-population:</p>
+<ol type="1">
+<li>Never add a wave-population until ALL wave-populations from all earlier waves have been added to the database, with approval by Stu or Jack.</li>
+<li>For any given wave, always process and add the expert survey and get approval from Stu or Jack before moving on to the public survey.</li>
+<li>Isolate all of your work on any one wave-population in a new branch of the repo, named for the wave-population.</li>
+</ol>
+<p>So, when you first start work on a given population, create the branch. Name the branch <code>[population]-[wave]</code>, as in <code>experts-23</code>. For instance:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> switch <span class="at">-c</span> experts-23</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Once you’ve run this command, all changes you make going forward should only affect the branch you just created. But just to be sure, you can do…</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">git</span> status</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>…which will tell you what branch you’re working on before you change anything!</p>
+<section id="step-2-initialize" class="level3">
+<h3 class="anchored" data-anchor-id="step-2-initialize">Step 2: Initialize</h3>
+<p>Initialize the survey mapping files by running the initialization script (in the terminal <em>with virtual environement activated</em>!!!!), passing it the path to the raw datafile</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> scripts/initialize_survey_mapping.py raw-data/w18_experts.sav</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The script will get you started by scaffolding the files for the survey wave and population that you are working on. These files are written into the <code>mappings</code> directory, in a sub-directory named for the datafile’s wave and population. For instance, calling the script as in the line above caused the following files to be scaffolded in the <code>mappings/w18_experts</code> directory:</p>
+<pre><code>mappings
+  | -- w18_experts
+      | -- new_batteries.json
+      | -- new_battery_groups.json
+      | -- new_variables_values_labels.json
+      | -- new_variables.json
+      | -- survey.json</code></pre>
+</section>
+</section>
+<section id="step-2-map-the-columns" class="level1">
+<h1>Step 2: Map the Columns</h1>
+<p>Open the <code>survey.json</code> file created by the initialization script. You’ll see it contains a json object with a bunch of fields. The field that matters for this step is the <code>column_map</code> field. The column map field contains an array that holds one object for each column in the datafile. Here’s a truncated version of one of these objects, so you can clearly see the object’s fields:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb9"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="er">...</span><span class="fu">,</span></span>
+<span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="er">...</span><span class="fu">,</span></span>
+<span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[</span><span class="er">...</span><span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="er">...</span><span class="fu">,</span></span>
+<span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="er">...</span><span class="fu">,</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="er">...</span><span class="fu">,</span></span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>The <code>column_name</code> and <code>description</code> fields come straight from the datafile, and give the name of the column and a descriptive string that describes (sometimes usefully, sometimes not so much) the data stored in that column.</p>
+<p>The <code>suggested_matches</code>, <code>matched_variable</code>, <code>new_variable</code>, and <code>exclude</code> fields are the key fields you will work with in this step. For each column in the database, you must map that column to one of the following mutually-exlusive states:</p>
+<ul>
+<li><strong>EXCLUDED</strong>: The column holds data or responses to a question that we do not want added to the database.</li>
+<li><strong>MATCHED_VARIABLE</strong>: The column holds responses to a question that was included in a wave-population that has already been processed and added to the database.</li>
+<li><strong>NEW_VARIABLE</strong>: The column holds responses to a question that is new to the survey in the wave-population you are processing.</li>
+</ul>
+<section id="excluded" class="level2">
+<h2 class="anchored" data-anchor-id="excluded">EXCLUDED</h2>
+<p>There will be several columns in every survey that we want to exclude. Generally, these are columns that hold technical information about each survey response that we do not want. Here entries in from the <code>column_map</code> array generated by the initialization script for the wave 18 expert survey that we would want to exclude:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb10"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q5.1_First_Click"</span><span class="fu">,</span></span>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"Timing - First Click"</span><span class="fu">,</span></span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[]</span><span class="fu">,</span></span>
+<span id="cb10-5"><a href="#cb10-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-7"><a href="#cb10-7" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb10-8"><a href="#cb10-8" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span><span class="er">,</span></span>
+<span id="cb10-9"><a href="#cb10-9" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb10-10"><a href="#cb10-10" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q5.1_Last_Click"</span><span class="fu">,</span></span>
+<span id="cb10-11"><a href="#cb10-11" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"Timing - Last Click"</span><span class="fu">,</span></span>
+<span id="cb10-12"><a href="#cb10-12" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[]</span><span class="fu">,</span></span>
+<span id="cb10-13"><a href="#cb10-13" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-14"><a href="#cb10-14" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-15"><a href="#cb10-15" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb10-16"><a href="#cb10-16" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span><span class="er">,</span></span>
+<span id="cb10-17"><a href="#cb10-17" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb10-18"><a href="#cb10-18" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q5.1_Page_Submit"</span><span class="fu">,</span></span>
+<span id="cb10-19"><a href="#cb10-19" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"Timing - Page Submit"</span><span class="fu">,</span></span>
+<span id="cb10-20"><a href="#cb10-20" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[]</span><span class="fu">,</span></span>
+<span id="cb10-21"><a href="#cb10-21" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-22"><a href="#cb10-22" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-23"><a href="#cb10-23" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb10-24"><a href="#cb10-24" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span><span class="er">,</span></span>
+<span id="cb10-25"><a href="#cb10-25" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb10-26"><a href="#cb10-26" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q5.1_Click_Count"</span><span class="fu">,</span></span>
+<span id="cb10-27"><a href="#cb10-27" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"Timing - Click Count"</span><span class="fu">,</span></span>
+<span id="cb10-28"><a href="#cb10-28" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[]</span><span class="fu">,</span></span>
+<span id="cb10-29"><a href="#cb10-29" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-30"><a href="#cb10-30" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-31"><a href="#cb10-31" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb10-32"><a href="#cb10-32" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span><span class="er">,</span></span>
+<span id="cb10-33"><a href="#cb10-33" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb10-34"><a href="#cb10-34" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q5a.1_First_Click"</span><span class="fu">,</span></span>
+<span id="cb10-35"><a href="#cb10-35" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"Timing - First Click"</span><span class="fu">,</span></span>
+<span id="cb10-36"><a href="#cb10-36" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[]</span><span class="fu">,</span></span>
+<span id="cb10-37"><a href="#cb10-37" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-38"><a href="#cb10-38" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-39"><a href="#cb10-39" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb10-40"><a href="#cb10-40" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span><span class="er">,</span></span>
+<span id="cb10-41"><a href="#cb10-41" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb10-42"><a href="#cb10-42" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q5a.1_Last_Click"</span><span class="fu">,</span></span>
+<span id="cb10-43"><a href="#cb10-43" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"Timing - Last Click"</span><span class="fu">,</span></span>
+<span id="cb10-44"><a href="#cb10-44" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[]</span><span class="fu">,</span></span>
+<span id="cb10-45"><a href="#cb10-45" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-46"><a href="#cb10-46" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-47"><a href="#cb10-47" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb10-48"><a href="#cb10-48" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span><span class="er">,</span></span>
+<span id="cb10-49"><a href="#cb10-49" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb10-50"><a href="#cb10-50" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q5a.1_Page_Submit"</span><span class="fu">,</span></span>
+<span id="cb10-51"><a href="#cb10-51" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"Timing - Page Submit"</span><span class="fu">,</span></span>
+<span id="cb10-52"><a href="#cb10-52" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[]</span><span class="fu">,</span></span>
+<span id="cb10-53"><a href="#cb10-53" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-54"><a href="#cb10-54" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb10-55"><a href="#cb10-55" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb10-56"><a href="#cb10-56" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>As might be apparent to you, these columns hold very fine-grained information about the exact time at which a respondent click various buttons in the survey UI. We are generally excluding data like this, and focusing instead on columns that hold respondent’s responses to substantive questions.</p>
+<p><strong>To indicate that a column should be mapped to EXCLUDED, set its <code>exclude</code> field to <code>true</code>.</strong></p>
+</section>
+<section id="matched_variable" class="level2">
+<h2 class="anchored" data-anchor-id="matched_variable">MATCHED_VARIABLE</h2>
+<p>When the initialization script runs, it executes a deep, full-text search of the existing database to uncover questions already in the database that may be matches for the questions stored in each column of the datafile you’re working with. The <code>suggested_matches</code> field indicates the result for each column.</p>
+<p>You’ve already seen one possible value of the <code>suggested_matches</code> field:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q5a.1_Page_Submit"</span><span class="fu">,</span></span>
+<span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"Timing - Page Submit"</span><span class="fu">,</span></span>
+<span id="cb11-4"><a href="#cb11-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[]</span><span class="fu">,</span></span>
+<span id="cb11-5"><a href="#cb11-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb11-6"><a href="#cb11-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb11-7"><a href="#cb11-7" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb11-8"><a href="#cb11-8" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>An empty <code>suggested_matches</code> array like this indicates that the intialization script found no questions in the database that seem likely to be matches for the column in quesiton. Given that this column is clearly a column about click timing that we want to exclude from the database, this is unsurprising.</p>
+<p>On the other hand, the script will often identify obvious matches, like this:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb12"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q2.6_1"</span><span class="fu">,</span></span>
+<span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"How well do the following statements describe the United States as of today? - Government officials are legally sanctioned for misconduct"</span><span class="fu">,</span></span>
+<span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">{</span></span>
+<span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"variable_name"</span><span class="fu">:</span> <span class="st">"perf_misconduct"</span><span class="fu">,</span></span>
+<span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"assessing US performance on multiple characteristics of democracy"</span><span class="fu">,</span></span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_question"</span><span class="fu">:</span> <span class="st">"How well do the following statements describe the United States as of today Government officials are legally sanctioned for misconduct"</span><span class="fu">,</span></span>
+<span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_description"</span><span class="fu">:</span> <span class="st">"How well the following statement describes the United States as of today Government officials are legally sanctioned for misconduct"</span><span class="fu">,</span></span>
+<span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"similarity_score"</span><span class="fu">:</span> <span class="fl">1.0</span></span>
+<span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>    <span class="fu">}</span></span>
+<span id="cb12-12"><a href="#cb12-12" aria-hidden="true" tabindex="-1"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb12-13"><a href="#cb12-13" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb12-14"><a href="#cb12-14" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb12-15"><a href="#cb12-15" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb12-16"><a href="#cb12-16" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>By reading through the <code>description</code> field for this column, and the <code>full_question</code> and <code>full_description</code> field for the one entry in the <code>suggested_matches</code> field, you can see that column Q2.6<em>1 in this datafile stores responses to the question that is stored in the database under the variable name _perf_misconduct</em>. This column, then is clearly one that should be mapped to the MATCHED<em>VARIABLE case, and specifically matched to the variable in the called _perf_misconduct</em>.</p>
+<p><strong>To indicate that a column should mapped to MATCHED_VARIABLE, set its <code>matched_variable</code> to the value of <code>variable_name</code> property of the question in the database to which it should be matched.</strong></p>
+<p>You must write that value in into the json as a string, in double quotes. For instance:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb13"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb13-1"><a href="#cb13-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb13-2"><a href="#cb13-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q2.6_1"</span><span class="fu">,</span></span>
+<span id="cb13-3"><a href="#cb13-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"How well do the following statements describe the United States as of today? - Government officials are legally sanctioned for misconduct"</span><span class="fu">,</span></span>
+<span id="cb13-4"><a href="#cb13-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb13-5"><a href="#cb13-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">{</span></span>
+<span id="cb13-6"><a href="#cb13-6" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"variable_name"</span><span class="fu">:</span> <span class="st">"perf_misconduct"</span><span class="fu">,</span></span>
+<span id="cb13-7"><a href="#cb13-7" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"assessing US performance on multiple characteristics of democracy"</span><span class="fu">,</span></span>
+<span id="cb13-8"><a href="#cb13-8" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_question"</span><span class="fu">:</span> <span class="st">"How well do the following statements describe the United States as of today Government officials are legally sanctioned for misconduct"</span><span class="fu">,</span></span>
+<span id="cb13-9"><a href="#cb13-9" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_description"</span><span class="fu">:</span> <span class="st">"How well the following statement describes the United States as of today Government officials are legally sanctioned for misconduct"</span><span class="fu">,</span></span>
+<span id="cb13-10"><a href="#cb13-10" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"similarity_score"</span><span class="fu">:</span> <span class="fl">1.0</span></span>
+<span id="cb13-11"><a href="#cb13-11" aria-hidden="true" tabindex="-1"></a>    <span class="fu">}</span></span>
+<span id="cb13-12"><a href="#cb13-12" aria-hidden="true" tabindex="-1"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb13-13"><a href="#cb13-13" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="st">"perf_misconduct"</span><span class="fu">,</span></span>
+<span id="cb13-14"><a href="#cb13-14" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb13-15"><a href="#cb13-15" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb13-16"><a href="#cb13-16" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="new_variable" class="level2">
+<h2 class="anchored" data-anchor-id="new_variable">NEW_VARIABLE</h2>
+<p>Many of the wave-population editions of the survey field new questions that have not been used in any previous edition. When the initialization script fails to identify candidates in the database that are clear matches to a column, it <em>might</em> be that that column should be mapped to NEW_VARIABLE.</p>
+<p>For instance, here is a column from the wave 18 expert survey:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb14"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q6a_44"</span><span class="fu">,</span></span>
+<span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. </span><span class="ch">\n\n</span><span class="st">We ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Disputes over the debt ceiling lead to a federal government shutdown in 2023."</span><span class="fu">,</span></span>
+<span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>    <span class="fu">{</span></span>
+<span id="cb14-6"><a href="#cb14-6" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"variable_name"</span><span class="fu">:</span> <span class="st">"nightmares_1022_sc_vacancy_until_unified"</span><span class="fu">,</span></span>
+<span id="cb14-7"><a href="#cb14-7" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"nightmare scenarios, October 2022, in 2023 or after"</span><span class="fu">,</span></span>
+<span id="cb14-8"><a href="#cb14-8" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_question"</span><span class="fu">:</span> <span class="st">"The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur in 2023 or after. We will ask you to assess the chances that each one will occur. We ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. The next Supreme Court vacancy is not filled unless the Senate and the presidency are held by the same party."</span><span class="fu">,</span></span>
+<span id="cb14-9"><a href="#cb14-9" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_description"</span><span class="fu">:</span> <span class="st">"Assessment that the following will occur in 2023 or after. The next Supreme Court vacancy is not filled unless the Senate and the presidency are held by the same party."</span><span class="fu">,</span></span>
+<span id="cb14-10"><a href="#cb14-10" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"similarity_score"</span><span class="fu">:</span> <span class="fl">0.689</span></span>
+<span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a>    <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a>    <span class="fu">{</span></span>
+<span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"variable_name"</span><span class="fu">:</span> <span class="st">"nightmares_1022_violence"</span><span class="fu">,</span></span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"nightmare scenarios, october 2022, during or after 2022 midterm elections"</span><span class="fu">,</span></span>
+<span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_question"</span><span class="fu">:</span> <span class="st">"The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur during or after the 2022 midterm elections. We will ask you to assess the chances that each one will occur. We ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. Disputes over the election results in the 2022 midterms escalate to political violence in which more than 10 people are killed nationwide."</span><span class="fu">,</span></span>
+<span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_description"</span><span class="fu">:</span> <span class="st">"Assessment that the following will occur during or after the 2022 midterm elections. Disputes over the election results in the 2022 midterms escalate to political violence in which more than 10 people are killed nationwide."</span><span class="fu">,</span></span>
+<span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"similarity_score"</span><span class="fu">:</span> <span class="fl">0.688</span></span>
+<span id="cb14-18"><a href="#cb14-18" aria-hidden="true" tabindex="-1"></a>    <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb14-19"><a href="#cb14-19" aria-hidden="true" tabindex="-1"></a>    <span class="fu">{</span></span>
+<span id="cb14-20"><a href="#cb14-20" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"variable_name"</span><span class="fu">:</span> <span class="st">"nightmares_1120_supreme_court_decides"</span><span class="fu">,</span></span>
+<span id="cb14-21"><a href="#cb14-21" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"nightmare scenarios, November 2020, coming weeks or months"</span><span class="fu">,</span></span>
+<span id="cb14-22"><a href="#cb14-22" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_question"</span><span class="fu">:</span> <span class="st">"The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur in the coming weeks or months.  We will ask you to assess the chances that each one will occur.  For example, we might ask you what are the chances that a faithless elector decides who wins the presidency.  We ask you to provide your answers using numeric percentages.  If you think the scenario will occur with near certainty, then you would give an answer close to 100 percent.  If you think there is only a remote change that the scenario will occur, then you would give an answer close to 0 percent. And if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50 percent. One or more legal disputes over the election are decided by the U.S. Supreme Court."</span><span class="fu">,</span></span>
+<span id="cb14-23"><a href="#cb14-23" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_description"</span><span class="fu">:</span> <span class="st">"Assessment of how likely the following is to occur. One or more legal disputes over the election are decided by the U.S. Supreme Court."</span><span class="fu">,</span></span>
+<span id="cb14-24"><a href="#cb14-24" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"similarity_score"</span><span class="fu">:</span> <span class="fl">0.687</span></span>
+<span id="cb14-25"><a href="#cb14-25" aria-hidden="true" tabindex="-1"></a>    <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb14-26"><a href="#cb14-26" aria-hidden="true" tabindex="-1"></a>    <span class="fu">{</span></span>
+<span id="cb14-27"><a href="#cb14-27" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"variable_name"</span><span class="fu">:</span> <span class="st">"nightmares_1120_faithless_elector"</span><span class="fu">,</span></span>
+<span id="cb14-28"><a href="#cb14-28" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"nightmare scenarios, November 2020, coming weeks or months"</span><span class="fu">,</span></span>
+<span id="cb14-29"><a href="#cb14-29" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_question"</span><span class="fu">:</span> <span class="st">"The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur in the coming weeks or months.  We will ask you to assess the chances that each one will occur.  For example, we might ask you what are the chances that a faithless elector decides who wins the presidency.  We ask you to provide your answers using numeric percentages.  If you think the scenario will occur with near certainty, then you would give an answer close to 100 percent.  If you think there is only a remote change that the scenario will occur, then you would give an answer close to 0 percent. And if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50 percent. A faithless elector decides the presidency."</span><span class="fu">,</span></span>
+<span id="cb14-30"><a href="#cb14-30" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_description"</span><span class="fu">:</span> <span class="st">"Assessment of how likely the following is to occur. A faithless elector decides the presidency."</span><span class="fu">,</span></span>
+<span id="cb14-31"><a href="#cb14-31" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"similarity_score"</span><span class="fu">:</span> <span class="fl">0.682</span></span>
+<span id="cb14-32"><a href="#cb14-32" aria-hidden="true" tabindex="-1"></a>    <span class="fu">}</span><span class="ot">,</span></span>
+<span id="cb14-33"><a href="#cb14-33" aria-hidden="true" tabindex="-1"></a>    <span class="fu">{</span></span>
+<span id="cb14-34"><a href="#cb14-34" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"variable_name"</span><span class="fu">:</span> <span class="st">"nightmares_1020_supreme_court_decides"</span><span class="fu">,</span></span>
+<span id="cb14-35"><a href="#cb14-35" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"nightmare scenarios, October 2020, during or after the 2020 election"</span><span class="fu">,</span></span>
+<span id="cb14-36"><a href="#cb14-36" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_question"</span><span class="fu">:</span> <span class="st">"The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur in the coming weeks or months.  We will ask you to assess the chances that each one will occur.  For example, we might ask you what are the chances that a faithless elector decides who wins the presidency.  We ask you to provide your answers using numeric percentages.  If you think the scenario will occur with near certainty, then you would give an answer close to 100 percent.  If you think there is only a remote change that the scenario will occur, then you would give an answer close to 0 percent. And if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50 percent. What are the chances during or after the 2020 US Presidential election that One or more legal disputes over the election are decided by the U.S. Supreme Court."</span><span class="fu">,</span></span>
+<span id="cb14-37"><a href="#cb14-37" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"full_description"</span><span class="fu">:</span> <span class="st">"Assessment of how likely the following is to occur. Respondent's assessment of the chances during or after the 2020 US Presidential election that: One or more legal disputes over the election are decided by the U.S. Supreme Court."</span><span class="fu">,</span></span>
+<span id="cb14-38"><a href="#cb14-38" aria-hidden="true" tabindex="-1"></a>      <span class="dt">"similarity_score"</span><span class="fu">:</span> <span class="fl">0.67</span></span>
+<span id="cb14-39"><a href="#cb14-39" aria-hidden="true" tabindex="-1"></a>    <span class="fu">}</span></span>
+<span id="cb14-40"><a href="#cb14-40" aria-hidden="true" tabindex="-1"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb14-41"><a href="#cb14-41" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb14-42"><a href="#cb14-42" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb14-43"><a href="#cb14-43" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb14-44"><a href="#cb14-44" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>You can see in this example that the script has identified five different questions in the database as candidate matches for the question in column Q6a_44. But none of these are exact matches for the question.</p>
+<p>This indicates that Q6a<em>44 _might</em> be a question that was first introduced in the wave 18 expert survey.</p>
+<p>That said, the script does a “dumb” full text search on the database to identify candidate matches. Just because it hasn’t found a match doesn’t mean there isn’t one!</p>
+<p>So, <em>before</em> you map a column to the NEW_VARIABLE case, you should browse the database to confirm that the column really does hold a new question.</p>
+<section id="browsing-the-database-to-decide-whether-a-seemingly-new-question-is-actually-a-new-question" class="level3">
+<h3 class="anchored" data-anchor-id="browsing-the-database-to-decide-whether-a-seemingly-new-question-is-actually-a-new-question">Browsing the database to decide whether a seemingly new question is actually a new question</h3>
+<p>To understand how to do this well, you need to know something about how the BLW surveys are organized, and how this organization is reflected in the database.</p>
+<p><strong>The BLW surveys organize questions into batteries</strong></p>
+<p>Go to…</p>
+<p>https://brightlinewatch.org/survey-data-and-replication-material/</p>
+<p>…and download the survey instrument for the wave 18 expert survey. Open uip the instrument in your browser or pdf viewer and follow along.</p>
+<p>With me? Great. Please browse the following elements of the survey:</p>
+<ul>
+<li><p>Turn to page 7. See that big table? That table is an example of a large number of individual questions grouped into a “battery”. In this case the “battery” is a set of questions that ask respondents to assess the performance of the U.S. on each of about 30 different characteristics of democracy.</p></li>
+<li><p>Check out pages 12 through 14. This is another example of a battery. There are 10 different questions on these pages, but they obviously have a common structure and topical focus: All ask respondents to give an overall assessment on a 100-point scale of various polities at different points in time and/or under different circumstances.</p></li>
+<li><p>Check out pages 15-28. This is another battery in which respondents are asked to assess the extent to which each of a set of events is “normal” and “important”.</p></li>
+</ul>
+<p><strong>The database organizes questions into batteries</strong></p>
+<p>The database replicates this structure by organizing questions into batteries, and further grouping batteries into battery groups.</p>
+<p>To get a sense of this run the following script in your terminal (make sure your virtual environment is active, or it won’t work!!!)</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> scripts/list-batteries.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>This gives you a list of all the batteries in the database in its current state.</p>
+<p>Now try (again with your venv activated!):</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb16"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> scripts/list-battery-groups.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>This lists all the battery groups in the database in its current state.</p>
+<p>Now try…</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb17-1"><a href="#cb17-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> scripts/list-variables.py <span class="at">--battery</span> <span class="st">"assessing US"</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>This lists all of the variables in the database that belong to any battery with a name that matches the string “assessing US”.</p>
+<p>(You can run <code>python scripts/list-variables.py</code> if you want…but there are about 1,800 variables so far, so the output will be unwieldy!)</p>
+<p>OK, so now that you appreciate all that, let’s come back to this seemingly new question in the wave 18 expert survey:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb18"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q6a_44"</span><span class="fu">,</span></span>
+<span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. </span><span class="ch">\n\n</span><span class="st">We ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Disputes over the debt ceiling lead to a federal government shutdown in 2023."</span><span class="fu">,</span></span>
+<span id="cb18-4"><a href="#cb18-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb18-5"><a href="#cb18-5" aria-hidden="true" tabindex="-1"></a>    <span class="er">...</span></span>
+<span id="cb18-6"><a href="#cb18-6" aria-hidden="true" tabindex="-1"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb18-10"><a href="#cb18-10" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>I’ve truncated the suggested matches, so you can focus on the description of the column, which comes from the datafile. Read the description…You can tell this comes from some sort of battery, yes? Evidently, the question in this column comes from a battery in which “respondents assess the likelihood of events that could occur”. So if this question has been asked before, that battery is definitely in the database.</p>
+<p>So before you decide this really is a new question, run the scripts that query the database to explore the batteries in the database that already exist. Is this battery already in the db? Or is this battery itslef new? If not, is this question already asked in the existing battery? I suggest just browsing through all the batteries to investigate, using</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="sourceCode bash code-with-copy"><code class="sourceCode bash"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="ex">python</span> scripts/list-batteries.py</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>In this particular case, it turns out that this is both a new question <em>and</em> it is a member of a <em>new battery</em> that was introduced in wave 18.</p>
+<p>Given this, this question is definitely a new question, so you should pick a name for the question to go into the database, and put it into the new variable field. For instance:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"column_name"</span><span class="fu">:</span> <span class="st">"Q6a_44"</span><span class="fu">,</span></span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. </span><span class="ch">\n\n</span><span class="st">We ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Disputes over the debt ceiling lead to a federal government shutdown in 2023."</span><span class="fu">,</span></span>
+<span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"suggested_matches"</span><span class="fu">:</span> <span class="ot">[</span></span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>    <span class="er">...</span></span>
+<span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>  <span class="ot">]</span><span class="fu">,</span></span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"matched_variable"</span><span class="fu">:</span> <span class="kw">null</span><span class="fu">,</span></span>
+<span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"new_variable"</span><span class="fu">:</span> <span class="st">"likelihood_prior2024_ceiling_shutdown"</span><span class="fu">,</span></span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"exclude"</span><span class="fu">:</span> <span class="kw">false</span></span>
+<span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+</section>
+</section>
+<section id="step-3-create-new-question-entries" class="level1">
+<h1>Step 3: Create New Question Entries</h1>
+<section id="decision-flow-for-new-variables" class="level2">
+<h2 class="anchored" data-anchor-id="decision-flow-for-new-variables">Decision Flow for New Variables</h2>
+<p>When you encounter a new question that needs to be added to the database, follow this logic:</p>
+<pre><code>                    ┌───────────────────────────────────────────┐
+                    │  You've identified a NEW_VARIABLE that   │
+                    │  needs to be added to the database       │
+                    └───────────────┬───────────────────────────┘
+                                    │
+                                    ▼
+                    ┌───────────────────────────────────────────┐
+                    │  Should this question be added to an      │
+                    │  existing battery?                        │
+                    └───────┬───────────────────┬───────────────┘
+                            │                   │
+                        YES │                   │ NO
+                            │                   │
+                            ▼                   ▼
+            ┌───────────────────────┐   ┌───────────────────────────┐
+            │  Create an entry in   │   │  Create an entry in       │
+            │  new_variables.json   │   │  new_batteries.json       │
+            │                       │   │                           │
+            │  Reference the        │   └───────────┬───────────────┘
+            │  existing battery     │               │
+            └───────────────────────┘               ▼
+                                            ┌───────────────────────────┐
+                                            │  Create an entry in       │
+                                            │  new_variables.json       │
+                                            │                           │
+                                            │  Reference the new        │
+                                            │  battery you just created │
+                                            └───────────────────────────┘</code></pre>
+<p>As you can see, a new question is always going to require a new question in <code>new_variables.json</code>. The question is whether it also requires an entry in <code>new_batteries.json</code>. This depends on whether the database has an existing battery to which the question should be added.</p>
+<p>If there is an existing battery to which the question should be added, you’ll need to simply create an entry in the array in new_variables.json like this:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb22-1"><a href="#cb22-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb22-2"><a href="#cb22-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"variable_name"</span><span class="fu">:</span> <span class="st">"name_of_new_variable"</span><span class="fu">,</span></span>
+<span id="cb22-3"><a href="#cb22-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"question_text"</span><span class="fu">:</span> <span class="st">"text of the question of the new variable"</span><span class="fu">,</span></span>
+<span id="cb22-4"><a href="#cb22-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"text describing new variable"</span><span class="fu">,</span></span>
+<span id="cb22-5"><a href="#cb22-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"quirks"</span><span class="fu">:</span> <span class="st">"notes about weird stuff about this question that data analysts should be mindful of."</span><span class="fu">,</span></span>
+<span id="cb22-6"><a href="#cb22-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"name of battery already in database to which this variable should be added"</span></span>
+<span id="cb22-7"><a href="#cb22-7" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<p>Keep in mind that each battery in the database includes a “prefix” field for text that prefixes each question in the battery. So text that is repeated across all questions in the battery should NOT go in the “question_text” field for the variable!</p>
+<p>If instead you need a new battery, you’ll need an entry in the <code>new_batteries.json</code> and an entry in <code>new_variables.json</code>. These entries should look like this:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb23-1"><a href="#cb23-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb23-2"><a href="#cb23-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"name_of_new_battery"</span><span class="fu">,</span></span>
+<span id="cb23-3"><a href="#cb23-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"text describing new battery"</span><span class="fu">,</span></span>
+<span id="cb23-4"><a href="#cb23-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"question_prefix"</span><span class="fu">:</span> <span class="st">"text that prefixes all questions in battery"</span><span class="fu">,</span></span>
+<span id="cb23-5"><a href="#cb23-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description_prefix"</span><span class="fu">:</span> <span class="st">"text that prefixes all descriptions in battery"</span></span>
+<span id="cb23-6"><a href="#cb23-6" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="sourceCode json code-with-copy"><code class="sourceCode json"><span id="cb24-1"><a href="#cb24-1" aria-hidden="true" tabindex="-1"></a><span class="fu">{</span></span>
+<span id="cb24-2"><a href="#cb24-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"variable_name"</span><span class="fu">:</span> <span class="st">"name_of_new_variable"</span><span class="fu">,</span></span>
+<span id="cb24-3"><a href="#cb24-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"question_text"</span><span class="fu">:</span> <span class="st">"text of the question of the new variable"</span><span class="fu">,</span></span>
+<span id="cb24-4"><a href="#cb24-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"description"</span><span class="fu">:</span> <span class="st">"text describing new variable"</span><span class="fu">,</span></span>
+<span id="cb24-5"><a href="#cb24-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"quirks"</span><span class="fu">:</span> <span class="st">"notes about weird stuff about this question that data analysts should be mindful of."</span><span class="fu">,</span></span>
+<span id="cb24-6"><a href="#cb24-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">"battery_name"</span><span class="fu">:</span> <span class="st">"name of battery you assigned in your new entry in new_batteries.json"</span></span>
+<span id="cb24-7"><a href="#cb24-7" aria-hidden="true" tabindex="-1"></a><span class="fu">}</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+</section>
+<section id="step-4" class="level1">
+<h1>Step 4:</h1>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

@@ -71,6 +71,69 @@ def execute_query(query, params=None):
         conn.close()
 
 
+def execute_transaction(operations, conn=None):
+    """
+    Execute multiple database operations in a single atomic transaction.
+    
+    Args:
+        operations: List of (query, params) tuples to execute
+        conn: Optional existing connection. If None, creates new connection.
+        
+    Returns:
+        bool: True if all operations succeeded and transaction committed
+        
+    Raises:
+        Exception: If any operation fails (transaction is rolled back)
+    """
+    close_conn = False
+    if conn is None:
+        conn = get_db_connection()
+        close_conn = True
+    
+    try:
+        with conn.cursor() as cur:
+            for query, params in operations:
+                cur.execute(query, params)
+        
+        conn.commit()
+        return True
+    except Exception as e:
+        conn.rollback()
+        raise e
+    finally:
+        if close_conn:
+            conn.close()
+
+
+def execute_write(query, params=None):
+    """
+    Execute a write operation (INSERT, UPDATE, DELETE) without returning results.
+    
+    Args:
+        query: SQL query string
+        params: Optional tuple of query parameters
+        
+    Returns:
+        int: Number of rows affected
+        
+    Raises:
+        Exception: If query execution fails
+    """
+    conn = get_db_connection()
+    
+    try:
+        with conn.cursor() as cur:
+            cur.execute(query, params)
+            affected = cur.rowcount
+        conn.commit()
+        return affected
+    except Exception as e:
+        conn.rollback()
+        raise e
+    finally:
+        conn.close()
+
+
 def test_connection():
     """
     Test the database connection by running a simple query.

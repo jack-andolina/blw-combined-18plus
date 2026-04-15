@@ -1,0 +1,17 @@
+{
+  "wave": 18,
+  "population": "experts",
+  "survey_type": "test",
+  "raw_data_file": "w18_experts.sav",
+  "id_column_name": "ResponseId",
+  "column_map": [
+    {
+      "column_name": "Q1_existing",
+      "matched_variable": "perf_elections_free"
+    },
+    {
+      "column_name": "Q2_new",
+      "new_variable": "w18exp_new_var"
+    }
+  ]
+}

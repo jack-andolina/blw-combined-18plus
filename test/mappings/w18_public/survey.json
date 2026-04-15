@@ -1,0 +1,17 @@
+{
+  "wave": 18,
+  "population": "public",
+  "survey_type": "test",
+  "raw_data_file": "w18_public.dta",
+  "id_column_name": "ResponseId",
+  "column_map": [
+    {
+      "column_name": "Q1_existing",
+      "matched_variable": "rating_us_now"
+    },
+    {
+      "column_name": "Q2_new",
+      "new_variable": "w18pub_new_var"
+    }
+  ]
+}

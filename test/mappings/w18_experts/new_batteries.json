@@ -1,0 +1,9 @@
+[
+  {
+    "battery_name": "test_battery",
+    "description": "Test battery for wave 18+",
+    "question_prefix": "Test: ",
+    "description_prefix": "Test: ",
+    "battery_group": null
+  }
+]

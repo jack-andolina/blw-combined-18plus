@@ -1,0 +1,10 @@
+[
+  {
+    "variable_name": "w18pub_new_var",
+    "question_text": "Test question for wave 18 public",
+    "description": "Test variable added in wave 18 public",
+    "battery_name": "test_battery",
+    "type": "integer",
+    "quirks": ""
+  }
+]

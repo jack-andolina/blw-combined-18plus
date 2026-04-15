@@ -1,0 +1,10 @@
+[
+  {
+    "variable_name": "w18exp_new_var",
+    "question_text": "Test question for wave 18 experts",
+    "description": "Test variable added in wave 18 experts",
+    "battery_name": "test_battery",
+    "type": "integer",
+    "quirks": ""
+  }
+]

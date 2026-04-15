@@ -7,7 +7,7 @@ batteries and variables that were added based on the mappings in the mappings/
 directory. It includes safety checks to prevent deletion if Pass 2 data exists.
 
 Usage:
-    python scripts/rollback_variables_batteries.py
+    python scripts/rollback_variables_batteries.py [--mappings-dir DIR]
 
 The script will:
 1. Discover all wave-populations from raw-data/
@@ -20,6 +20,7 @@ The script will:
 Exits with error code 1 if any validation fails or if Pass 2 data is detected.
 """
 
+import argparse
 import json
 import os
 import sys
@@ -43,12 +44,13 @@ from update_variables_batteries import (
 )
 
 
-def build_deletion_plan(mapping_wave_pops):
+def build_deletion_plan(mapping_wave_pops, mappings_dir='mappings'):
     """
     Build list of all variables and batteries to delete from mappings.
     
     Args:
         mapping_wave_pops: List of (wave, population) tuples
+        mappings_dir: Path to mappings directory (default: 'mappings')
         
     Returns:
         dict: {'variables': set(), 'batteries': set()}
@@ -58,7 +60,7 @@ def build_deletion_plan(mapping_wave_pops):
     
     for wave, population in mapping_wave_pops:
         mapping_name = f"w{wave}_{population}"
-        mapping_dir = Path('mappings') / mapping_name
+        mapping_dir = Path(mappings_dir) / mapping_name
         
         try:
             data = load_mapping_json(mapping_dir)
@@ -239,7 +241,18 @@ def execute_deletions(variables, batteries):
 
 def main():
     """Main entry point."""
+    parser = argparse.ArgumentParser(
+        description='Rollback variables and batteries from wave-population mappings'
+    )
+    parser.add_argument(
+        '--mappings-dir',
+        default='mappings',
+        help='Directory containing mapping files (default: mappings)'
+    )
+    args = parser.parse_args()
+    
     console.print("[bold]BLW Combined Database - Rollback Variables & Batteries[/bold]\n")
+    console.print(f"Mappings directory: {args.mappings_dir}\n")
     
     console.print("[yellow]WARNING: This will delete all batteries and variables added by mappings.[/yellow]")
     console.print("[yellow]Make sure you have a database backup before proceeding![/yellow]\n")
@@ -250,7 +263,11 @@ def main():
     console.print(f"  Found {len(raw_wave_pops)} wave-populations in raw-data/")
     
     console.print("\n[bold]Step 2: Validating mappings directory...[/bold]")
-    mapping_wave_pops = discover_mapping_directories()
+    # For rollback, always include all mappings (force=True to ignore .processed markers)
+    mapping_wave_pops, skipped = discover_mapping_directories(args.mappings_dir, force=True)
+    
+    if skipped:
+        console.print(f"  (Ignoring {len(skipped)} .processed markers for rollback)")
     
     if not mapping_wave_pops:
         console.print("[yellow]  No mappings found. Nothing to rollback.[/yellow]")
@@ -268,7 +285,7 @@ def main():
     
     # Step 3: Build deletion plan
     console.print("\n[bold]Step 3: Building deletion plan...[/bold]")
-    deletion_plan = build_deletion_plan(mapping_wave_pops)
+    deletion_plan = build_deletion_plan(mapping_wave_pops, args.mappings_dir)
     
     console.print(f"  Variables to delete: {len(deletion_plan['variables'])}")
     console.print(f"  Batteries to delete: {len(deletion_plan['batteries'])}")
@@ -347,11 +364,29 @@ def main():
     
     stats = execute_deletions(deletion_plan['variables'], deletion_plan['batteries'])
     
+    # Remove .processed marker files
+    console.print(f"\n[bold]Removing .processed markers...[/bold]")
+    markers_removed = 0
+    for wave, population in mapping_wave_pops:
+        mapping_name = f"w{wave}_{population}"
+        mapping_dir = Path(args.mappings_dir) / mapping_name
+        marker_file = mapping_dir / '.processed'
+        if marker_file.exists():
+            marker_file.unlink()
+            markers_removed += 1
+            console.print(f"  Removed marker for {mapping_name}")
+    
+    if markers_removed > 0:
+        console.print(f"  ✓ Removed {markers_removed} .processed markers")
+    else:
+        console.print(f"  (No markers found)")
+    
     # Final summary
     console.print("\n[bold green]✓ Rollback completed successfully![/bold green]")
     console.print(f"\nSummary:")
     console.print(f"  Variables deleted: {stats['variables']}")
     console.print(f"  Batteries deleted: {stats['batteries']}")
+    console.print(f"  Markers removed: {markers_removed}")
     console.print(f"\n[bold]Database returned to pre-update state.[/bold]")
 
 

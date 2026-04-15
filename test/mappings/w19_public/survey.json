@@ -1,0 +1,17 @@
+{
+  "wave": 19,
+  "population": "public",
+  "survey_type": "test",
+  "raw_data_file": "w19_public.sav",
+  "id_column_name": "ResponseId",
+  "column_map": [
+    {
+      "column_name": "Q1_from_w18",
+      "matched_variable": "w18pub_new_var"
+    },
+    {
+      "column_name": "Q2_new",
+      "new_variable": "w19pub_new_var"
+    }
+  ]
+}

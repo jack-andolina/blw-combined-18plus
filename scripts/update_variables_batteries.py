@@ -8,7 +8,7 @@ directory in sequential order, ensuring data integrity through comprehensive
 validation before making any database changes.
 
 Usage:
-    python scripts/update_variables_batteries.py
+    python scripts/update_variables_batteries.py [--mappings-dir DIR]
 
 The script will:
 1. Discover all wave-populations from raw-data/
@@ -22,6 +22,7 @@ The script will:
 Exits with error code 1 if any validation fails.
 """
 
+import argparse
 import json
 import os
 import re
@@ -87,30 +88,40 @@ def discover_raw_data_files():
     return sorted_wave_pops
 
 
-def discover_mapping_directories():
+def discover_mapping_directories(mappings_dir='mappings', force=False):
     """
     Scan mappings/ directory and return list of wave-populations.
     
+    Args:
+        mappings_dir: Path to mappings directory (default: 'mappings')
+        force: If True, include already-processed mappings (default: False)
+    
     Returns:
-        list: List of (wave, population) tuples found in mappings/
+        tuple: (list of (wave, population) tuples, list of skipped mapping names)
     """
-    mappings_dir = Path('mappings')
+    mappings_dir = Path(mappings_dir)
     
     if not mappings_dir.exists():
-        return []
+        return [], []
     
     wave_pops = []
+    skipped = []
     
     for dir_path in mappings_dir.iterdir():
         if dir_path.is_dir():
             parsed = parse_wave_population(dir_path.name)
             if parsed:
-                wave_pops.append(parsed)
+                # Check for .processed marker
+                marker_file = dir_path / '.processed'
+                if marker_file.exists() and not force:
+                    skipped.append(dir_path.name)
+                else:
+                    wave_pops.append(parsed)
     
     # Sort: by wave ascending, then experts before public within wave
     sorted_wave_pops = sorted(wave_pops, key=lambda x: (x[0], 0 if x[1] == 'experts' else 1))
     
-    return sorted_wave_pops
+    return sorted_wave_pops, skipped
 
 
 def validate_mapping_ordering(mapping_wave_pops, raw_wave_pops):
@@ -516,9 +527,9 @@ def insert_mapping_data(new_batteries, new_variables, mapping_name):
         params = (
             bat['battery_name'],
             bat['description'],
-            bat.get('question_prefix') or '',
-            bat.get('description_prefix') or '',
-            bat.get('battery_group') or ''
+            bat.get('question_prefix') or None,
+            bat.get('description_prefix') or None,
+            bat.get('battery_group') or None
         )
         operations.append((query, params))
     
@@ -532,7 +543,7 @@ def insert_mapping_data(new_batteries, new_variables, mapping_name):
             var['variable_name'],
             var['question_text'],
             var['description'],
-            var.get('quirks') or '',
+            var.get('quirks') or None,
             var['battery_name'],
             var['type']
         )
@@ -552,19 +563,20 @@ def insert_mapping_data(new_batteries, new_variables, mapping_name):
     }
 
 
-def process_mapping(wave, population):
+def process_mapping(wave, population, mappings_dir='mappings'):
     """
-    Process a single mapping: validate and insert data.
+    Process a single wave-population mapping.
     
     Args:
         wave: Wave number
         population: Population name ('experts' or 'public')
+        mappings_dir: Path to mappings directory (default: 'mappings')
         
     Returns:
         dict: Statistics about processing
     """
     mapping_name = f"w{wave}_{population}"
-    mapping_dir = Path('mappings') / mapping_name
+    mapping_dir = Path(mappings_dir) / mapping_name
     
     console.print(f"\n[bold cyan]Processing {mapping_name}...[/bold cyan]")
     
@@ -600,12 +612,33 @@ def process_mapping(wave, population):
     insert_stats = insert_mapping_data(new_batteries, new_variables, mapping_name)
     console.print(f"    ✓ Inserted {insert_stats['batteries']} batteries, {insert_stats['variables']} variables")
     
+    # Create .processed marker file
+    marker_file = mapping_dir / '.processed'
+    marker_file.write_text(f"Processed successfully\n")
+    console.print(f"    ✓ Created .processed marker")
+    
     return insert_stats
 
 
 def main():
     """Main entry point."""
+    parser = argparse.ArgumentParser(
+        description='Update variables and batteries tables from wave-population mappings'
+    )
+    parser.add_argument(
+        '--mappings-dir',
+        default='mappings',
+        help='Directory containing mapping files (default: mappings)'
+    )
+    parser.add_argument(
+        '--force',
+        action='store_true',
+        help='Process all mappings, including those already processed (ignores .processed markers)'
+    )
+    args = parser.parse_args()
+    
     console.print("[bold]BLW Combined Database - Update Variables & Batteries[/bold]\n")
+    console.print(f"Mappings directory: {args.mappings_dir}\n")
     
     # Step 1 & 2: Discover and validate
     console.print("[bold]Step 1: Discovering wave-populations from raw-data/...[/bold]")
@@ -613,13 +646,20 @@ def main():
     console.print(f"  Found {len(raw_wave_pops)} wave-populations in raw-data/")
     
     console.print("\n[bold]Step 2: Validating mappings directory...[/bold]")
-    mapping_wave_pops = discover_mapping_directories()
+    mapping_wave_pops, skipped = discover_mapping_directories(args.mappings_dir, args.force)
+    
+    if skipped:
+        console.print(f"  Skipped {len(skipped)} already-processed mappings")
+        for mapping in skipped:
+            console.print(f"    - {mapping}")
+        if args.force:
+            console.print("  [yellow](Would be skipped but --force flag is set)[/yellow]")
     
     if not mapping_wave_pops:
-        console.print("[yellow]  No mappings found. Nothing to process.[/yellow]")
+        console.print("[yellow]  No mappings to process.[/yellow]")
         return
     
-    console.print(f"  Found {len(mapping_wave_pops)} mappings")
+    console.print(f"  Found {len(mapping_wave_pops)} mappings to process")
     
     is_valid, error_msg = validate_mapping_ordering(mapping_wave_pops, raw_wave_pops)
     if not is_valid:
@@ -636,7 +676,7 @@ def main():
     total_variables = 0
     
     for wave, population in mapping_wave_pops:
-        stats = process_mapping(wave, population)
+        stats = process_mapping(wave, population, args.mappings_dir)
         total_batteries += stats['batteries']
         total_variables += stats['variables']
     

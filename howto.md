@@ -497,4 +497,6 @@ If instead you need a new battery, you'll need an entry in the `new_batteries.js
 }
 ```
 
-# Step 4: Validate Column Map and Populate VVLs
+# Step 4: Review and update the DB
+
+Once you've mapped all the columns, ask Jack and Stu to review and approve your work. Once they approve, they will update the DB to reflect the new batteries and new variables you've implemented. You can then move on to the next wave-population. That means repeating steps 1-3 with a new data file!

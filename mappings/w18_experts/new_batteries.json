@@ -1,15 +1,8 @@
 [
-{
-  "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election",
-  "description": "assessing the likelihood of nightmare scenarios between November 2022 and the 2024 Presidential Election",
-  "question_prefix": "We ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%.",
-  "description_prefix": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur."
-},
-
-{
-  "battery_name": "normality and importance of events november 2022",
-  "description": "assessing the normality and importance of events that recently occured in November 2022",
-  "question_prefix": "On the following screens you will see a list of events that have taken place since our last expert survey. We ask that you please rate these events using the following two scales.  Normal or Abnormal, where 1 is business as usual for a presidential administration, like vetoing a bill or appointing a cabinet, and 5 is highly unusual for American democracy, like Iran-Contra or ordering newspapers to halt publication of the Pentagon Papers. Unimportant or Important where 1 has limited or no consequences for the federal government, like the first family\\'s pets or the menu for a state dinner, and 5 creates significant or lasting change, like the establishment of the Social Security or Voting Rights Act. We also welcome any comments you may have that explain your evaluation.",
-  "description_prefix": null
-}
+  {
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election",
+    "description": "assessing the likelihood of nightmare scenarios between November 2022 and the 2024 Presidential Election",
+    "question_prefix": "We ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%.",
+    "description_prefix": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur."
+  }
 ]

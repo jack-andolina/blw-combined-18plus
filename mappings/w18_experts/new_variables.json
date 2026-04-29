@@ -1,1 +1,492 @@
-[]
+[
+  {
+    "variable_name": "prob_debtceiling_shutdown_in2023",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Disputes over the debt ceiling lead to a federal government shutdown in 2023.",
+    "description": "assessing likelihood of debt ceiling disputes causing a shutdown in 2023",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "prob_Biden_impeachedbyHouse_in2023",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Joe Biden is impeached by the House of Representatives in 2023.",
+    "description": "assessing likelihood of Biden being impeached by the House in 2023",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "prob_recountrules_adopted_in2023",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Three or more states adopt rules in 2023 requiring that all ballots in the 2024 election be hand-counted.",
+    "description": "assessing likelihood that three or more states adopt rules requiring ballots recounts in the 2024 election",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "Trump_Repnom_2024",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Donald Trump is nominated as the Republican candidate for president in the 2024 election.",
+    "description": "assessing likelihood that Donald Trump is the Republican nominee in 2024",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "prob_DeSantis_Repnom2024",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Ron DeSantis is nominated as the Republican candidate for president in the 2024 election.",
+    "description": "assessing likelihood that Ron DeSantis is the Republican nominee in 2024",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "prob_Biden_Demnom2024",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Joe Biden is nominated as the Democratic candidate for president in the 2024 election.",
+    "description": "assessing likelihood that Joe Biden is the Democratic nominee in 2024",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "HunterBiden_indicted_byendof2024",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - President Joe Biden\u2019s son Hunter Biden is indicted by the end of 2023.",
+    "description": "assessing likelihood that Hunter Biden is indicted by 2024",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "Criminalcharges_vsTrump_in2023",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Criminal charges are filed against former president Donald Trump in 2023",
+    "description": "assessing likelihood that criminal charges are filed against Trump in 2023",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "SCrules_raceadmissions_in2023",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Supreme Court rules in 2023 that race-conscious college admissions are unconstitutional.",
+    "description": "assessing likelihood that the Supreme Court rules race-conscious college admissions unconstitutional in 2023",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "SCrules_raceadmissions_in2023",
+    "question_text": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur between now and the 2024 elections. We will ask you to assess the chances that each one will occur. \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Supreme Court rules in 2023 that race-conscious college admissions are unconstitutional.",
+    "description": "assessing likelihood that the Supreme Court rules race-conscious college admissions unconstitutional in 2023",
+    "quirks": "none",
+    "battery_name": "nightmare scenarios, November 2022, 2024 Presidential Election"
+  },
+  {
+    "variable_name": "Dems_GOP_electiondeniers",
+    "question_text": "Democrats supporting election-denying candidates in Republican primaries in order to improve the chances of the Democratic candidate in the general election",
+    "description": "assessing the threat level of Democrats backing election deniers in GOP primaries to improve their odds in the general election",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "Bluestates_create_districtdrawingcommissions",
+    "question_text": "States that lean Democratic adopting independent commissions to draw congressional districts",
+    "description": "assessing the threat level of Democratic-leaning states creating independent commissions to draw Congressional districts",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "FB_hiding_laptop",
+    "question_text": "Facebook limiting sharing of the Hunter Biden laptop story before the 2020 election",
+    "description": "assessing the threat level of Facebook limiting sharing of the Hunter Biden laptop story before the 2020 election",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "JackSmith_investigatesTrump",
+    "question_text": "Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+    "description": "assessing the threat level of Attorney General Merrick Garland naming Jack Smith as special counsel in charge of two investigations into former president Trump",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "el_changes_ben_Dems_GOP_election_deniers",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Democrats supporting election-denying candidates in Republican primaries in order to improve the chances of the Democratic candidate in the general election",
+    "description": "For a respondent that rated the following a benefit, degree to which it will benefit American democracy: Democrats supporting election-denying candidates in Republican primaries in order to improve the chances of the Democratic candidate in the general election",
+    "quirks": "none",
+    "battery_name": "assessments of changes to electoral law"
+  },
+  {
+    "variable_name": "reform_ben_Bluestates_create_districtdrawingcommissions",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - States that lean Democratic adopting independent commissions to draw congressional districts",
+    "description": "For a respondent that rated the following a benefit, degree to which it will benefit American democracy: States that lean Democratic adopting independent commissions to draw congressional districts",
+    "quirks": "none",
+    "battery_name": "assessments of commonly debated reforms"
+  },
+  {
+    "variable_name": "event_ben_FB_hiding_laptop",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Facebook limiting sharing of the Hunter Biden laptop story before the 2020 election",
+    "description": "For a respondent that rated the following a benefit, degree to which it will benefit American democracy: Facebook limiting sharing of the Hunter Biden laptop story before the 2020 election",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_ben_JackSmith_investigatesTrump",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+    "description": "For a respondent that rated the following a benefit, degree to which it will benefit American democracy: Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "el_changes_threatdeg_Dems_GOP_election_deniers",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Democrats supporting election-denying candidates in Republican primaries in order to improve the chances of the Democratic candidate in the general election",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: Democrats supporting election-denying candidates in Republican primaries in order to improve the chances of the Democratic candidate in the general election",
+    "quirks": "none",
+    "battery_name": "assessments of changes to electoral law"
+  },
+  {
+    "variable_name": "reform_threatdeg_Bluestates_create_districtdrawingcommissions",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - States that lean Democratic adopting independent commissions to draw congressional districts",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: States that lean Democratic adopting independent commissions to draw congressional districts",
+    "quirks": "none",
+    "battery_name": "assessments of commonly debated reforms"
+  },
+  {
+    "variable_name": "event_threatdeg_FB_hiding_laptop",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Facebook limiting sharing of the Hunter Biden laptop story before the 2020 election",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: Facebook limiting sharing of the Hunter Biden laptop story before the 2020 election",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_threatdeg_JackSmith_investigatesTrump",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_bin_Trumpnom2024",
+    "question_text": "Donald Trump is nominated as the Republican candidate for president in the 2024 election",
+    "description": "Respondents were asked whether certain events will benefit, not affect, or threaten democracy: Donald Trump is nominated as the Republican candidate for president in the 2024 election",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_bin_DeSantisnom2024",
+    "question_text": "Ron DeSantis is nominated as the Republican candidate for president in the 2024 election",
+    "description": "Respondents were asked whether certain events will benefit, not affect, or threaten democracy: Ron DeSantis is nominated as the Republican candidate for president in the 2024 election",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_bin_Bidennom2024",
+    "question_text": "Joe Biden is nominated as the Democratic candidate for president in the 2024 election",
+    "description": "Respondents were asked whether certain events will benefit, not affect, or threaten democracy: Joe Biden is nominated as the Democratic candidate for president in the 2024 election",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_bin_Trumpchargedin2023",
+    "question_text": "Criminal charges are filed against former president Donald Trump in 2023",
+    "description": "Respondents were asked whether certain events will benefit, not affect, or threaten democracy: Criminal charges are filed against former president Donald Trump in 2023",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_bin_BidenImpeachedH2023",
+    "question_text": "Joe Biden is impeached by the House of Representatives in 2023",
+    "description": "Respondents were asked whether certain events will benefit, not affect, or threaten democracy: Joe Biden is impeached by the House of Representatives in 2023",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_bin_HBideninvestigated",
+    "question_text": "An investigation of Hunter Biden's financial activities by the House of Representatives",
+    "description": "Respondents were asked whether certain events will benefit, not affect, or threaten democracy: An investigation of Hunter Biden's financial activities by the House of Representatives",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_ben_Trumpnom2024",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Donald Trump is nominated as the Republican candidate for president ahead of the 2024 elections",
+    "description": "Respondents were asked the extent to which certain events would benefit democracy: Donald Trump is nominated as the Republican candidate for president ahead of the 2024 elections",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_ben_DeSantisnom2024",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Ron DeSantis is nominated as the Republican candidate for president ahead of the 2024 elections",
+    "description": "Respondents were asked the extent to which certain events would benefit democracy: Ron DeSantis is nominated as the Republican candidate for president ahead of the 2024 elections",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_ben_Bidennom2024",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Joe Biden is nominated as the Democratic candidate for president ahead of the 2024 elections",
+    "description": "Respondents were asked the extent to which certain events would benefit democracy: Joe Biden is nominated as the Democratic candidate for president ahead of the 2024 elections",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_ben_Trumpchargedin2023",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Criminal charges are filed against former president Donald Trump in 2023",
+    "description": "Respondents were asked the extent to which certain events would benefit democracy: Criminal charges are filed against former president Donald Trump in 2023",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_ben_BidenImpeachedH2023",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Joe Biden is impeached by the House of Representatives in 2023",
+    "description": "Respondents were asked the extent to which certain events would benefit democracy: Joe Biden is impeached by the House of Representatives in 2023",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_ben_HBideninvestigated",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - An investigation of Hunter Biden's financial activities by the House of Representatives",
+    "description": "Respondents were asked the extent to which certain events would benefit democracy: An investigation of Hunter Biden's financial activities by the House of Representatives",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_threatdeg_Trumpnom2024",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Donald Trump is nominated as the Republican candidate for president ahead of the 2024 elections",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: Donald Trump is nominated as the Republican candidate for president ahead of the 2024 elections",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_threatdeg_DeSantisnom2024",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Ron DeSantis is nominated as the Republican candidate for president ahead of the 2024 elections",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: Ron DeSantis is nominated as the Republican candidate for president ahead of the 2024 elections",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_threatdeg_Bidennom2024",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Joe Biden is nominated as the Democratic candidate for president ahead of the 2024 elections",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: Joe Biden is nominated as the Democratic candidate for president ahead of the 2024 elections",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_threatdeg_Trumpchargedin2023",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Criminal charges are filed against former president Donald Trump in 2023",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: Criminal charges are filed against former president Donald Trump in 2023",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_threatdeg_BidenImpeachedH2023",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Joe Biden is impeached by the House of Representatives in 2023",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: Joe Biden is impeached by the House of Representatives in 2023",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "event_threatdeg_HBideninvestigated",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - An investigation of Hunter Biden's financial activities by the House of Representatives",
+    "description": "For a respondent that rated the following a threat, degree to which it will threaten American democracy: An investigation of Hunter Biden's financial activities by the House of Representatives",
+    "quirks": "none",
+    "battery_name": "assessing events as threats to democracy"
+  },
+  {
+    "variable_name": "US_5y_Rating100_Trump2024",
+    "question_text": "Assuming that Donald Trump wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 5 years? You rated the US now as [QID714-ChoiceNumericEntryValue-1] - United States in 5 years under Trump",
+    "description": "Rating the political system of the US in 5 years if Trump wins in 2024",
+    "quirks": null,
+    "battery_name": "democracy ratings for the us, us states, and other nations"
+  },
+  {
+    "variable_name": "US_5y_Rating100_DeSantis2024",
+    "question_text": "Assuming that Ron DeSantis wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 5 years? You rated the US now as [QID714-ChoiceNumericEntryValue-1]. - United States in 5 years under DeSantis",
+    "description": "Rating the political system of the US in 5 years if DeSantis wins in 2024",
+    "quirks": null,
+    "battery_name": "democracy ratings for the us, us states, and other nations"
+  },
+  {
+    "variable_name": "US_5y_Rating100_Biden2024",
+    "question_text": "Assuming that Joe Biden wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 5 years? You rated the US now as [QID714-ChoiceNumericEntryValue-1]. - United States in 5 years under Biden",
+    "description": "Rating the political system of the US in 5 years if Biden wins in 2024",
+    "quirks": null,
+    "battery_name": "democracy ratings for the us, us states, and other nations"
+  },
+  {
+    "variable_name": "norm_candidates_deny_results_lose_n",
+    "question_text": "Republican candidates for Secretary of State who denied the results of the 2020 election lose in eight of eleven states, including the battlegrounds of Arizona, Michigan, and Nevada.",
+    "description": "Rating as normal or abnormal on a scale of 1 to 5: Republican candidates for Secretary of State who denied the results of the 2020 election lose in eight of eleven states, including the battlegrounds of Arizona, Michigan, and Nevada.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_candidates_deny_results_lose_i",
+    "question_text": "Republican candidates for Secretary of State who denied the results of the 2020 election lose in eight of eleven states, including the battlegrounds of Arizona, Michigan, and Nevada.",
+    "description": "Rating as important or unimportant on a scale of 1 to 5: Republican candidates for Secretary of State who denied the results of the 2020 election lose in eight of eleven states, including the battlegrounds of Arizona, Michigan, and Nevada.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_candidates_deny_results_lose_c",
+    "question_text": "Please comment on your responses above: Republican candidates for Secretary of State who denied the results of the 2020 election lose in eight of eleven states, including the battlegrounds of Arizona, Michigan, and Nevada.",
+    "description": "Respondent's comments on their responses to the normal/abnormal and important/unimportant questions about: Republican candidates for Secretary of State who denied the results of the 2020 election lose in eight of eleven states, including the battlegrounds of Arizona, Michigan, and Nevada.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_estab_Rs_admit_defeat_n",
+    "question_text": "Establishment Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "description": "Rating as normal or abnormal on a scale of 1 to 5: Establishment Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_estab_Rs_admit_defeat_i",
+    "question_text": "Establishment Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "description": "Rating as important or unimportant on a scale of 1 to 5: Establishment Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_estab_Rs_admit_defeat_c",
+    "question_text": "Please comment on your responses above: Establishment Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "description": "Respondent's comments on their responses to the normal/abnormal and important/unimportant questions about: Establishment Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Trump_aligned_candidates_concede_n",
+    "question_text": "Most Trump-aligned Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "description": "Rating as normal or abnormal on a scale of 1 to 5: Most Trump-aligned Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Trump_aligned_candidates_concede_i",
+    "question_text": "Most Trump-aligned Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "description": "Rating as important or unimportant on a scale of 1 to 5: Most Trump-aligned Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Trump_aligned_candidates_concede_c",
+    "question_text": "Please comment on your responses above: Most Trump-aligned Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "description": "Respondent's comments on their responses to the normal/abnormal and important/unimportant questions about: Most Trump-aligned Republican candidates who lost in the midterm elections admit defeat and concede.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Biden_Xi_talks_climate_n",
+    "question_text": "President Joe Biden and Chinese leader Xi Jinping meet and agree to resume bilateral climate talks.",
+    "description": "Rating as normal or abnormal on a scale of 1 to 5: President Joe Biden and Chinese leader Xi Jinping meet and agree to resume bilateral climate talks.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Biden_Xi_talks_climate_i",
+    "question_text": "President Joe Biden and Chinese leader Xi Jinping meet and agree to resume bilateral climate talks.",
+    "description": "Rating as important or unimportant on a scale of 1 to 5: President Joe Biden and Chinese leader Xi Jinping meet and agree to resume bilateral climate talks.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Biden_Xi_talks_climate_c",
+    "question_text": "Please comment on your responses above: President Joe Biden and Chinese leader Xi Jinping meet and agree to resume bilateral climate talks.",
+    "description": "Respondent's comments on their responses to the normal/abnormal and important/unimportant questions about: President Joe Biden and Chinese leader Xi Jinping meet and agree to resume bilateral climate talks.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_2022_midterms_Rs_retake_control_n",
+    "question_text": "In the midterm elections, the Republicans retake control of the House of Representatives and win the popular vote.",
+    "description": "Rating as normal or abnormal on a scale of 1 to 5: In the midterm elections, the Republicans retake control of the House of Representatives and win the popular vote.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_2022_midterms_Rs_retake_control_i",
+    "question_text": "In the midterm elections, the Republicans retake control of the House of Representatives and win the popular vote.",
+    "description": "Rating as important or unimportant on a scale of 1 to 5: In the midterm elections, the Republicans retake control of the House of Representatives and win the popular vote.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_2022_midterms_Rs_retake_control_c",
+    "question_text": "Please comment on your responses above: In the midterm elections, the Republicans retake control of the House of Representatives and win the popular vote.",
+    "description": "Respondent's comments on their responses to the normal/abnormal and important/unimportant questions about: In the midterm elections, the Republicans retake control of the House of Representatives and win the popular vote.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Lake_refuses_concede_n",
+    "question_text": "After losing the gubernatorial election in Arizona, Republican nominee Kari Lake refuses to concede.",
+    "description": "Rating as normal or abnormal on a scale of 1 to 5: After losing the gubernatorial election in Arizona, Republican nominee Kari Lake refuses to concede.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Lake_refuses_concede_i",
+    "question_text": "After losing the gubernatorial election in Arizona, Republican nominee Kari Lake refuses to concede.",
+    "description": "Rating as important or unimportant on a scale of 1 to 5: After losing the gubernatorial election in Arizona, Republican nominee Kari Lake refuses to concede.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Lake_refuses_concede_c",
+    "question_text": "Please comment on your responses above: After losing the gubernatorial election in Arizona, Republican nominee Kari Lake refuses to concede.",
+    "description": "Respondent's comments on their responses to the normal/abnormal and important/unimportant questions about: After losing the gubernatorial election in Arizona, Republican nominee Kari Lake refuses to concede.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Trump_lashes_at_DeSantis_n",
+    "question_text": "Former president Donald Trump lashes out at Florida governor Ron DeSantis, a potential rival for the 2024 Republican nomination.",
+    "description": "Rating as normal or abnormal on a scale of 1 to 5: Former president Donald Trump lashes out at Florida governor Ron DeSantis, a potential rival for the 2024 Republican nomination.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Trump_lashes_at_DeSantis_i",
+    "question_text": "Former president Donald Trump lashes out at Florida governor Ron DeSantis, a potential rival for the 2024 Republican nomination.",
+    "description": "Rating as important or unimportant on a scale of 1 to 5: Former president Donald Trump lashes out at Florida governor Ron DeSantis, a potential rival for the 2024 Republican nomination.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Trump_lashes_at_DeSantis_c",
+    "question_text": "Please comment on your responses above: Former president Donald Trump lashes out at Florida governor Ron DeSantis, a potential rival for the 2024 Republican nomination.",
+    "description": "Respondent's comments on their responses to the normal/abnormal and important/unimportant questions about: Former president Donald Trump lashes out at Florida governor Ron DeSantis, a potential rival for the 2024 Republican nomination.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Trump_announces_bid_before_midterms_n",
+    "question_text": "Former president Donald Trump announces his bid for the presidency in 2024, just one week after the midterm elections.",
+    "description": "Rating as normal or abnormal on a scale of 1 to 5: Former president Donald Trump announces his bid for the presidency in 2024, just one week after the midterm elections.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Trump_announces_bid_before_midterms_i",
+    "question_text": "Former president Donald Trump announces his bid for the presidency in 2024, just one week after the midterm elections.",
+    "description": "Rating as important or unimportant on a scale of 1 to 5: Former president Donald Trump announces his bid for the presidency in 2024, just one week after the midterm elections.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_Trump_announces_bid_before_midterms_c",
+    "question_text": "Please comment on your responses above: Former president Donald Trump announces his bid for the presidency in 2024, just one week after the midterm elections.",
+    "description": "Respondent's comments on their responses to the normal/abnormal and important/unimportant questions about: Former president Donald Trump announces his bid for the presidency in 2024, just one week after the midterm elections.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_partisan_ctrl_not_clear_n",
+    "question_text": "Partisan control of the House of Representatives and the Senate is not clear until days after Election Day due to delays in counting ballots in multiple states.",
+    "description": "Rating as normal or abnormal on a scale of 1 to 5: Partisan control of the House of Representatives and the Senate is not clear until days after Election Day due to delays in counting ballots in multiple states.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_partisan_ctrl_not_clear_i",
+    "question_text": "Partisan control of the House of Representatives and the Senate is not clear until days after Election Day due to delays in counting ballots in multiple states.",
+    "description": "Rating as important or unimportant on a scale of 1 to 5: Partisan control of the House of Representatives and the Senate is not clear until days after Election Day due to delays in counting ballots in multiple states.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  },
+  {
+    "variable_name": "norm_partisan_ctrl_not_clear_i",
+    "question_text": "Please comment on your responses above: Partisan control of the House of Representatives and the Senate is not clear until days after Election Day due to delays in counting ballots in multiple states.",
+    "description": "Resondent's comments on their responses to the normal/abnormal and important/unimportant questions about: Partisan control of the House of Representatives and the Senate is not clear until days after Election Day due to delays in counting ballots in multiple states.",
+    "quirks": null,
+    "battery_name": "normality and importance of events november 2022"
+  }
+]

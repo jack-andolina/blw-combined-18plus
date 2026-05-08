@@ -299,6 +299,39 @@ Database includes GIN indexes for fuzzy text matching:
 - Uses PostgreSQL pg_trgm extension
 - Enables similarity queries in analysis
 
+### Database Queries
+
+**CRITICAL: DO NOT USE `psql` COMMAND-LINE TOOL IN COPILOT**
+
+The `psql` command-line tool uses a pager (like `less`) that switches to an alternate screen buffer. When the pager exits, output disappears from the terminal's scrollback history, making it **invisible to Copilot**. This causes massive frustration and wasted time.
+
+**ALWAYS use one of these alternatives instead:**
+
+1. **VS Code PostgreSQL Extension with @pgsql** (RECOMMENDED):
+   - The PostgreSQL extension is pre-configured and connected to the BLW Combined Database
+   - Use `@pgsql` in Copilot chat to query the database directly
+   - Example: `@pgsql SELECT * FROM variables WHERE variable_name LIKE 'pid%'`
+   - Copilot can see and work with the results seamlessly
+   - No alternate buffer issues
+
+2. **Python with `db_utils.py`** (ALTERNATIVE):
+
+   ```python
+   from scripts.db_utils import execute_query
+   result = execute_query("SELECT * FROM variables WHERE ...")
+   ```
+
+3. **If you absolutely must use psql** (NOT RECOMMENDED):
+   - Always disable pager: `psql "$DATABASE_URL" -P pager=off -c "SELECT ..."`
+   - Write output to file first, then read the file
+   - But seriously, just use `@pgsql` or Python instead
+
+**When the user asks to "run a psql query" or "use psql":**
+
+- **WARN THEM** that this will cause frustration due to the alternate buffer problem
+- **SUGGEST** using `@pgsql` in Copilot chat or Python with `db_utils.py` instead
+- If they insist on psql, use `-P pager=off` and be prepared for output visibility issues
+
 ## Contact
 
 - **Supervisors**: Stu or Jack

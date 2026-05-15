@@ -307,29 +307,44 @@ The `psql` command-line tool uses a pager (like `less`) that switches to an alte
 
 **ALWAYS use one of these alternatives instead:**
 
-1. **VS Code PostgreSQL Extension with @pgsql** (RECOMMENDED):
-   - The PostgreSQL extension is pre-configured and connected to the BLW Combined Database
-   - Use `@pgsql` in Copilot chat to query the database directly
-   - Example: `@pgsql SELECT * FROM variables WHERE variable_name LIKE 'pid%'`
-   - Copilot can see and work with the results seamlessly
-   - No alternate buffer issues
+1. **PostgreSQL MCP Tools** (RECOMMENDED for ad-hoc queries):
+   - VS Code PostgreSQL extension provides MCP (Model Context Protocol) tools
+   - Best for interactive database exploration and one-off queries
+   - Provides automatic schema validation and query planning
+   - **One-time setup required:**
+     1. List profiles: `mcp_postgresql_mc_pgsql_list_connection_profiles`
+     2. Connect: `mcp_postgresql_mc_pgsql_connect` with the profile ID
+     3. Once connected, use for all queries in the session
+   - **Available tools:**
+     - `mcp_postgresql_mc_pgsql_query`: Run SELECT queries with automatic validation
+     - `mcp_postgresql_mc_pgsql_db_context`: Get complete database schema
+     - `mcp_postgresql_mc_pgsql_query_plan`: Analyze query performance
+   - **Example:**
+     ```
+     Query: SELECT variable_name, question_text FROM variables WHERE battery_name = 'partisanship and ideology'
+     ```
 
-2. **Python with `db_utils.py`** (ALTERNATIVE):
+2. **Python with `db_utils.py`** (RECOMMENDED for scripting):
 
    ```python
    from scripts.db_utils import execute_query
    result = execute_query("SELECT * FROM variables WHERE ...")
    ```
 
+   - Already configured with DATABASE_URL from .env
+   - Returns results as dictionaries for programmatic processing
+   - Best for scripts that need to process results, batch operations, or combine queries with other Python logic
+   - Works immediately with zero setup
+
 3. **If you absolutely must use psql** (NOT RECOMMENDED):
    - Always disable pager: `psql "$DATABASE_URL" -P pager=off -c "SELECT ..."`
    - Write output to file first, then read the file
-   - But seriously, just use `@pgsql` or Python instead
+   - But seriously, just use MCP tools or Python instead
 
 **When the user asks to "run a psql query" or "use psql":**
 
 - **WARN THEM** that this will cause frustration due to the alternate buffer problem
-- **SUGGEST** using `@pgsql` in Copilot chat or Python with `db_utils.py` instead
+- **SUGGEST** using MCP tools for ad-hoc queries or Python with `db_utils.py` for scripting
 - If they insist on psql, use `-P pager=off` and be prepared for output visibility issues
 
 ## Contact

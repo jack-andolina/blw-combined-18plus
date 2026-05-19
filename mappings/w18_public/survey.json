@@ -1,0 +1,1770 @@
+{
+  "path_to_raw_data": "raw-data/w18_public.dta",
+  "population": "public",
+  "wave": 18,
+  "raw_data_transform": null,
+  "recode": null,
+  "rows_to_drop": null,
+  "survey_type": "standard",
+  "column_map": [
+    {
+      "column_name": "caseid_DART0049_W3",
+      "description": "DART0049_W3 Case ID",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "caseid_DART0049_W2",
+      "description": "DART0049_W2 Case ID",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "weight",
+      "description": "Gen Pop Weight",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "Q5_treat",
+      "description": "Q5 treatment - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "nevada_delay_treat",
+      "description": "Nevada delay experiment treatment - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "nevada_delay_exp_treat",
+      "exclude": false
+    },
+    {
+      "column_name": "concession_treat",
+      "description": "Lake/Mastriano concession experiment treatment - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "concession_treat",
+      "exclude": false
+    },
+    {
+      "column_name": "show_treat",
+      "description": "Show treatment - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "show_treat",
+      "exclude": false
+    },
+    {
+      "column_name": "Q5C_treat",
+      "description": "Q5C treatment - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "consent_post",
+      "description": "Consent to take survey - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "statments_US_1_post",
+      "description": "perf_battery - Post election -- Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_election_fraud",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+          "full_description": "How well the following statement describes the United States as of today Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+          "similarity_score": 0.596
+        },
+        {
+          "variable_name": "imp_election_fraud",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+          "full_description": "Importance of the following principle or value to democracy in general Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+          "similarity_score": 0.574
+        },
+        {
+          "variable_name": "antidemo_in_election_fraud",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [own party] say the following principle is important or essential for democratic goverment.  If you think every member of the [own party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation.",
+          "full_description": "Guess about what percentage of [own party] say the following principle is important or essential for democratic goverment. Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation.",
+          "similarity_score": 0.482
+        },
+        {
+          "variable_name": "antidemo_out_election_fraud",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [opposition party] say the following principle is important or essential for democratic goverment.  If you think every member of the [opposition party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation.",
+          "full_description": "Guess about what percentage of [opposition party] say the following principle is important or essential for democratic goverment. Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation.",
+          "similarity_score": 0.48
+        }
+      ],
+      "matched_variable": "perf_election_fraud",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_2_post",
+      "description": "perf_battery - Post election -- Citizens have access to information about candidates that is relevant to how they would govern",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_candidates_disclose",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Citizens have access to information about candidates that is relevant to how they would govern.",
+          "full_description": "How well the following statement describes the United States as of today Citizens have access to information about candidates that is relevant to how they would govern.",
+          "similarity_score": 0.548
+        },
+        {
+          "variable_name": "imp_candidates_disclose",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Citizens have access to information about candidates that is relevant to how they would govern.",
+          "full_description": "Importance of the following principle or value to democracy in general Citizens have access to information about candidates that is relevant to how they would govern.",
+          "similarity_score": 0.524
+        }
+      ],
+      "matched_variable": "perf_candidates_disclose",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_3_post",
+      "description": "perf_battery - Post election -- The geographic boundaries of electoral districts do not systematically advantage any particular political party",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_districts",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today The geographic boundaries of electoral districts do not systematically advantage any particular political party.",
+          "full_description": "How well the following statement describes the United States as of today The geographic boundaries of electoral districts do not systematically advantage any particular political party.",
+          "similarity_score": 0.595
+        },
+        {
+          "variable_name": "imp_districts",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general The geographic boundaries of electoral districts do not systematically advantage any particular political party.",
+          "full_description": "Importance of the following principle or value to democracy in general The geographic boundaries of electoral districts do not systematically advantage any particular political party.",
+          "similarity_score": 0.578
+        }
+      ],
+      "matched_variable": "perf_districts",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_4_post",
+      "description": "perf_battery - Post election -- Information about the sources of campaign funding is available to the public",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_funds_transparent",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Information about the sources of campaign funding is available to the public.",
+          "full_description": "How well the following statement describes the United States as of today Information about the sources of campaign funding is available to the public.",
+          "similarity_score": 0.5
+        },
+        {
+          "variable_name": "imp_funds_transparent",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Information about the sources of campaign funding is available to the public.",
+          "full_description": "Importance of the following principle or value to democracy in general Information about the sources of campaign funding is available to the public.",
+          "similarity_score": 0.486
+        }
+      ],
+      "matched_variable": "perf_funds_transparent",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_5_post",
+      "description": "perf_battery - Post election -- Public policy is not determined by large campaign contributions",
+      "suggested_matches": [],
+      "matched_variable": "perf_contributions",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_6_post",
+      "description": "perf_battery - Post election -- Elections are free from foreign influence",
+      "suggested_matches": [],
+      "matched_variable": "perf_investigations",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_7_post",
+      "description": "perf_battery - Post election -- Politicians who lose free and fair elections will concede defeat",
+      "suggested_matches": [],
+      "matched_variable": "perf_concede_defeat",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_8_post",
+      "description": "perf_battery - Post election -- All adult citizens have equal opportunity to vote",
+      "suggested_matches": [],
+      "matched_variable": "perf_voting_rights",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_9_post",
+      "description": "perf_battery - Post election -- All votes have equal impact on election outcomes",
+      "suggested_matches": [],
+      "matched_variable": "perf_votes_impact",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_10_post",
+      "description": "perf_battery - Post election -- Voter participation in elections is generally high",
+      "suggested_matches": [],
+      "matched_variable": "perf_participation",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_11_post",
+      "description": "perf_battery - Post election -- All adult citizens enjoy the same legal and political rights",
+      "suggested_matches": [],
+      "matched_variable": "perf_equal_rights",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_12_post",
+      "description": "perf_battery - Post election -- Parties and candidates are not barred due to their political beliefs and ideologies",
+      "suggested_matches": [],
+      "matched_variable": "perf_ban_ideology",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_13_post",
+      "description": "perf_battery - Post election -- Government protects individuals' right to engage in unpopular speech or expression",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_free_speech",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government protects individuals' right to engage in unpopular speech or expression",
+          "full_description": "How well the following statement describes the United States as of today Government protects individuals' right to engage in unpopular speech or expression",
+          "similarity_score": 0.516
+        },
+        {
+          "variable_name": "imp_free_speech",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government protects individuals' right to engage in unpopular speech or expression",
+          "full_description": "Importance of the following principle or value to democracy in general Government protects individuals' right to engage in unpopular speech or expression",
+          "similarity_score": 0.506
+        },
+        {
+          "variable_name": "perf_protest",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government protects individuals\u2019 right to engage in peaceful protest.",
+          "full_description": "How well the following statement describes the United States as of today Government protects individuals\u2019 right to engage in peaceful protest",
+          "similarity_score": 0.342
+        },
+        {
+          "variable_name": "imp_protest",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government protects individual's right to engage in peaceful protest",
+          "full_description": "Importance of the following principle or value to democracy in general Government protects individual's right to engage in peaceful protest.",
+          "similarity_score": 0.319
+        }
+      ],
+      "matched_variable": "perf_free_speech",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_14_post",
+      "description": "perf_battery - Post election -- Government protects individuals' right to engage in peaceful protest",
+      "suggested_matches": [],
+      "matched_variable": "perf_protest",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_15_post",
+      "description": "perf_battery - Post election -- Citizens can make their opinions heard in open debate about policies that are under consideration",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_opinions",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Citizens can make their opinions heard in open debate about policies that are under consideration.",
+          "full_description": "How well the following statement describes the United States as of today Citizens can make their opinions heard in open debate about policies that are under consideration.",
+          "similarity_score": 0.554
+        },
+        {
+          "variable_name": "imp_opinions",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Citizens can make their opinions heard in open debate about policies that are under consideration.",
+          "full_description": "Importance of the following principle or value to democracy in general Citizens can make their opinions heard in open debate about policies that are under consideration.",
+          "similarity_score": 0.53
+        }
+      ],
+      "matched_variable": "perf_opinions",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_16_post",
+      "description": "perf_battery - Post election -- The law is enforced equally for all persons",
+      "suggested_matches": [],
+      "matched_variable": "perf_equal_enforce",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_17_post",
+      "description": "perf_battery - Post election -- Government does not interfere with journalists or news organizations",
+      "suggested_matches": [],
+      "matched_variable": "perf_journalists",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_18_post",
+      "description": "perf_battery - Post election -- Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_private_violence",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+          "full_description": "How well the following statement describes the United States as of today Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+          "similarity_score": 0.589
+        },
+        {
+          "variable_name": "imp_private_violence",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+          "full_description": "Importance of the following principle or value to democracy in general Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+          "similarity_score": 0.586
+        }
+      ],
+      "matched_variable": "perf_private_violence",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_19_post",
+      "description": "perf_battery - Post election -- Government agencies are not used to monitor, attack, or punish political opponents",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_monitor_opponents",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government agencies are not used to monitor, attack, or punish political opponents",
+          "full_description": "How well the following statement describes the United States as of today Government agencies are not used to monitor, attack, or punish political opponents",
+          "similarity_score": 0.507
+        },
+        {
+          "variable_name": "imp_monitor_opponents",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government agencies are not used to monitor, attack, or punish political opponents",
+          "full_description": "Importance of the following principle or value to democracy in general Government agencies are not used to monitor, attack, or punish political opponents",
+          "similarity_score": 0.484
+        },
+        {
+          "variable_name": "antidemo_out_monitor_opponents",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [opposition party] say the following principle is important or essential for democratic goverment.  If you think every member of the [opposition party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Government agencies are not used to monitor, attack, or punish political opponents.",
+          "full_description": "Guess about what percentage of [opposition party] say the following principle is important or essential for democratic goverment. Government agencies are not used to monitor, attack, or punish political opponents.",
+          "similarity_score": 0.448
+        },
+        {
+          "variable_name": "antidemo_in_monitor_opponents",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [own party] say the following principle is important or essential for democratic goverment.  If you think every member of the [own party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Government agencies are not used to monitor, attack, or punish political opponents.",
+          "full_description": "Guess about what percentage of [own party] say the following principle is important or essential for democratic goverment. Government agencies are not used to monitor, attack, or punish political opponents.",
+          "similarity_score": 0.424
+        }
+      ],
+      "matched_variable": "perf_monitor_opponents",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_20_post",
+      "description": "perf_battery - Post election -- Government officials are legally sanctioned for misconduct",
+      "suggested_matches": [],
+      "matched_variable": "perf_misconduct",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_21_post",
+      "description": "perf_battery - Post election -- Government officials do not use public office for private gain",
+      "suggested_matches": [],
+      "matched_variable": "perf_private_gain",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_22_post",
+      "description": "perf_battery - Post election -- Law enforcement investigations of public officials or their associates are free from political influence or interference",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_investigations",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "full_description": "How well the following statement describes the United States as of today Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "similarity_score": 0.613
+        },
+        {
+          "variable_name": "imp_investigations",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "full_description": "Importance of the following principle or value to democracy in general Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "similarity_score": 0.592
+        },
+        {
+          "variable_name": "antidemo_out_investigations",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [opposition party] say the following principle is important or essential for democratic goverment.  If you think every member of the [opposition party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "full_description": "Guess about what percentage of [opposition party] say the following principle is important or essential for democratic goverment. Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "similarity_score": 0.519
+        },
+        {
+          "variable_name": "antidemo_in_investigations",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [own party] say the following principle is important or essential for democratic goverment.  If you think every member of the [own party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "full_description": "Guess about what percentage of [own party] say the following principle is important or essential for democratic goverment. Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "similarity_score": 0.515
+        }
+      ],
+      "matched_variable": "perf_investigations",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_23_post",
+      "description": "perf_battery - Post election -- Government statistics and data are produced by experts who are not influenced by political considerations",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_gov_stats",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government statistics and data are produced by experts who are not influenced by political considerations.",
+          "full_description": "How well the following statement describes the United States as of today Government statistics and data are produced by experts who are not influenced by political considerations.",
+          "similarity_score": 0.568
+        },
+        {
+          "variable_name": "imp_gov_stats",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government statistics and data are produced by experts who are not influenced by political considerations.",
+          "full_description": "Importance of the following principle or value to democracy in general Government statistics and data are produced by experts who are not influenced by political considerations.",
+          "similarity_score": 0.544
+        }
+      ],
+      "matched_variable": "perf_gov_stats",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_24_post",
+      "description": "perf_battery - Post election -- Executive authority cannot be expanded beyond constitutional limits",
+      "suggested_matches": [],
+      "matched_variable": "perf_expand_executive",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_25_post",
+      "description": "perf_battery - Post election -- The legislature is able to effectively limit executive power",
+      "suggested_matches": [],
+      "matched_variable": "perf_legislature_check",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_26_post",
+      "description": "perf_battery - Post election -- The judiciary is able to effectively limit executive power",
+      "suggested_matches": [],
+      "matched_variable": "perf_judiciary_check",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_27_post",
+      "description": "perf_battery - Post election -- The elected branches respect judicial independence",
+      "suggested_matches": [],
+      "matched_variable": "perf_judicial_ind",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_28_post",
+      "description": "perf_battery - Post election -- Even when there are disagreements about ideology or policy, political leaders generally share a common understanding of relevant facts",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_common_und",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Even when there are disagreements about ideology or policy, political leaders generally share a common understanding of relevant facts",
+          "full_description": "How well the following statement describes the United States as of today Even when there are disagreements about ideology or policy, political leaders generally share a common understanding of relevant facts",
+          "similarity_score": 0.656
+        },
+        {
+          "variable_name": "imp_common_und",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Even when there are disagreements about ideology or policy, poltical leaders generally share a common understanding of relevant facts.",
+          "full_description": "Importance of the following principle or value to democracy in general Even when there are disagreements about ideology or policy, poltical leaders generally share a common understanding of relevant facts.",
+          "similarity_score": 0.631
+        }
+      ],
+      "matched_variable": "perf_common_und",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_29_post",
+      "description": "perf_battery - Post election -- Elected officials seek compromise with political opponents",
+      "suggested_matches": [],
+      "matched_variable": "perf_compromise",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_30_post",
+      "description": "perf_battery - Post election -- Political competition occurs without criticism of opponents' loyalty or patriotism",
+      "suggested_matches": [],
+      "matched_variable": "perf_patriotism",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "rating_USA_post",
+      "description": "Rating of how democratic US political system is - Post election",
+      "suggested_matches": [],
+      "matched_variable": "USRating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_b1_1_post",
+      "description": "Rating of how democratic Brazilian political system is - Post election",
+      "suggested_matches": [],
+      "matched_variable": "BRZRating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_b1_2_post",
+      "description": "Rating of how democratic Chinese political system is - Post election",
+      "suggested_matches": [],
+      "matched_variable": "PRCRating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_b1_3_post",
+      "description": "Rating of how democratic British political system is - Post election",
+      "suggested_matches": [],
+      "matched_variable": "GBRRating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_b1_4_post",
+      "description": "Rating of how democratic Israeli political system is - Post election",
+      "suggested_matches": [],
+      "matched_variable": "ISRRating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_b1_5_post",
+      "description": "Rating of how democratic Russian political system is - Post election",
+      "suggested_matches": [],
+      "matched_variable": "RUSRating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_b2_1_post",
+      "description": "Rating of how democratic US political system is in 5 years - Post election",
+      "suggested_matches": [],
+      "matched_variable": "US_5y_Rating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_b2_2_post",
+      "description": "Rating of how democratic US political system is in 10 years - Post election",
+      "suggested_matches": [],
+      "matched_variable": "US_10y_Rating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_c_1_post",
+      "description": "Rating of how democratic US political system is - Donald Trump- Post election",
+      "suggested_matches": [],
+      "matched_variable": "US_5y_Rating100_Trump2024",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_c_2_post",
+      "description": "Rating of how democratic US political system is - Ron DeSantis- Post election",
+      "suggested_matches": [],
+      "matched_variable": "US_5y_Rating100_DeSantis2024",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_c_3_post",
+      "description": "Rating of how democratic US political system is - Joe Biden - Post election",
+      "suggested_matches": [],
+      "matched_variable": "US_5y_Rating100_Biden2024",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "biden_winner_post",
+      "description": "Biden rightful winner - Post election",
+      "suggested_matches": [],
+      "matched_variable": "biden_rightful_winner_2020",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "midterm_vote_post",
+      "description": "Voted in the midterms  - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "2022_midterm_vote_reason",
+      "exclude": false
+    },
+    {
+      "column_name": "confidence_vote_count_a_post",
+      "description": "Confidence in the vote count - everyone who is legally entitled to vote and sought to do so - Post election",
+      "suggested_matches": [
+        {
+          "variable_name": "electconf_able_retrospective2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that people who are legally entitled to vote and sought to do so were able to successfully cast a ballot in the election this November?",
+          "full_description": "Confidence that everyone who was leggally entitled to vote was able to do so in the November 2020 elections.",
+          "similarity_score": 0.578
+        },
+        {
+          "variable_name": "electconf_able_prospective2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that everyone who is legally entitled to vote and seeks to do so will be able to successfully cast a ballot in the election this November?",
+          "full_description": "Respondent's confidence that everyone who is legally entitled to vote and seeks to do so will be able to successfully cast a ballot in the election this November.",
+          "similarity_score": 0.521
+        },
+        {
+          "variable_name": "electconf_able_prospective2022",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that everyone who is legally entitled to vote and seeks to do so will be able to successfully cast a ballot in the November 2022 election for the U.S. Congress?",
+          "full_description": "Confidence that respondent and everyone who is legally entitled to vote and seeks to do so will be able to successfully cast a ballot in the November 2022 election for the U.S. Congress.",
+          "similarity_score": 0.478
+        }
+      ],
+      "matched_variable": null,
+      "new_variable": "electconf_able_retrospective2022",
+      "exclude": false
+    },
+    {
+      "column_name": "confidence_vote_count_b_post",
+      "description": "Confidence in the vote count - your vote in the November 2022 election - Post election",
+      "suggested_matches": [
+        {
+          "variable_name": "electconf_general_retrospective2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that your vote in the general election was counted as you intended?",
+          "full_description": "Confidence that respondent's vote in the November 2020 general election was counted as respondent indended.",
+          "similarity_score": 0.5
+        },
+        {
+          "variable_name": "electconf_nation_prospective2022",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that votes nationwide will be counted as voters intend in the November 2022 election for the U.S. Congress?",
+          "full_description": "Confidence that votes nationwide will be counted as voters intend in the November 2022 election for the U.S. Congress.",
+          "similarity_score": 0.449
+        },
+        {
+          "variable_name": "electconf_general_prospective2022",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that your vote in the general election will be counted as intended?",
+          "full_description": "Confidence that respondent's vote in the 2022 general election will be counted as intended.",
+          "similarity_score": 0.41
+        },
+        {
+          "variable_name": "vote2020",
+          "battery_name": "partisanship and ideology",
+          "full_question": "Which of the following statements describe you? (I did not vote in the election this November, I thought about voting this time but did not, I usually vote but did not this time, I am sure I voted).",
+          "full_description": "Whether respondent voted in the November 2020 elections.",
+          "similarity_score": 0.407
+        },
+        {
+          "variable_name": "electconf_state_prospective2022",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that votes in your state will be counted as voters intend?",
+          "full_description": "Confidence that votes in respondent's state in the 2022 elections will be counted as voters intend.",
+          "similarity_score": 0.388
+        }
+      ],
+      "matched_variable": null,
+      "new_variable": "electconf_general_retrospective2022",
+      "exclude": false
+    },
+    {
+      "column_name": "confidence_vote_count_c_post",
+      "description": "Confidence in the vote count - votes in your state - Post election",
+      "suggested_matches": [
+        {
+          "variable_name": "electconf_state_pres_retrospective2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that the votes for the 2020 presidential election were counted correctly in your state?",
+          "full_description": "Confidence that votes in your statewere counted correctly.",
+          "similarity_score": 0.507
+        },
+        {
+          "variable_name": "electconf_state_prospective2022",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that votes in your state will be counted as voters intend?",
+          "full_description": "Confidence that votes in respondent's state in the 2022 elections will be counted as voters intend.",
+          "similarity_score": 0.447
+        },
+        {
+          "variable_name": "electconf_general_retrospective2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that your vote in the general election was counted as you intended?",
+          "full_description": "Confidence that respondent's vote in the November 2020 general election was counted as respondent indended.",
+          "similarity_score": 0.437
+        },
+        {
+          "variable_name": "electconf_county_pres_retrospective2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that the votes for the 2020 presidential election were counted correctly in your county?",
+          "full_description": "Confidence that votes in your countywere counted correctly.",
+          "similarity_score": 0.431
+        },
+        {
+          "variable_name": "electconf_general_prospective2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "How confident are you that your vote in the general election will be counted as you intend?",
+          "full_description": "Respondent's confidence that their vote in the general election will be counted as they intend.",
+          "similarity_score": 0.418
+        }
+      ],
+      "matched_variable": null,
+      "new_variable": "electconf_state_retrospective2022",
+      "exclude": false
+    },
+    {
+      "column_name": "confidence_vote_count_d_post",
+      "description": "Confidence in the vote count - votes nationwide - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "electconf_nation_retrospective2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_a1",
+      "description": "Frequency of things - Post election -- Voting more than once in an election",
+      "suggested_matches": [
+        {
+          "variable_name": "fraud_more_than_once",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "To the best of your knowledge, how many times does each of these occur in a presidential election: Voting more than once in an election.",
+          "full_description": "Respondent's belief about the frequency of: Voting more than once in an election.",
+          "similarity_score": 0.571
+        }
+      ],
+      "matched_variable": null,
+      "new_variable": "fraud_more_than_once2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_a2",
+      "description": "Frequency of things - Post election -- Stealing or tampering with ballots",
+      "suggested_matches": [
+        {
+          "variable_name": "fraud_stealing_tampering",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "To the best of your knowledge, how many times does each of these occur in a presidential election: Stealing or tampering with ballots.",
+          "full_description": "Respondent's belief about the frequency of: Stealing or tampering with ballots.",
+          "similarity_score": 0.511
+        }
+      ],
+      "matched_variable": null,
+      "new_variable": "fraud_stealing_tampering2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_a3",
+      "description": "Frequency of things - Post election -- Pretending to be someone else when voting",
+      "suggested_matches": [
+        {
+          "variable_name": "fraud_pretending",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "To the best of your knowledge, how many times does each of these occur in a presidential election: Pretending to be someone else when voting.",
+          "full_description": "Respondent's belief about the frequency of: Pretending to be someone else when voting.",
+          "similarity_score": 0.574
+        }
+      ],
+      "matched_variable": null,
+      "new_variable": "fraud_pretending2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_a4",
+      "description": "Frequency of things - Post election -- People voting who are not U.S. citizens",
+      "suggested_matches": [
+        {
+          "variable_name": "fraud_not_citizens",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "To the best of your knowledge, how many times does each of these occur in a presidential election: People voting who are not U.S. citizens.",
+          "full_description": "Respondent's belief about the frequency of: People voting who are not U.S. citizens.",
+          "similarity_score": 0.562
+        }
+      ],
+      "matched_variable": null,
+      "new_variable": "fraud_not_citizens2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_a5",
+      "description": "Frequency of things - Post election -- Voting with an absentee ballot intended for another person",
+      "suggested_matches": [
+        {
+          "variable_name": "fraud_absentee",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "To the best of your knowledge, how many times does each of these occur in a presidential election: Voting with an absentee ballot intended for another person.",
+          "full_description": "Respondent's belief about the frequency of: Voting with an absentee ballot intended for another person.",
+          "similarity_score": 0.645
+        }
+      ],
+      "matched_variable": null,
+      "new_variable": "fraud_absentee2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_a6",
+      "description": "Frequency of things - Post election -- A vote being changed by manipulation of the software that runs voting machines",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "fraud_manipulation2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_b1",
+      "description": "Frequency of eligible/ineligible voters - Post election -- Eligible voters being prevented from voting by election officials",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "fraud_eligible_voters_prevented2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_b2",
+      "description": "Frequency of eligible/ineligible voters - Post election -- Ineligible voters being prevented from voting by election officials",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "fraud_ineligible_voters_prevented2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_b3",
+      "description": "Frequency of eligible/ineligible voters - Post election -- Eligible voters being deterred from voting by poll watchers or other people in or around polling places",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "fraud_eligible_voters_deterred2022",
+      "exclude": false
+    },
+    {
+      "column_name": "voter_fr_b4",
+      "description": "Frequency of eligible/ineligible voters - Post election -- Ineligible voters being deterred from voting by poll watchers or other people in or around polling places",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "fraud_ineligible_voters_deterred2022",
+      "exclude": false
+    },
+    {
+      "column_name": "nevada_delay_a",
+      "description": "Nevada delay experiment - mail-in ballot counting - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "nevada_delay_mail-in",
+      "exclude": false
+    },
+    {
+      "column_name": "nevada_delay_b",
+      "description": "Nevada delay experiment - mail-in ballot counting and trailing - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "nevada_delay_mail-in_trailing",
+      "exclude": false
+    },
+    {
+      "column_name": "nevada_delay_c",
+      "description": "Nevada delay experiment - N/A - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "nevada_delay_clean",
+      "exclude": false
+    },
+    {
+      "column_name": "concession_exp_a_post",
+      "description": "Agree/disagree Doug Mastriano - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "concession_mastriano",
+      "exclude": false
+    },
+    {
+      "column_name": "concession_exp_b_post",
+      "description": "Agree/disagree Kari Lake - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "concession_lake",
+      "exclude": false
+    },
+    {
+      "column_name": "concession_exp_c_post",
+      "description": "The results of the elections this November - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "concession_importance",
+      "exclude": false
+    },
+    {
+      "column_name": "threats_happened_a_post",
+      "description": "Threats to democracy (happened) - Facebook - Post election",
+      "suggested_matches": [],
+      "matched_variable": "FB_hiding_laptop",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "threats_happened_b_post",
+      "description": "Threats to democracy (happened) - Attorney General Merrick Garland - Post election",
+      "suggested_matches": [],
+      "matched_variable": "JackSmith_investigatesTrump",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "happened_benefit_detailed_a_post",
+      "description": "Benefit detailed (happened) - Post election -- Facebook limiting sharing of the Hunter Biden laptop story before the 2020 election",
+      "suggested_matches": [],
+      "matched_variable": "event_ben_FB_hiding_laptop",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "happened_benefit_detailed_b_post",
+      "description": "Benefit detailed (happened) - Post election -- Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+      "suggested_matches": [
+        {
+          "variable_name": "event_ben_JackSmith_investigatesTrump",
+          "battery_name": "assessing events as threats to democracy",
+          "full_question": "In this section of the survey we ask you to assess the following events and indicate the extent of threat they pose (if any) to the quality and stability of American democracy. You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "full_description": "Assessment of the extent to which the following threatens the quality and stability of American democracy. For a respondent that rated the following a benefit, degree to which it will benefit American democracy: Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "similarity_score": 0.536
+        },
+        {
+          "variable_name": "JackSmith_investigatesTrump",
+          "battery_name": "assessing events as threats to democracy",
+          "full_question": "In this section of the survey we ask you to assess the following events and indicate the extent of threat they pose (if any) to the quality and stability of American democracy. Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "full_description": "Assessment of the extent to which the following threatens the quality and stability of American democracy. assessing the threat level of Attorney General Merrick Garland naming Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "similarity_score": 0.527
+        },
+        {
+          "variable_name": "event_threatdeg_JackSmith_investigatesTrump",
+          "battery_name": "assessing events as threats to democracy",
+          "full_question": "In this section of the survey we ask you to assess the following events and indicate the extent of threat they pose (if any) to the quality and stability of American democracy. You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "full_description": "Assessment of the extent to which the following threatens the quality and stability of American democracy. For a respondent that rated the following a threat, degree to which it will threaten American democracy: Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "similarity_score": 0.508
+        }
+      ],
+      "matched_variable": "event_ben_JackSmith_investigatesTrump",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "happened_threat_detailed_a_post",
+      "description": "Threat detailed (happened) - Post election -- Facebook limiting sharing of the Hunter Biden laptop story before the 2020 election",
+      "suggested_matches": [],
+      "matched_variable": "event_threatdeg_FB_hiding_laptop",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "happened_threat_detailed_b_post",
+      "description": "Threat detailed (happened) - Post election -- Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+      "suggested_matches": [
+        {
+          "variable_name": "JackSmith_investigatesTrump",
+          "battery_name": "assessing events as threats to democracy",
+          "full_question": "In this section of the survey we ask you to assess the following events and indicate the extent of threat they pose (if any) to the quality and stability of American democracy. Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "full_description": "Assessment of the extent to which the following threatens the quality and stability of American democracy. assessing the threat level of Attorney General Merrick Garland naming Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "similarity_score": 0.571
+        },
+        {
+          "variable_name": "event_threatdeg_JackSmith_investigatesTrump",
+          "battery_name": "assessing events as threats to democracy",
+          "full_question": "In this section of the survey we ask you to assess the following events and indicate the extent of threat they pose (if any) to the quality and stability of American democracy. You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "full_description": "Assessment of the extent to which the following threatens the quality and stability of American democracy. For a respondent that rated the following a threat, degree to which it will threaten American democracy: Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "similarity_score": 0.543
+        },
+        {
+          "variable_name": "event_ben_JackSmith_investigatesTrump",
+          "battery_name": "assessing events as threats to democracy",
+          "full_question": "In this section of the survey we ask you to assess the following events and indicate the extent of threat they pose (if any) to the quality and stability of American democracy. You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "full_description": "Assessment of the extent to which the following threatens the quality and stability of American democracy. For a respondent that rated the following a benefit, degree to which it will benefit American democracy: Attorney General Merrick Garland names Jack Smith as special counsel in charge of two investigations into former president Trump",
+          "similarity_score": 0.531
+        }
+      ],
+      "matched_variable": "event_threatdeg_JackSmith_investigatesTrump",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "threats_future_a_post",
+      "description": "Threats to democracy (future) - Donald Trump candidacy - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "threat_future_Trump_candidacy",
+      "exclude": false
+    },
+    {
+      "column_name": "threats_future_b_post",
+      "description": "Threats to democracy (future) - Ron DeSantis candidacy - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "threat_future_DeSantis_candidacy",
+      "exclude": false
+    },
+    {
+      "column_name": "threats_future_c_post",
+      "description": "Threats to democracy (future) - Joe Biden candidacy - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "threat_future_Biden_candidacy",
+      "exclude": false
+    },
+    {
+      "column_name": "threats_future_d_post",
+      "description": "Threats to democracy (future) - Hunter Biden's financial activities - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "threat_future_laptop_investigation",
+      "exclude": false
+    },
+    {
+      "column_name": "threats_future_e_post",
+      "description": "Threats to democracy (future) - Joe Biden is impeached - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "threat_future_Biden_impeached",
+      "exclude": false
+    },
+    {
+      "column_name": "threats_future_f_post",
+      "description": "Threats to democracy (future) - A prosecution of former President Donald Trump - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "threat_future_Trump_prosecution",
+      "exclude": false
+    },
+    {
+      "column_name": "future_benefit_detailed_a_post",
+      "description": "Benefit detailed - Post election -- Donald Trump is nominated as the Republican candidate for president in the 2024 election",
+      "suggested_matches": [],
+      "matched_variable": "event_ben_Trumpnom2024",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_benefit_detailed_b_post",
+      "description": "Benefit detailed - Post election -- Ron DeSantis is nominated as the Republican candidate for president in the 2024 election",
+      "suggested_matches": [],
+      "matched_variable": "event_ben_DeSantisnom2024",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_benefit_detailed_c_post",
+      "description": "Benefit detailed - Post election -- Joe Biden is nominated as the Democrat candidate for president in the 2024 election",
+      "suggested_matches": [],
+      "matched_variable": "event_ben_Bidennom2024",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_benefit_detailed_d_post",
+      "description": "Benefit detailed - Post election -- An investigation of Hunter Biden's financial activities by the House of Representatives",
+      "suggested_matches": [],
+      "matched_variable": "event_ben_HBideninvestigated",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_benefit_detailed_e_post",
+      "description": "Benefit detailed - Post election -- Joe Biden is impeached by the House of Representatives in 2023",
+      "suggested_matches": [],
+      "matched_variable": "event_ben_BidenImpeachedH2023",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_benefit_detailed_f_post",
+      "description": "Benefit detailed - Post election -- A prosecution of former President Donald Trump",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "event_ben_Trump_prosecution",
+      "exclude": false
+    },
+    {
+      "column_name": "future_threat_detailed_a_post",
+      "description": "Threat detailed - Post election -- Donald Trump is nominated as the Republican candidate for president in the 2024 election",
+      "suggested_matches": [],
+      "matched_variable": "event_threatdeg_Trumpnom2024",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_threat_detailed_b_post",
+      "description": "Threat detailed - Post election -- Ron DeSantis is nominated as the Republican candidate for president in the 2024 election",
+      "suggested_matches": [],
+      "matched_variable": "event_threatdeg_DeSantisnom2024",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_threat_detailed_c_post",
+      "description": "Threat detailed - Post election -- Joe Biden is nominated as the Democrat candidate for president in the 2024 election",
+      "suggested_matches": [],
+      "matched_variable": "event_threatdeg_Bidennom2024",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_threat_detailed_d_post",
+      "description": "Threat detailed - Post election -- An investigation of Hunter Biden's financial activities by the House of Representatives",
+      "suggested_matches": [],
+      "matched_variable": "event_threatdeg_HBideninvestigated",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_threat_detailed_e_post",
+      "description": "Threat detailed - Post election -- Joe Biden is impeached by the House of Representatives in 2023",
+      "suggested_matches": [],
+      "matched_variable": "event_threatdeg_BidenImpeachedH2023",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "future_threat_detailed_f_post",
+      "description": "Threat detailed - Post election -- A prosecution of former President Donald Trump",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "event_threatdeg_Trump_prosecution",
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check_1_post",
+      "description": "Attention check - Post election -- By law, abortion should never be permitted",
+      "suggested_matches": [],
+      "matched_variable": "attn_check_1_1",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check_2_post",
+      "description": "Attention check - Post election -- In order to reduce the budget deficit, the federal government should eliminate all welfare programs that help poor people",
+      "suggested_matches": [
+        {
+          "variable_name": "attn_check_1_2",
+          "battery_name": "wave 16 and 17 public attention checks battery",
+          "full_question": "Please indicate whether you agree or disagree with each statement below: In order to reduce the budget deficit, the federal government should eliminate all welfare programs that help poor people.",
+          "full_description": "Whether respondent agrees or disagrees with the statement: In order to reduce the budget deficit, the federal government should eliminate all welfare programs that help poor people.",
+          "similarity_score": 0.681
+        }
+      ],
+      "matched_variable": "attn_check_1_2",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check_3_post",
+      "description": "Attention check - Post election -- The federal government should raise the minimum wage to $10",
+      "suggested_matches": [],
+      "matched_variable": "attn_check_1_3",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check_4_post",
+      "description": "Attention check - Post election -- The federal government should guarantee health insurance for all citizens",
+      "suggested_matches": [
+        {
+          "variable_name": "attn_check_1_4",
+          "battery_name": "wave 16 and 17 public attention checks battery",
+          "full_question": "Please indicate whether you agree or disagree with each statement below: The federal government should guarantee health insurance for all citizens.",
+          "full_description": "Whether respondent agrees or disagrees with the statement: The federal government should guarantee health insurance for all citizens.",
+          "similarity_score": 0.534
+        }
+      ],
+      "matched_variable": "attn_check_1_4",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check_5_post",
+      "description": "Attention check - Post election -- The federal government should pass new rules that protect the right of workers to join labor unions",
+      "suggested_matches": [
+        {
+          "variable_name": "attn_check_1_5",
+          "battery_name": "wave 16 and 17 public attention checks battery",
+          "full_question": "Please indicate whether you agree or disagree with each statement below: The federal government should pass new rules that protect the right of workers to join labor unions.",
+          "full_description": "Whether respondent agrees or disagrees with the statement: The federal government should pass new rules that protect the right of workers to join labor unions.",
+          "similarity_score": 0.617
+        }
+      ],
+      "matched_variable": "attn_check_1_5",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check_6_post",
+      "description": "Attention check - Post election -- Thomas Jefferson was the 43rd president of the United States",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "attn_check_1_7",
+      "exclude": false
+    },
+    {
+      "column_name": "polinterest_post",
+      "description": "Level of interest in politics - Post election",
+      "suggested_matches": [
+        {
+          "variable_name": "polinterest",
+          "battery_name": "political interest and knowledge",
+          "full_question": "Generally, how interested are you in politics?",
+          "full_description": "Level of interest in politics",
+          "similarity_score": 0.718
+        }
+      ],
+      "matched_variable": "polinterest",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_1_post",
+      "description": "Attention check 2 - Post election -- People convicted of murder should be given the death penalty",
+      "suggested_matches": [],
+      "matched_variable": "attn_check_2_1",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_2_post",
+      "description": "Attention check 2 - Post election -- The French Fifth Republic came before the Fourth Republic",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "attn_check_2_6",
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_2b_post",
+      "description": "Attention check 2 - Post election -- The leader of the American government is the prime minister.",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "attn_check_2_7",
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_3_post",
+      "description": "Attention check 2 - Post election -- Gays and lesbians should have the right to legally marry",
+      "suggested_matches": [],
+      "matched_variable": "attn_check_2_3",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_4_post",
+      "description": "Attention check 2 - Post election -- In order to reduce the budget deficit, the federal government should raise taxes on people that make more than $250,000 per year",
+      "suggested_matches": [
+        {
+          "variable_name": "attn_check_2_4",
+          "battery_name": "wave 16 and 17 public attention checks battery",
+          "full_question": "Please indicate whether you agree or disagree with each statement below: In order to reduce the budget deficit, the federal government should raise taxes on people that make more than $250,000 per year.",
+          "full_description": "Whether respondent agrees or disagrees with the statement: In order to reduce the budget deficit, the federal government should raise taxes on people that make more than $250,000 per year.",
+          "similarity_score": 0.659
+        }
+      ],
+      "matched_variable": "attn_check_2_4",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_5_post",
+      "description": "Attention check 2 - Post election -- The Affordable Care Act passed by Congress in 2010 should be repealed",
+      "suggested_matches": [
+        {
+          "variable_name": "attn_check_2_5",
+          "battery_name": "wave 16 and 17 public attention checks battery",
+          "full_question": "Please indicate whether you agree or disagree with each statement below: The Affordable Care Act passed by Congress in 2010 should be repealed.",
+          "full_description": "Whether respondent agrees or disagrees with the statement: The Affordable Care Act passed by Congress in 2010 should be repealed.",
+          "similarity_score": 0.519
+        }
+      ],
+      "matched_variable": "attn_check_2_5",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "approve_biden_post",
+      "description": "Approval of President Biden - Post election",
+      "suggested_matches": [],
+      "matched_variable": "approve_biden",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "approve_trump_post",
+      "description": "Approval of President Trump - Post election",
+      "suggested_matches": [
+        {
+          "variable_name": "approve_trmp",
+          "battery_name": "partisanship and ideology",
+          "full_question": "Do you approve or disapprove of the way Donald Trump is handling his job as President",
+          "full_description": "Approval of President Trump",
+          "similarity_score": 0.683
+        }
+      ],
+      "matched_variable": "approve_trmp",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "more_supporter_post",
+      "description": "More of a supporter of Donald Trump or Republican Party - Post election",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_or_rep_supporter",
+          "battery_name": "partisanship and ideology",
+          "full_question": "Do you consider yourself to be more of a supporter of Donald Trump or more of a supporter of the Republican Party?",
+          "full_description": "Whether respondent is more a supporter of Donald Trump or a supporter of the Republican Party.",
+          "similarity_score": 0.605
+        }
+      ],
+      "matched_variable": "trump_or_rep_supporter",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "nomination_dem_rep_post",
+      "description": "Nomination priorities - Democratic/Republican - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "nom_priorities_Dem/Rep",
+      "exclude": false
+    },
+    {
+      "column_name": "nomination_ind_a_post",
+      "description": "Nomination priorities - Independent (Democratic) - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "nom_priorities_Dem",
+      "exclude": false
+    },
+    {
+      "column_name": "nomination_ind_b_post",
+      "description": "Nomination priorities - Independent (Republican) - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "nom_priorities_Rep",
+      "exclude": false
+    },
+    {
+      "column_name": "rep_primary_post",
+      "description": "Republican primary preference - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "nom_preferences_Rep",
+      "exclude": false
+    },
+    {
+      "column_name": "dem_primary_post",
+      "description": "Democratic primary preference - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "nom_preferences_Dem",
+      "exclude": false
+    },
+    {
+      "column_name": "investigation_trump_a_post",
+      "description": "Investigation of Trump - opinion on U.S. - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "opinion__apoliticaljustice_post-Garland",
+      "exclude": false
+    },
+    {
+      "column_name": "investigation_trump_b_post",
+      "description": "Before the announcement of Trump investigation - opinion on U.S. - Post election",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "opinion__apoliticaljustice_pre-Garland",
+      "exclude": false
+    },
+    {
+      "column_name": "validity_post",
+      "description": "Looked up information - Post election",
+      "suggested_matches": [],
+      "matched_variable": "answer_lookup",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "insincere_post",
+      "description": "How often give insincere responses - Post election",
+      "suggested_matches": [],
+      "matched_variable": "take_serious",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "survey_comments_post",
+      "description": "Survey comments - Post election",
+      "suggested_matches": [],
+      "matched_variable": "comments",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "R_party",
+      "description": "R_party",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "birthyr",
+      "description": "Birth Year",
+      "suggested_matches": [
+        {
+          "variable_name": "birthyr",
+          "battery_name": "demographics",
+          "full_question": "no question",
+          "full_description": "Year of birth",
+          "similarity_score": 0.786
+        }
+      ],
+      "matched_variable": "birthyr",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "age9_post",
+      "description": "Age (categorical) - Post election",
+      "suggested_matches": [],
+      "matched_variable": "age9",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "gender_o_post",
+      "description": "Gender with other - Post election",
+      "suggested_matches": [],
+      "matched_variable": "gender3",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "ethnicity_post",
+      "description": "Race/Ethnicity - Post election",
+      "suggested_matches": [],
+      "matched_variable": "race",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "hispanic",
+      "description": "Hispanic",
+      "suggested_matches": [],
+      "matched_variable": "hispanic",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "educ7_post",
+      "description": "Highest level of education completed - Post election",
+      "suggested_matches": [
+        {
+          "variable_name": "educ",
+          "battery_name": "demographics",
+          "full_question": "What is the highest degree or level of school you have completed?",
+          "full_description": "Education measured as highest degree or level of school completed",
+          "similarity_score": 0.507
+        }
+      ],
+      "matched_variable": "educ",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "marstat",
+      "description": "Marital Status",
+      "suggested_matches": [
+        {
+          "variable_name": "marstat",
+          "battery_name": "marital and family status",
+          "full_question": "not provided",
+          "full_description": "Marital status",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "marstat",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "employ",
+      "description": "Employment Status",
+      "suggested_matches": [
+        {
+          "variable_name": "employ",
+          "battery_name": "employment and income",
+          "full_question": "not provided",
+          "full_description": "Employment status",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "employ",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "faminc_new",
+      "description": "Family income",
+      "suggested_matches": [
+        {
+          "variable_name": "faminc_new",
+          "battery_name": "employment and income",
+          "full_question": "not provided",
+          "full_description": "Family income",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "faminc_new",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "child18",
+      "description": "Children under age 18 in household",
+      "suggested_matches": [
+        {
+          "variable_name": "child18",
+          "battery_name": "marital and family status",
+          "full_question": "not provided",
+          "full_description": "Children under age 18 in household",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "child18",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pid3",
+      "description": "3 point party ID",
+      "suggested_matches": [],
+      "matched_variable": "pid3",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pid7",
+      "description": "7 point Party ID",
+      "suggested_matches": [],
+      "matched_variable": "pid7",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "presvote16post",
+      "description": "2016 President Vote Post Election",
+      "suggested_matches": [],
+      "matched_variable": "presvote16post",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "turnout20post",
+      "description": "2020 Turnout",
+      "suggested_matches": [],
+      "matched_variable": "turnout20post",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "presvote20post",
+      "description": "2020 President Vote Post Election",
+      "suggested_matches": [],
+      "matched_variable": "presvote20post_6",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "inputstate",
+      "description": "State of Residence - Post election",
+      "suggested_matches": [],
+      "matched_variable": "state_res",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "votereg",
+      "description": "Voter Registration Status",
+      "suggested_matches": [
+        {
+          "variable_name": "votereg",
+          "battery_name": "political interest and knowledge",
+          "full_question": "not provided",
+          "full_description": "Voter registration status",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "votereg",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "ideo7_post",
+      "description": "Political ideology - Post election",
+      "suggested_matches": [],
+      "matched_variable": "ideo7",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "newsint",
+      "description": "Political Interest",
+      "suggested_matches": [
+        {
+          "variable_name": "newsint",
+          "battery_name": "political interest and knowledge",
+          "full_question": "not provided",
+          "full_description": "Political interest",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "newsint",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "religpew",
+      "description": "Religion",
+      "suggested_matches": [
+        {
+          "variable_name": "religpew",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Religion",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "religpew",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pew_churatd",
+      "description": "Church attendance (Pew version)",
+      "suggested_matches": [
+        {
+          "variable_name": "pew_churatd",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Church attendance (Pew version)",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "pew_churatd",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pew_bornagain",
+      "description": "Born Again (Pew version)",
+      "suggested_matches": [
+        {
+          "variable_name": "pew_bornagain",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Born Again (Pew version)",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "pew_bornagain",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pew_religimp",
+      "description": "Importance of religion (Pew version)",
+      "suggested_matches": [
+        {
+          "variable_name": "pew_religimp",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Importance of religion (Pew version)",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "pew_religimp",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pew_prayer",
+      "description": "Frequency of Prayer (Pew version)",
+      "suggested_matches": [
+        {
+          "variable_name": "pew_prayer",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Frequency of Prayer (Pew version)",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "pew_prayer",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "starttime",
+      "description": "Questionnaire Start Time",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "starttime",
+      "exclude": false
+    },
+    {
+      "column_name": "endtime",
+      "description": "Questionnaire End Time",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "endtime",
+      "exclude": false
+    }
+  ]
+}

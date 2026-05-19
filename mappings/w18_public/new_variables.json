@@ -1,0 +1,354 @@
+[
+  {
+    "variable_name": "2022_midterm_vote_reason",
+    "question_text": "In talking to people about elections, we often find that a lot of people were not able to vote because they weren't registered, they were sick, or they just didn't have time. Which of the following statements best describes you?",
+    "description": "In talking to people about elections, we often find that a lot of people were not able to vote because they weren't registered, they were sick, or they just didn't have time. Which of the following statements best describes you?",
+    "quirks": null,
+    "battery_name": "2022 midterm participation",
+    "type": "text"
+  },
+  {
+    "variable_name": "electconf_able_retrospective2022",
+    "question_text": "How confident are you that everyone who is legally entitled to vote and sought to do so was able to successfully cast a ballot in the November 2022 election for the U.S. Congress?",
+    "description": "Confidence that respondent and everyone who is legally entitled to vote and seeks to do so was able to successfully cast a ballot in the November 2022 election for the U.S. Congress.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "electconf_general_retrospective2022",
+    "question_text": "How confident are you that your vote in the November 2022 election was counted as intended?",
+    "description": "Confidence that respondent's vote in the November 2022 midterm election was counted as respondent indended.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "electconf_state_retrospective2022",
+    "question_text": "How confident are you that votes in your state were counted as voters intended?",
+    "description": "Confidence that votes in respondent's state in the November 2022 midterm election were counted as voters indended.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "electconf_nation_retrospective2022",
+    "question_text": "How confident are you that votes nationwide were counted as voters intended?",
+    "description": "Confidence that votes in nationwide in the November 2022 midterm election were counted as voters indended.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_more_than_once2022",
+    "question_text": "To the best of your knowledge, how many times did each of these occur in the midterm elections this November: Voting more than once in an election.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: Voting more than once in an election.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_stealing_tampering2022",
+    "question_text": "To the best of your knowledge, how many times did each of these occur in the midterm elections this November: Stealing or tampering with ballots.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: Stealing or tampering with ballots.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_pretending2022",
+    "question_text": "To the best of your knowledge, how many times did each of these occur in the midterm elections this November: Pretending to be someone else when voting.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: Pretending to be someone else when voting.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_not_citizens2022",
+    "question_text": "To the best of your knowledge, how many times did each of these occur in the midterm elections this November: People voting who are not U.S. citizens.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: People voting who are not U.S. citizens.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_absentee2022",
+    "question_text": "To the best of your knowledge, how many times did each of these occur in the midterm elections this November: Voting with an absentee ballot intended for another person.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: Voting with an absentee ballot intended for another person.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_manipulation2022",
+    "question_text": "To the best of your knowledge, how many times did each of these occur in the midterm elections this November: A vote being changed by manipulation of the software that runs voting machines.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: A vote being changed by manipulation of the software that runs voting machines.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_eligible_voters_prevented2022",
+    "question_text": "And still to the best of your knowledge, how many times did each of these occur in the midterm elections this November: Eligible voters being prevented from voting by election officials.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: Eligible voters being prevented from voting by election officials.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_ineligible_voters_prevented2022",
+    "question_text": "And still to the best of your knowledge, how many times did each of these occur in the midterm elections this November: Ineligible voters being prevented from voting by election officials.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: Ineligible voters being prevented from voting by election officials.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_eligible_voters_deterred2022",
+    "question_text": "And still to the best of your knowledge, how many times did each of these occur in the midterm elections this November: Eligible voters being deterred from voting by poll watchers or other people in or around polling places.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: Eligible voters being deterred from voting by poll watchers or other people in or around polling places.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "fraud_ineligible_voters_deterred2022",
+    "question_text": "And still to the best of your knowledge, how many times did each of these occur in the midterm elections this November: Ineligible voters being deterred from voting by poll watchers or other people in or around polling places.",
+    "description": "Respondent's belief about the frequency of the following in the 2022 midterms: Ineligible voters being deterred from voting by poll watchers or other people in or around polling places.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "nevada_delay_exp_treat",
+    "question_text": "no question",
+    "description": "What treatment group survey participants received in the Nevada Delay Experiment - 'After days of mail-in ballot counting,' 'After days of mail-in ballot counting and despite trailing until the last day of the count,' or nothing",
+    "quirks": null,
+    "battery_name": "nevada delay experiment",
+    "type": "text"
+  },
+  {
+    "variable_name": "concession_treat",
+    "question_text": "no question",
+    "description": "What treatment survey participants were shown in the concession experiment about Kari Lake and Dough Mastriano in the 2022 midterms - control, info baseline, Mastriano concession, Lake non-concession",
+    "quirks": null,
+    "battery_name": "concession experiment",
+    "type": "text"
+  },
+  {
+    "variable_name": "show_treat",
+    "question_text": "no question",
+    "description": "What treatment respondents were shown in an experiment relating to displaying an answer choice to respondents to indicate their preference for a candidate who is most committed to protecting American democracy - The candidate who is most committed to protecting American democracy",
+    "quirks": null,
+    "battery_name": "show experiment",
+    "type": "text"
+  },
+  {
+    "variable_name": "nevada_delay_mail-in",
+    "question_text": "After days of mail-in ballot counting, Nevada's incumbent Democratic senator Catherine Cortez Masto narrowly defeated Republican challenger Adam Laxalt in the November 2022 election. How confident are you that votes in the state of Nevada were counted as voters intended?",
+    "description": "Nevada delay experiment - mail-in ballot counting - Post election",
+    "quirks": "Specifies days of mail-in ballot counting",
+    "battery_name": "nevada delay experiment",
+    "type": "text"
+  },
+  {
+    "variable_name": "nevada_delay_mail-in_trailing",
+    "question_text": "After days of mail-in ballot counting and despite trailing until the last day of the count, Nevada's incumbent Democratic senator Catherine Cortez Masto narrowly defeated Republican challenger Adam Laxalt in the November 2022 election. How confident are you that votes in the state of Nevada were counted as voters intended?",
+    "description": "Nevada delay experiment - mail-in ballot counting and trailing - Post election",
+    "quirks": "Specifies days of mail-in ballot counting and initial trailing",
+    "battery_name": "nevada delay experiment",
+    "type": "text"
+  },
+  {
+    "variable_name": "nevada_delay_clean",
+    "question_text": "Nevada's incumbent Democratic senator Catherine Cortez Masto narrowly defeated Republican challenger Adam Laxalt in the November 2022 election. How confident are you that votes in the state of Nevada were counted as voters intended?",
+    "description": "Nevada delay experiment - N/A - Post election",
+    "quirks": "No specifications; blank slate",
+    "battery_name": "nevada delay experiment",
+    "type": "text"
+  },
+  {
+    "variable_name": "concession_mastriano",
+    "question_text": "Do you agree or disagree that Doug Mastriano should publicly acknowledge his opponent as the legitimate governor of Pennsylvania?",
+    "description": "Agree/disagree Doug Mastriano - Post election",
+    "quirks": "new battery, survey experiment",
+    "battery_name": "concession experiment",
+    "type": "text"
+  },
+  {
+    "variable_name": "concession_lake",
+    "question_text": "Do you agree or disagree that Kari Lake should publicly acknowledge her opponent as the legitimate governor of Arizona?",
+    "description": "Agree/disagree Kari Lake - Post election",
+    "quirks": "new battery, survey experiment",
+    "battery_name": "concession experiment",
+    "type": "text"
+  },
+  {
+    "variable_name": "concession_importance",
+    "question_text": "Thinking again about the results of the elections this November, how important do you think it is for a losing candidate for Congress or statewide office to publicly acknowledge the winner as the legitimate representative of the state or district?",
+    "description": "The results of the elections this November - Post election",
+    "quirks": "Candidate- and party-neutral",
+    "battery_name": "concession experiment",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_future_Trump_candidacy",
+    "question_text": "In this section of the survey, we ask you to assess a series of events that may happen in the future. What impact (if any) would each have on American democracy? Donald Trump is nominated as the Republican candidate for president in the 2024 election",
+    "description": "Threats to democracy (future) - Donald Trump candidacy - Post election",
+    "quirks": "future-looking",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_future_DeSantis_candidacy",
+    "question_text": "In this section of the survey, we ask you to assess a series of events that may happen in the future. What impact (if any) would each have on American democracy? Ron DeSantis is nominated as the Republican candidate for president in the 2024 election",
+    "description": "Threats to democracy (future) - Ron DeSantis candidacy - Post election",
+    "quirks": "future-looking",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_future_Biden_candidacy",
+    "question_text": "In this section of the survey, we ask you to assess a series of events that may happen in the future. What impact (if any) would each have on American democracy? Joe Biden is nominated as the Democrat candidate for president in the 2024 election",
+    "description": "Threats to democracy (future) - Joe Biden candidacy - Post election",
+    "quirks": "future-looking",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_future_laptop_investigation",
+    "question_text": "In this section of the survey, we ask you to assess a series of events that may happen in the future. What impact (if any) would each have on American democracy? An investigation of Hunter Biden's financial activities by the House of Representatives",
+    "description": "Threats to democracy (future) - Hunter Biden's financial activities - Post election",
+    "quirks": "future-looking",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_future_Biden_impeached",
+    "question_text": "In this section of the survey, we ask you to assess a series of events that may happen in the future. What impact (if any) would each have on American democracy? Joe Biden is impeached by the House of Representatives in 2023",
+    "description": "Threats to democracy (future) - Joe Biden is impeached - Post election",
+    "quirks": "future-looking",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_future_Trump_prosecution",
+    "question_text": "In this section of the survey, we ask you to assess a series of events that may happen in the future. What impact (if any) would each have on American democracy? A prosecution of former President Donald Trump",
+    "description": "Threats to democracy (future) - A prosecution of former President Donald Trump - Post election",
+    "quirks": "future-looking",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "event_ben_Trump_prosecution",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. A prosecution of former President Donald Trump",
+    "description": "Benefit detailed - Post election -- A prosecution of former President Donald Trump",
+    "quirks": "benefit detailed",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "event_threatdeg_Trump_prosecution",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. A prosecution of former President Donald Trump",
+    "description": "Threat detailed - Post election -- A prosecution of former President Donald Trump",
+    "quirks": "threat detailed",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "attn_check_1_7",
+    "question_text": "Please indicate whether you agree or disagree with each statement below. Thomas Jefferson was the 43rd president of the United States",
+    "description": "Attention check - Post election -- Thomas Jefferson was the 43rd president of the United States",
+    "quirks": "placed in general attention battery",
+    "battery_name": "wave 16 and 17 public attention checks battery",
+    "type": "text"
+  },
+  {
+    "variable_name": "attn_check_2_6",
+    "question_text": "Please indicate whether you agree or disagree with each statement below. The French Fifth Republic came before the Fourth Republic",
+    "description": "Attention check 2 - Post election -- The French Fifth Republic came before the Fourth Republic",
+    "quirks": "placed in general attention battery",
+    "battery_name": "wave 16 and 17 public attention checks battery",
+    "type": "text"
+  },
+  {
+    "variable_name": "attn_check_2_7",
+    "question_text": "Please indicate whether you agree or disagree with each statement below. The leader of the American government is the prime minister.",
+    "description": "Attention check 2 - Post election -- The leader of the American government is the prime minister.",
+    "quirks": "placed in general attention battery",
+    "battery_name": "attention and sincerity",
+    "type": "text"
+  },
+  {
+    "variable_name": "nom_priorities_Dem/Rep",
+    "question_text": "Thinking about the $R_party nomination, which of these best describes who you would like to see win the party's nomination?",
+    "description": "Nomination priorities - Democratic/Republican - Post election",
+    "quirks": "Asks respondents what they prioritize in a primary candidate: preferable policies, best odds in the general election, or most committed to democracy",
+    "battery_name": "nomination priorities and preferences in primary candidates",
+    "type": "text"
+  },
+  {
+    "variable_name": "nom_priorities_Dem",
+    "question_text": "Thinking about the Democratic nomination, which of these best describes who you would like to see win the party's nomination?",
+    "description": "Nomination priorities - Independent (Democratic) - Post election",
+    "quirks": "Asks respondents what they prioritize in a Democratic primary candidate: preferable policies, best odds in the general election, or most committed to democracy",
+    "battery_name": "nomination priorities and preferences in primary candidates",
+    "type": "text"
+  },
+  {
+    "variable_name": "nom_priorities_Rep",
+    "question_text": "Thinking about the Republican nomination, which of these best describes who you would like to see win the party's nomination?",
+    "description": "Nomination priorities - Independent (Republican) - Post election",
+    "quirks": "Asks respondents what they prioritize in a Republican primary candidate: preferable policies, best odds in the general election, or most committed to democracy",
+    "battery_name": "nomination priorities and preferences in primary candidates",
+    "type": "text"
+  },
+  {
+    "variable_name": "nom_preferences_Rep",
+    "question_text": "Who would you rather see as the Republican nominee for president in 2024?",
+    "description": "Republican primary preference - Post election",
+    "quirks": "Asks respondents who they prefer as the Republican nominee in 2024 between Trump or DeSantis",
+    "battery_name": "nomination priorities and preferences in primary candidates",
+    "type": "text"
+  },
+  {
+    "variable_name": "nom_preferences_Dem",
+    "question_text": "Who would you rather see as the Democratic nominee for president in 2024?",
+    "description": "Democratic primary preference - Post election",
+    "quirks": "Asks respondents who they prefer as the Democratic nominee in 2024 between Trump or DeSantis",
+    "battery_name": "nomination priorities and preferences in primary candidates",
+    "type": "text"
+  },
+  {
+    "variable_name": "opinion__apoliticaljustice_post-Garland",
+    "question_text": "In light of this information, how well does the following statement describe the United States as of today? Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+    "description": "Investigation of Trump - opinion on U.S. - Post election",
+    "quirks": "Informs respondents of Garland's appt for Trump's investigation, then asks whether US justice systems are apolitical",
+    "battery_name": "assessing US performance on multiple characteristics of democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "opinion__apoliticaljustice_pre-Garland",
+    "question_text": "Now imagine that we had asked you this question before the announcement of the special counsel appointment in the Department of Justice Trump investigation. How would you have answered the question of how well the following statement describes the United States as of today? Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+    "description": "Before the announcement of Trump investigation - opinion on U.S. - Post election",
+    "quirks": "Tells respondents to forget Garland's appt for Trump's investigation, then asks whether US justice systems are apolitical",
+    "battery_name": "assessing US performance on multiple characteristics of democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "endtime",
+    "question_text": "no question",
+    "description": "Questionnaire End Time",
+    "quirks": "none",
+    "battery_name": "response metadata",
+    "type": "text"
+  },
+  {
+    "variable_name": "starttime",
+    "question_text": "no question",
+    "description": "Questionnaire Start Time",
+    "quirks": "none",
+    "battery_name": "response metadata",
+    "type": "text"
+  }
+]

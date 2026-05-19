@@ -1,0 +1,42 @@
+[
+{
+  "battery_name": "nomination priorities and preferences in primary candidates",
+  "description": "asks respondents what they prioritize in a primary candidate or who would they like to see win future primaries",
+  "question_prefix": "which of these best describes who you would like to see win the party's nomination?",
+  "description_prefix": "Now that the midterm elections are over, political parties will turn attention to choosing their candidates for the 2024 presidential election."
+},
+
+{
+  "battery_name": "nevada delay experiment",
+  "description": "survey experiment with phrasing of Nevada mail-in ballot counting scandal",
+  "question_prefix": "How confident are you that votes in the state of Nevada were counted as voters intended?",
+  "description_prefix": "After days of mail-in ballot counting, Nevada's incumbent Democratic senator Catherine Cortez Masto narrowly defeated Republican challenger Adam Laxalt in the November 2022 election."
+},
+
+{
+  "battery_name": "assessing future events as threats or benefits to democracy",
+  "description": "assessing whether future events are threats and benefits, and to what extent",
+  "question_prefix": "What impact (if any) would each have on American democracy?",
+  "description_prefix": "In this section of the survey, we ask you to assess a series of events that may happen in the future."
+},
+
+{
+  "battery_name": "concession experiment",
+  "description": "survey experiment asking whether electoral concession is important framed with different candidates",
+  "question_prefix": "Thinking again about the results of the elections this November, how important do you think it is for a losing candidate for Congress or statewide office to publicly acknowledge the winner as the legitimate representative of the state or district?",
+  "description_prefix": "n/a"
+},
+
+{
+  "battery_name": "2022 midterm participation",
+  "description": "Respondents' participation in the 2022 midterm election",
+  "question_prefix": "2022_part",
+  "description_prefix": "The following question regards participation in the 2022 midterm election"
+},
+    {
+  "battery_name": "show experiment",
+  "description": "Experiment relating to what treatment respondents were shown in an experiment relating to displaying an answer choice to respondents to indicate their preference for a candidate who is most committed to protecting American democracy - The candidate who is most committed to protecting American democracy",
+  "question_prefix": "show_exper",
+  "description_prefix": "The following question was part of a survey experiment relating to What treatment respondents were shown in an experiment relating to displaying an answer choice to respondents to indicate their preference for a candidate who is most committed to protecting American democracy - The candidate who is most committed to protecting American democracy"
+}
+]

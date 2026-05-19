@@ -124,7 +124,7 @@ def discover_mapping_directories(mappings_dir='mappings', force=False):
     return sorted_wave_pops, skipped
 
 
-def validate_mapping_ordering(mapping_wave_pops, raw_wave_pops):
+def validate_mapping_ordering(mapping_wave_pops, raw_wave_pops, skipped_mappings):
     """
     Validate that mappings form a valid ordered subset of raw data files.
     
@@ -136,6 +136,7 @@ def validate_mapping_ordering(mapping_wave_pops, raw_wave_pops):
     Args:
         mapping_wave_pops: List of (wave, population) from mappings/
         raw_wave_pops: List of (wave, population) from raw-data/
+        skipped_mappings: List of already-processed mapping directory names
         
     Returns:
         tuple: (is_valid, error_message)
@@ -149,6 +150,13 @@ def validate_mapping_ordering(mapping_wave_pops, raw_wave_pops):
         if wp not in raw_set:
             return (False, f"Mapping directory w{wp[0]}_{wp[1]} found but no corresponding raw data file exists")
     
+    # Parse skipped mappings to get their wave-populations
+    skipped_wave_pops = set()
+    for mapping_name in skipped_mappings:
+        parsed = parse_wave_population(mapping_name)
+        if parsed:
+            skipped_wave_pops.add(parsed)
+    
     # Build expected sequence for validation
     # For each wave in mappings, check ordering
     waves_in_mappings = sorted(set(wave for wave, _ in mapping_wave_pops))
@@ -160,15 +168,18 @@ def validate_mapping_ordering(mapping_wave_pops, raw_wave_pops):
                 return (False, f"Wave gap detected: found wave {waves_in_mappings[i+1]} but wave {waves_in_mappings[i]+1} is missing")
     
     # Check within-wave ordering: if public exists, experts must exist first
+    # (either in to-be-processed list OR already processed)
     mapping_dict = defaultdict(list)
     for wave, pop in mapping_wave_pops:
         mapping_dict[wave].append(pop)
     
     for wave, pops in mapping_dict.items():
         if 'public' in pops and 'experts' not in pops:
-            return (False, f"Invalid ordering: w{wave}_public found but w{wave}_experts is missing")
+            # Check if experts was already processed
+            if (wave, 'experts') not in skipped_wave_pops:
+                return (False, f"Invalid ordering: w{wave}_public found but w{wave}_experts is missing")
         
-        # Check they appear in correct order in the list
+        # Check they appear in correct order in the list (if both unprocessed)
         if len(pops) == 2:
             # Find positions in original list
             expert_pos = mapping_wave_pops.index((wave, 'experts'))
@@ -661,7 +672,7 @@ def main():
     
     console.print(f"  Found {len(mapping_wave_pops)} mappings to process")
     
-    is_valid, error_msg = validate_mapping_ordering(mapping_wave_pops, raw_wave_pops)
+    is_valid, error_msg = validate_mapping_ordering(mapping_wave_pops, raw_wave_pops, skipped)
     if not is_valid:
         console.print(f"[red]Error: Invalid mapping ordering:[/red]")
         console.print(f"  {error_msg}")

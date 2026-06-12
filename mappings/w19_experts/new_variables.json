@@ -1,0 +1,1050 @@
+[
+  {
+    "variable_name": "US_2027_Rating100",
+    "question_text": "You rated the political system of the United States today as [QID714-ChoiceNumericEntryValue-1].\n\nUsing the same 0 to 100 scale, what rating would you expect to give the political system of the United States in 2027? - United States in 2027",
+    "description": "Rating of the political system of the United States in 2027.",
+    "quirks": "rating",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "US_2032_Rating100",
+    "question_text": "And still using the 0 to 100 scale, what rating would you expect to give the political system of the United States in 2032? - United States in 2032",
+    "description": "Rating of the political system of the United States in 2032.",
+    "quirks": "rating",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "HUNRating100",
+    "question_text": "Now using the same 0 to 100 scale, where 0 is least democratic and 100 is most democratic, how would you rate the political systems of the following countries? You rated the political system of the United States today as [QID714-ChoiceNumericEntryValue-1]. - Hungary",
+    "description": "Rating of Hungary on a 0 from 100 scale from least democratic to most democratic",
+    "quirks": "rating",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "POLRating100",
+    "question_text": "Now using the same 0 to 100 scale, where 0 is least democratic and 100 is most democratic, how would you rate the political systems of the following countries? You rated the political system of the United States today as [QID714-ChoiceNumericEntryValue-1]. - Poland",
+    "description": "Rating of Poland on a 0 from 100 scale from least democratic to most democratic",
+    "quirks": "rating",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "INDRating100",
+    "question_text": "Now using the same 0 to 100 scale, where 0 is least democratic and 100 is most democratic, how would you rate the political systems of the following countries? You rated the political system of the United States today as [QID714-ChoiceNumericEntryValue-1]. - India",
+    "description": "Rating of India on a 0 from 100 scale from least democratic to most democratic",
+    "quirks": "rating",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "ITALRating100",
+    "question_text": "Now using the same 0 to 100 scale, where 0 is least democratic and 100 is most democratic, how would you rate the political systems of the following countries? You rated the political system of the United States today as [QID714-ChoiceNumericEntryValue-1]. - Italy",
+    "description": "Rating of Italy on a 0 from 100 scale from least democratic to most democratic",
+    "quirks": "rating",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "KENRating100",
+    "question_text": "Now using the same 0 to 100 scale, where 0 is least democratic and 100 is most democratic, how would you rate the political systems of the following countries? You rated the political system of the United States today as [QID714-ChoiceNumericEntryValue-1]. - Kenya",
+    "description": "Rating of Kenya on a 0 from 100 scale from least democratic to most democratic",
+    "quirks": "rating",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "PERURating100",
+    "question_text": "Now using the same 0 to 100 scale, where 0 is least democratic and 100 is most democratic, how would you rate the political systems of the following countries? You rated the political system of the United States today as [QID714-ChoiceNumericEntryValue-1]. - Peru",
+    "description": "Rating of Peru on a 0 from 100 scale from least democratic to most democratic",
+    "quirks": "rating",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_expelllawmakers",
+    "question_text": "Tennessee Republicans expel two Democratic lawmakers from the state Legislature for their role in a pro-gun control protest in the chamber of the state House. Is this normal or abnormal?",
+    "description": "normality of expelling lawmakers for staging a protest in the TN State House",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_expelllawmakers",
+    "question_text": "Tennessee Republicans expel two Democratic lawmakers from the state Legislature for their role in a pro-gun control protest in the chamber of the state House. Is this unimportant or important?",
+    "description": "importance of expelling lawmakers for staging a protest in the TN State House",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "expelllawmakers_comments",
+    "question_text": "Tennessee Republicans expel two Democratic lawmakers from the state Legislature for their role in a pro-gun control protest in the chamber of the state House. Please comment on your responses above (optional).",
+    "description": "comments on expelling lawmakers for staging a protest in the TN State House",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_trumpretribution",
+    "question_text": "Speaking about a potential second term, former president Trump declares: 'I am your justice. And for those who have been wronged and betrayed, I am your retribution.' Is this normal or abnormal?",
+    "description": "normality of President Trump declaring retribution on political enemies in a hypothetical second term",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_trumpretribution",
+    "question_text": "Speaking about a potential second term, former president Trump declares: 'I am your justice. And for those who have been wronged and betrayed, I am your retribution.' Is this unimportant or important?",
+    "description": "importance of President Trump declaring retribution on political enemies in a hypothetical second term",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "trumpretribution_comments",
+    "question_text": "Speaking about a potential second term, former president Trump declares: 'I am your justice. And for those who have been wronged and betrayed, I am your retribution.' Please comment on your responses above (optional).",
+    "description": "comments on President Trump declaring retribution on political enemies in a hypothetical second term",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_debtceilingdeal",
+    "question_text": "A few days before the U.S. was set to default on its debt, congressional Republicans and the Biden administration agree on a deal to raise the debt ceiling in exchange for spending limits. Is this normal or abnormal?",
+    "description": "normality of a deal raising the debt ceiling in exchange for spending limits",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_debtceilingdeal",
+    "question_text": "A few days before the U.S. was set to default on its debt, congressional Republicans and the Biden administration agree on a deal to raise the debt ceiling in exchange for spending limits. Is this unimportant or important?",
+    "description": "importance of a deal raising the debt ceiling in exchange for spending limits",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "debtceilingdeal_comments",
+    "question_text": "A few days before the U.S. was set to default on its debt, congressional Republicans and the Biden administration agree on a deal to raise the debt ceiling in exchange for spending limits. Please comment on your responses above (optional).",
+    "description": "comments on a deal raising the debt ceiling in exchange for spending limits",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_ALmapstrikedown",
+    "question_text": "The Supreme Court strikes down Alabama's congressional map because it limited the political power exercised by Black voters. Is this normal or abnormal?",
+    "description": "normality of the Supreme Court striking down Alabama's congressional map for limiting the political power of Black voters",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_ALmapstrikedown",
+    "question_text": "The Supreme Court strikes down Alabama's congressional map because it limited the political power exercised by Black voters. Is this unimportant or important?",
+    "description": "importance of the Supreme Court striking down Alabama's congressional map for limiting the political power of Black voters",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "ALmapstrikedown_comments",
+    "question_text": "The Supreme Court strikes down Alabama's congressional map because it limited the political power exercised by Black voters. Please comment on your responses above (optional).",
+    "description": "comments on the Supreme Court striking down Alabama's congressional map for limiting the political power of Black voters",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_dragprotests",
+    "question_text": "As the issue of LGBTQ rights rises in salience, drag show events in multiple states attract protests. Is this normal or abnormal?",
+    "description": "normality of protests to LGBTQ drag shows",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_dragprotests",
+    "question_text": "As the issue of LGBTQ rights rises in salience, drag show events in multiple states attract protests. Is this unimportant or important?",
+    "description": "importance of protests to LGBTQ drag shows",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "dragprotests_comments",
+    "question_text": "As the issue of LGBTQ rights rises in salience, drag show events in multiple states attract protests. Please comment on your responses above (optional).",
+    "description": "comments on protests to LGBTQ drag shows",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_gaymarriage",
+    "question_text": "The U.S. Congress passes a bill that protects same-sex marriage. Is this normal or abnormal?",
+    "description": "normality of Congressional same-sex marriage protection",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_gaymarriage",
+    "question_text": "The U.S. Congress passes a bill that protects same-sex marriage. Is this unimportant or important?",
+    "description": "importance of Congressional same-sex marriage protection",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "gaymarriage_comments",
+    "question_text": "The U.S. Congress passes a bill that protects same-sex marriage. Please comment on your responses above (optional).",
+    "description": "comments on Congressional same-sex marriage protection",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_Santos",
+    "question_text": "A journalistic investigation reveals that George Santos, recently elected to represent New York's 3rd congressional district, repeatedly lied about his resume during the campaign. Is this normal or abnormal?",
+    "description": "normality of Santos resume fraud",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_Santos",
+    "question_text": "A journalistic investigation reveals that George Santos, recently elected to represent New York's 3rd congressional district, repeatedly lied about his resume during the campaign. Is this unimportant or important?",
+    "description": "importance of Santos resume fraud",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "Santos_comments",
+    "question_text": "A journalistic investigation reveals that George Santos, recently elected to represent New York's 3rd congressional district, repeatedly lied about his resume during the campaign. Please comment on your responses above (optional).",
+    "description": "comments on Santos resume fraud",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_chinaballoon",
+    "question_text": "A Chinese spy balloon traverses the continental U.S. before the U.S. military shoots it down over the Atlantic Ocean. Is this normal or abnormal?",
+    "description": "normality of Chinese spy balloon",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_chinaballoon",
+    "question_text": "A Chinese spy balloon traverses the continental U.S. before the U.S. military shoots it down over the Atlantic Ocean. Is this unimportant or important?",
+    "description": "importance of Chinese spy balloon",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "chinaballoon_comments",
+    "question_text": "A Chinese spy balloon traverses the continental U.S. before the U.S. military shoots it down over the Atlantic Ocean. Please comment on your responses above (optional).",
+    "description": "comments on Chinese spy balloon",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_taiwan_armssales",
+    "question_text": "The Biden administration approves the sale of over $600 million worth of weapons to Taiwan as tensions mount with China. Is this normal or abnormal?",
+    "description": "normality of arms sales to Taiwan",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_taiwan_armssales",
+    "question_text": "The Biden administration approves the sale of over $600 million worth of weapons to Taiwan as tensions mount with China. Is this unimportant or important?",
+    "description": "importance of arms sales to Taiwan",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "taiwan_armssales_comments",
+    "question_text": "The Biden administration approves the sale of over $600 million worth of weapons to Taiwan as tensions mount with China. Please comment on your responses above (optional).",
+    "description": "comments on arms sales to Taiwan",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_mt_tiktokban",
+    "question_text": "Montana bans the popular mobile application TikTok amid mounting concerns about user privacy and its Chinese ownership. Is this normal or abnormal?",
+    "description": "normality of Montana's tiktok ban",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_mt_tiktokban",
+    "question_text": "Montana bans the popular mobile application TikTok amid mounting concerns about user privacy and its Chinese ownership. Is this unimportant or important?",
+    "description": "importance of Montana's tiktok ban",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "mt_tiktokban_comments",
+    "question_text": "Montana bans the popular mobile application TikTok amid mounting concerns about user privacy and its Chinese ownership. Please comment on your responses above (optional).",
+    "description": "comments on Montana's tiktok ban",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_Paxtonbribes",
+    "question_text": "Texas Attorney General Ken Paxton, a Republican, is impeached by the Republican majority in the state House of Representatives following accusations of bribery and obstruction of justice. Is this normal or abnormal?",
+    "description": "normality of Paxton's impeachment",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_Paxtonbribes",
+    "question_text": "Texas Attorney General Ken Paxton, a Republican, is impeached by the Republican majority in the state House of Representatives following accusations of bribery and obstruction of justice. Is this unimportant or important?",
+    "description": "importance of Paxton's impeachment",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "Paxtonbribes_comments",
+    "question_text": "Texas Attorney General Ken Paxton, a Republican, is impeached by the Republican majority in the state House of Representatives following accusations of bribery and obstruction of justice. Please comment on your responses above (optional).",
+    "description": "comments on Paxton's impeachment",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_Trump_targeting_Biden",
+    "question_text": "Former president Donald Trump vows to appoint a special prosecutor to 'go after' Joe Biden if he is re-elected. Is this normal or abnormal?",
+    "description": "normality of Trump vowing to target Biden",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_Trump_targeting_Biden",
+    "question_text": "Former president Donald Trump vows to appoint a special prosecutor to 'go after' Joe Biden if he is re-elected. Is this unimportant or important?",
+    "description": "importance of Trump vowing to target Biden",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "Trump_targeting_Biden_comments",
+    "question_text": "Former president Donald Trump vows to appoint a special prosecutor to 'go after' Joe Biden if he is re-elected. Please comment on your responses above (optional).",
+    "description": "comments on Trump vowing to target Biden",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_McCarthy_appointment",
+    "question_text": "Following a lengthy confrontation with ultraconservative members of the House, representative Kevin McCarthy is elected Speaker of the House on the 15th ballot -- the longest delay since 1859. Is this normal or abnormal?",
+    "description": "normality of McCarthy's appointment delay",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_McCarthy_appointment",
+    "question_text": "Following a lengthy confrontation with ultraconservative members of the House, representative Kevin McCarthy is elected Speaker of the House on the 15th ballot -- the longest delay since 1859. Is this unimportant or important?",
+    "description": "importance of McCarthy's appointment delay",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "McCarthy_appointment_comments",
+    "question_text": "Following a lengthy confrontation with ultraconservative members of the House, representative Kevin McCarthy is elected Speaker of the House on the 15th ballot -- the longest delay since 1859. Please comment on your responses above (optional).",
+    "description": "comments on McCarthy's appointment delay",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_HBiden_pleadeal",
+    "question_text": "Hunter Biden, the son of President Joe Biden, agrees to a plea deal with federal prosecutors following accusations that he illegally acquired a firearm and committed tax crimes. Is this normal or abnormal?",
+    "description": "normality of Hunter Biden's plea deal",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_HBiden_pleadeal",
+    "question_text": "Hunter Biden, the son of President Joe Biden, agrees to a plea deal with federal prosecutors following accusations that he illegally acquired a firearm and committed tax crimes. Is this unimportant or important?",
+    "description": "importance of Hunter Biden's plea deal",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "HBiden_pleadeal_comments",
+    "question_text": "Hunter Biden, the son of President Joe Biden, agrees to a plea deal with federal prosecutors following accusations that he illegally acquired a firearm and committed tax crimes. Please comment on your responses above (optional).",
+    "description": "comments on Hunter Biden's plea deal",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_Trump_electionfraud_socialpost",
+    "question_text": "In a social media post, former president Trump asserts that election fraud 'allows for the termination of all rules, regulations, and articles, even those found in the Constitution.' Is this normal or abnormal?",
+    "description": "normality of Trump's social post asserting election fraud permits other rule violations",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_Trump_electionfraud_socialpost",
+    "question_text": "In a social media post, former president Trump asserts that election fraud 'allows for the termination of all rules, regulations, and articles, even those found in the Constitution.' Is this unimportant or important?",
+    "description": "importance of Trump's social post asserting election fraud permits other rule violations",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "Trump_electionfraud_socialpost_comments",
+    "question_text": "In a social media post, former president Trump asserts that election fraud 'allows for the termination of all rules, regulations, and articles, even those found in the Constitution.' Please comment on your responses above (optional).",
+    "description": "comments on Trump's social post asserting election fraud permits other rule violations",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_Schiff_censured",
+    "question_text": "Republicans in the U.S. House of Representatives vote to censure Adam Schiff over his role in congressional investigations of former president Trump. Is this normal or abnormal?",
+    "description": "normality of Republicans censuring Adam Schiff for his role in investigating Trump",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_Schiff_censured",
+    "question_text": "Republicans in the U.S. House of Representatives vote to censure Adam Schiff over his role in congressional investigations of former president Trump. Is this unimportant or important?",
+    "description": "importance of Republicans censuring Adam Schiff for his role in investigating Trump",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "Schiff_censured_comments",
+    "question_text": "Republicans in the U.S. House of Representatives vote to censure Adam Schiff over his role in congressional investigations of former president Trump. Please comment on your responses above (optional).",
+    "description": "comments on Republicans censuring Adam Schiff for his role in investigating Trump",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_independent_state_legislatures",
+    "question_text": "The Supreme Court rules against the 'independent state legislature' theory, which asserts that the actions of state legislatures in regulating elections, including the drawing of electoral maps, cannot be reviewed by the courts. Is this normal or abnormal?",
+    "description": "normality of SCOTUS ruling against independent state legislature theory",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_maralago_documents",
+    "question_text": "President Trump stores classified documents he was not allowed to retain after leaving office in his Mar-a-Lago estate. Is this unimportant or important?",
+    "description": "importance of Trump illegally storing classified documents at Mar-a-Lago",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "comments_maralago_documents",
+    "question_text": "President Trump stores classified documents he was not allowed to retain after leaving office in his Mar-a-Lago estate. Please comment on your responses above (optional).",
+    "description": "comments on Trump illegally storing classified documents at Mar-a-Lago",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_maralago_documents",
+    "question_text": "President Trump stores classified documents he was not allowed to retain after leaving office in his Mar-a-Lago estate. Is this normal or abnormal?",
+    "description": "normality of Trump illegally storing classified documents at Mar-a-Lago",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_independent_state_legislatures",
+    "question_text": "The Supreme Court rules against the 'independent state legislature' theory, which asserts that the actions of state legislatures in regulating elections, including the drawing of electoral maps, cannot be reviewed by the courts. Is this unimportant or important?",
+    "description": "importance of SCOTUS ruling against independent state legislature theory",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "independent_state_legislatures_comments",
+    "question_text": "The Supreme Court rules against the 'independent state legislature' theory, which asserts that the actions of state legislatures in regulating elections, including the drawing of electoral maps, cannot be reviewed by the courts. Please comment on your responses above (optional).",
+    "description": "comments on SCOTUS ruling against independent state legislature theory",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_Trump_hushmoney",
+    "question_text": "President Trump makes hush money payments just before the 2016 election to an adult film star. Is this normal or abnormal?",
+    "description": "normality of Trump paying hush money to an adult film star before the 2016 election",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_Trump_hushmoney",
+    "question_text": "President Trump makes hush money payments just before the 2016 election to an adult film star. Is this unimportant or important?",
+    "description": "importance of Trump paying hush money to an adult film star before the 2016 election",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "Trump_hushmoney_comments",
+    "question_text": "President Trump makes hush money payments just before the 2016 election to an adult film star. Please comment on your responses above (optional).",
+    "description": "comments on Trump paying hush money to an adult film star before the 2016 election",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_desantis_disneyboard",
+    "question_text": "After appointing conservative allies to a new state-appointed board regulating Disney 's Reedy Creek Improvement District, Florida governor Ron DeSantis says 'I think all of these board members very much would like to see the type of entertainment that all families can appreciate.' Is this normal or abnormal?",
+    "description": "normality of DeSantis admitting he appointed conservatives to a Disney-regulating board to control entertainment content",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_desantis_disneyboard",
+    "question_text": "After appointing conservative allies to a new state-appointed board regulating Disney 's Reedy Creek Improvement District, Florida governor Ron DeSantis says 'I think all of these board members very much would like to see the type of entertainment that all families can appreciate.' Is this unimportant or important?",
+    "description": "importance of DeSantis admitting he appointed conservatives to a Disney-regulating board to control entertainment content",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "desantis_disneyboard_comments",
+    "question_text": "After appointing conservative allies to a new state-appointed board regulating Disney 's Reedy Creek Improvement District, Florida governor Ron DeSantis says 'I think all of these board members very much would like to see the type of entertainment that all families can appreciate.' Please comment on your responses above (optional).",
+    "description": "comments on DeSantis admitting he appointed conservatives to a Disney-regulating board to control entertainment content",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "normality_pelosi_intruder",
+    "question_text": "Paul Pelosi, the husband of then-House speaker Nancy Pelosi, is attacked and seriously injured by a home intruder who wanted to kidnap Nancy Pelosi. Is this normal or abnormal?",
+    "description": "normality of Paul Pelosi being injured in a home invasion intended to kidnap Nancy Pelosi",
+    "quirks": "norm",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "importance_pelosi_intruder",
+    "question_text": "Paul Pelosi, the husband of then-House speaker Nancy Pelosi, is attacked and seriously injured by a home intruder who wanted to kidnap Nancy Pelosi. Is this unimportant or important?",
+    "description": "importance of Paul Pelosi being injured in a home invasion intended to kidnap Nancy Pelosi",
+    "quirks": "importance",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "pelosi_intruder_comments",
+    "question_text": "Paul Pelosi, the husband of then-House speaker Nancy Pelosi, is attacked and seriously injured by a home intruder who wanted to kidnap Nancy Pelosi. Please comment on your responses above (optional).",
+    "description": "comments on Paul Pelosi being injured in a home invasion intended to kidnap Nancy Pelosi",
+    "quirks": "comments",
+    "battery_name": "normality and importance of events july 2023",
+    "type": "text"
+  },
+  {
+    "variable_name": "threats_binary_hushmoneyindictment",
+    "question_text": "Former president Donald Trump is indicted by New York County District Attorney Alvin Bragg for falsification of business records in relation to a hush money payment to Stormy Daniels during the 2016 election campaign",
+    "description": "whether Trump's indictment for hush money payments to Stormy Daniels is a threat, benefit, or has no impact on democracy",
+    "quirks": "recent timeframe, binary answer",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threats_binary_classifieddocsindictment",
+    "question_text": "Former president Donald Trump is indicted by special counsel Jack Smith over his handling of classified documents after leaving the White House",
+    "description": "whether Trump's indictment for handling classified documents is a threat, benefit, or has no impact on democracy",
+    "quirks": "recent timeframe, binary answer",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threats_binary_gopchallengers2024",
+    "question_text": "Numerous Republican candidates enter the 2024 presidential race, joining Donald Trump, Ron DeSantis, and Nikki Haley",
+    "description": "whether many Republican candidates entering the 2024 presidential race is a threat, benefit, or has no impact on democracy",
+    "quirks": "recent timeframe, binary answer",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threats_binary_feinstein",
+    "question_text": "Senator Dianne Feinstein refuses to resign and returns to Washington following a lengthy health-related absence",
+    "description": "whether Senator Feinstein refusing to resign is a threat, benefit, or has no impact on democracy",
+    "quirks": "recent timeframe, binary answer",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threats_binary_Biden_semifascist",
+    "question_text": "President Joe Biden calls MAGA Republicans 'semi-fascist'",
+    "description": "whether Biden calling MAGA Republicans 'semi-fascist' is a threat, benefit, or has no impact on democracy",
+    "quirks": "recent timeframe, binary answer",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threats_binary_nolabels",
+    "question_text": "The group No Labels seeks to secure ballot access to potentially challenge the major-party presidential candidates next year",
+    "description": "whether No Labels challenging major-party candidates is a threat, benefit, or has no impact on democracy",
+    "quirks": "recent timeframe, binary answer",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threats_binary_weaponizationcommittee",
+    "question_text": "The House Committee on the Weaponization of the Federal Government conducts investigations and holds hearings",
+    "description": "whether the House Committee on the Weaponization of the Federal Government operations are a threat, benefit, or have no impact on democracy",
+    "quirks": "recent timeframe, binary answer",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_hushmoneyindictment",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Former president Donald Trump is indicted by New York County District Attorney Alvin Bragg for falsification of business records in relation to a hush money payment to Stormy Daniels during the 2016 election campaign",
+    "description": "the extent to which Trump's hush money indictment benefits democracy",
+    "quirks": "benefit detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_classifieddocs_indictment",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Former president Donald Trump is indicted by special counsel Jack Smith over his handling of classified documents after leaving the White House",
+    "description": "the extent to which Trump's classified document handling indictment benefits democracy",
+    "quirks": "benefit detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_gopchallengers2024",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Numerous Republican candidates enter the 2024 presidential race, joining Donald Trump, Ron DeSantis, and Nikki Haley",
+    "description": "the extent to which many Republican candidates entering the 2024 presidential race benefits democracy",
+    "quirks": "benefit detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_feinstein",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - Senator Dianne Feinstein refuses to resign and returns to Washington following a lengthy health-related absence",
+    "description": "the extent to which Senator Feinstein refusing to resign benefits democracy",
+    "quirks": "benefit detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_Biden_semifascist",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - President Joe Biden calls MAGA Republicans 'semi-fascist'",
+    "description": "the extent to which Biden calling MAGA Republicans 'semi-fascist' benefits democracy",
+    "quirks": "benefit detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_nolabels",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The group No Labels seeks to secure ballot access to potentially challenge the major-party presidential candidates next year",
+    "description": "the extent to No Labels attempting to get on the ballot benefits democracy",
+    "quirks": "benefit detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_weaponizationcommittee",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The House Committee on the Weaponization of the Federal Government conducts investigations and holds hearings",
+    "description": "the extent to the operations of the House Committee on the Weaponization of the Federal Government benefits democracy",
+    "quirks": "benefit detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_hushmoneyindictment",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Former president Donald Trump is indicted by New York County District Attorney Alvin Bragg for falsification of business records in relation to a hush money payment to Stormy Daniels during the 2016 election campaign",
+    "description": "the extent to which Trump's hush money indictment threatens democracy",
+    "quirks": "threat detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_classifieddocs_indictment",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Former president Donald Trump is indicted by special counsel Jack Smith over his handling of classified documents after leaving the White House",
+    "description": "the extent to which Trump's classified document handling indictment threatens democracy",
+    "quirks": "threat detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_gopchallengers2024",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Numerous Republican candidates enter the 2024 presidential race, joining Donald Trump, Ron DeSantis, and Nikki Haley",
+    "description": "the extent to which many Republican candidates entering the 2024 presidential race threatens democracy",
+    "quirks": "threat detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_feinstein",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - Senator Dianne Feinstein refuses to resign and returns to Washington following a lengthy health-related absence",
+    "description": "the extent to which Senator Feinstein refusing to resign threatens democracy",
+    "quirks": "threat detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_Biden_semifascist",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - President Joe Biden calls MAGA Republicans 'semi-fascist'",
+    "description": "the extent to which Biden calling MAGA Republicans 'semi-fascist' threatens democracy",
+    "quirks": "threat detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_nolabels",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The group No Labels seeks to secure ballot access to potentially challenge the major-party presidential candidates next year",
+    "description": "the extent to No Labels attempting to get on the ballot threatens democracy",
+    "quirks": "threat detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_weaponizationcommittee",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The House Committee on the Weaponization of the Federal Government conducts investigations and holds hearings",
+    "description": "the extent to the operations of the House Committee on the Weaponization of the Federal Government threatens democracy",
+    "quirks": "threat detail",
+    "battery_name": "assessing recent events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "future_binary_trumpnom",
+    "question_text": "Donald Trump is nominated as the Republican candidate for president in the 2024 election",
+    "description": "whether a future 2024 Trump nomination benefits, threatens, or does not impact democracy",
+    "quirks": "binary",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "future_binary_desantisnom",
+    "question_text": "Ron DeSantis is nominated as the Republican candidate for president in the 2024 election",
+    "description": "whether a future 2024 DeSantis nomination benefits, threatens, or does not impact democracy",
+    "quirks": "binary",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "future_binary_bidennom",
+    "question_text": "Joe Biden is nominated as the Democratic candidate for president in the 2024 election",
+    "description": "whether a future 2024 Biden nomination benefits, threatens, or does not impact democracy",
+    "quirks": "binary",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "future_benefit_detail_trumpnom",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. Donald Trump is nominated as the Republican candidate for president in the 2024 election",
+    "description": "the extent to which a future 2024 Trump nomination benefits democracy",
+    "quirks": "benefit detailed",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "future_benefit_detail_desantisnom",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. Ron DeSantis is nominated as the Republican candidate for president in the 2024 election",
+    "description": "the extent to which a future 2024 DeSantis nomination benefits democracy",
+    "quirks": "benefit detailed",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "future_benefit_detail_bidennom",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. Joe Biden is nominated as the Democratic candidate for president in the 2024 election",
+    "description": "the extent to which a future 2024 Biden nomination benefits democracy",
+    "quirks": "benefit detailed",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "future_threat_detail_trumpnom",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. Donald Trump is nominated as the Republican candidate for president in the 2024 election",
+    "description": "the extent to which a future 2024 Trump nomination threatens democracy",
+    "quirks": "threat detailed",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "future_threat_detail_desantisnom",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. Ron DeSantis is nominated as the Republican candidate for president in the 2024 election",
+    "description": "the extent to which a future 2024 DeSantis nomination threatens democracy",
+    "quirks": "threat detailed",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "future_threat_detail_bidennom",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. Joe Biden is nominated as the Democratic candidate for president in the 2024 election",
+    "description": "the extent to which a future 2024 Biden nomination threatens democracy",
+    "quirks": "threat detailed",
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "biden_crime",
+    "question_text": "In thinking about Joe Biden's handling of classified documents upon leaving the White House in 2017 at the end of his term as Vice President, do you think he committed a crime, or not?",
+    "description": "whether Biden committed a crime in handling classified documents when leaving the White House in 2017",
+    "quirks": "binary",
+    "battery_name": "biden liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "biden_crime_yes",
+    "question_text": "You said Joe Biden's handling of classified documents is a crime. In your view, what is the appropriate punishment for this conduct if Biden were convicted?",
+    "description": "what the punishment should be for Biden's alleged crimes when handling classifieds in 2017",
+    "quirks": "scalar answers",
+    "battery_name": "biden liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "biden_crime_no",
+    "question_text": "You said Joe Biden's handling of classified documents is not a crime. Which of the following best describes your view of these allegations?",
+    "description": "whether Biden committed the alleged actions or not, regardless of their criminal status",
+    "quirks": "binary",
+    "battery_name": "biden liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_overturn_punishment",
+    "question_text": "You said former president Trump's efforts to change the result of the 2020 presidential election is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+    "description": "appropriate punishment for Trump's attempt to overturn the 2020 election",
+    "quirks": "scalar answers",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_overturn_no",
+    "question_text": "You said former president Trump's efforts to change the result of the 2020 presidential election is not a crime. Which of the following best describes your view of these allegations?",
+    "description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+    "quirks": "binary",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_j6_punishment",
+    "question_text": "You said former president Trump's role in the events of January 6, 2021 is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+    "description": "appropriate punishment for Trump's involvement in jan 6",
+    "quirks": "scalar answers",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_j6_no",
+    "question_text": "You said former president Trump's role in the events of January 6, 2021 is not a crime. Which of the following best describes your view of these allegations?",
+    "description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+    "quirks": "binary",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_crime_stormy",
+    "question_text": "In thinking about former President Trump's payment of hush money to an adult film actress, do you think he committed a crime, or not?",
+    "description": "whether Trump committed a crime when paying hush money to an adult film actress",
+    "quirks": "binary",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_crime_stormy_punishment",
+    "question_text": "You said former president Trump's payment of hush money to an adult film actress is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+    "description": "appropriate punishment for Trump's alleged crime when paying hush money to an adult film actress",
+    "quirks": "scalar answers",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_crime_stormy_no",
+    "question_text": "You said former president Trump's payment of hush money to an adult film actress is not a crime. Which of the following best describes your view of these allegations?",
+    "description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+    "quirks": "binary",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_crime_stormy_indict",
+    "question_text": "How much do you agree or disagree with the following statement? Trump would not have been prosecuted for paying hush money to an adult film actress if he were someone else.",
+    "description": "whether Trump would be prosecuted for his hush money payments if he were someone else",
+    "quirks": "scalar answers",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_crime_docs_punishment",
+    "question_text": "You said former president Trump's handling of classified documents after leaving the White House is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+    "description": "appropriate punishment for Trump's alleged crime when handling classifieds after leaving the White House",
+    "quirks": "scalar answers",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_crime_docs_no",
+    "question_text": "You said former president Trump's handling of classified documents after leaving the White House is not a crime. Which of the following best describes your view of these allegations?",
+    "description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+    "quirks": "binary",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_crime_docs_indict",
+    "question_text": "How much do you agree or disagree with the following statement? Trump would not have been prosecuted for his handling of classified documents if he were someone else.",
+    "description": "whether Trump would be prosecuted for his handling of classifieds if he were someone else",
+    "quirks": "scalar answers",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "docs1_crime_punishment",
+    "question_text": "The indictment alleges that former president Trump... deliberately brought classified documents to his Mar-a-Lago resort upon leaving the White House in January 2021. If this allegation were true, what do you think would be the appropriate punishment?",
+    "description": "whether hypothetically, if guilty, Trump should be prosecuted for taking classifieds to Mar-a-Lago",
+    "quirks": "scalar answers",
+    "battery_name": "trump docs crime",
+    "type": "text"
+  },
+  {
+    "variable_name": "docs1_crime_true",
+    "question_text": "The indictment alleges that former president Trump... deliberately brought classified documents to his Mar-a-Lago resort upon leaving the White House in January 2021. Do you believe that this allegation is true, or not?",
+    "description": "whether Trump took classifieds to Mar-a-Lago",
+    "quirks": "scalar answers",
+    "battery_name": "trump docs crime",
+    "type": "text"
+  },
+  {
+    "variable_name": "docs2_crime_punishment",
+    "question_text": "The indictment alleges that former president Trump... stored classified documents in unsecured locations, including a ballroom and a bathroom at his Mar-a-Lago resort. If this allegation were true, what do you think would be the appropriate punishment?",
+    "description": "whether hypothetically, if guilty, Trump should be prosecuted for storing classifieds in unsecured locations at Mar-a-Lago",
+    "quirks": "scalar answers",
+    "battery_name": "trump docs crime",
+    "type": "text"
+  },
+  {
+    "variable_name": "docs2_crime_true",
+    "question_text": "The indictment alleges that former president Trump... stored classified documents in unsecured locations, including a ballroom and a bathroom at his Mar-a-Lago resort. Do you believe that this allegation is true, or not?",
+    "description": "whether Trump stored classifieds in unsecured locations at Mar-a-Lago",
+    "quirks": "scalar answers",
+    "battery_name": "trump docs crime",
+    "type": "text"
+  },
+  {
+    "variable_name": "docs3_crime_punishment",
+    "question_text": "The indictment alleges that former president Trump... showed classified documents to people with no security clearance. If this allegation were true, what do you think would be the appropriate punishment?",
+    "description": "whether hypothetically, if guilty, Trump should be prosecuted for showing classifieds to people with no clearance",
+    "quirks": "scalar answers",
+    "battery_name": "trump docs crime",
+    "type": "text"
+  },
+  {
+    "variable_name": "docs3_crime_true",
+    "question_text": "The indictment alleges that former president Trump... showed classified documents to people with no security clearance. Do you believe that this allegation is true, or not?",
+    "description": "whether Trump showed classifieds to people with no clearance",
+    "quirks": "scalar answers",
+    "battery_name": "trump docs crime",
+    "type": "text"
+  },
+  {
+    "variable_name": "docs4_crime_punishment",
+    "question_text": "The indictment alleges that former president Trump... suggested that his attorney hide or destroy classified documents before federal authorities could recover them. If this allegation were true, what do you think would be the appropriate punishment?",
+    "description": "whether hypothetically, if guilty, Trump should be prosecuted for suggesting that his attorney should obstruct classifieds before federal seizure",
+    "quirks": "scalar answers",
+    "battery_name": "trump docs crime",
+    "type": "text"
+  },
+  {
+    "variable_name": "docs4_crime_true",
+    "question_text": "The indictment alleges that former president Trump... suggested that his attorney hide or destroy classified documents before federal authorities could recover them. Do you believe that this allegation is true, or not?",
+    "description": "whether Trump suggested that his attorney should obstruct classifieds before federal seizure",
+    "quirks": "scalar answers",
+    "battery_name": "trump docs crime",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_formerpres_prosecution_standard",
+    "question_text": "Regardless of your views of former president Donald Trump or the cases against him, which of the following comes closest to your view on the legal standards that should be applied to prosecutions of a former president?",
+    "description": "what evidentiary standard should apply when prosecuting a former president",
+    "quirks": "categorical",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_indict_evidence_strength_compare",
+    "question_text": "Regarding the strength of evidence, which statement comes closer to your view?",
+    "description": "whether the hush money indictment or the classified documents indictment has stronger evidence against Trump",
+    "quirks": "categorical",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_indict_conviction_probability_compare",
+    "question_text": "Regarding the probability of conviction, which statement comes closer to your view?",
+    "description": "whether Trump is more likely to be convicted in the hush money case or the classified documents case",
+    "quirks": "categorical",
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "media_trump_candidacy_coverage",
+    "question_text": "As you may know, there have been debates about the best approach to covering Donald Trump\u2019s candidacy in the 2024 presidential election. Which of the following best represents your view of how his candidacy should be covered by the news media?",
+    "description": "how the news media should cover Trump's 2024 presidential candidacy",
+    "quirks": "categorical",
+    "battery_name": "media coverage of trump candidacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "expert_vdem_invite",
+    "question_text": "Have you ever been invited to participate as an expert coder in the Varieties of Democracy (V-Dem) project?",
+    "description": "whether the expert has been invited to participate as a V-Dem expert coder",
+    "quirks": "binary",
+    "battery_name": "expert covariates",
+    "type": "text"
+  },
+  {
+    "variable_name": "expert_vdem_participate",
+    "question_text": "Have you ever agreed to participate in the Varieties of Democracy (V-Dem) project as an expert coder?",
+    "description": "whether the expert has agreed to participate as a V-Dem expert coder",
+    "quirks": "binary",
+    "battery_name": "expert covariates",
+    "type": "text"
+  },
+  {
+    "variable_name": "expert_vdem_would",
+    "question_text": "If V-Dem asked you to participate as an expert coder, would you do so?",
+    "description": "whether the expert would agree to participate as a V-Dem expert coder if asked",
+    "quirks": "binary",
+    "battery_name": "expert covariates",
+    "type": "text"
+  },
+  {
+    "variable_name": "expert_vdem_countries",
+    "question_text": "For which country (or countries) would you be able to serve as an expert cover for V-Dem?",
+    "description": "which countries the expert could cover as a V-Dem expert coder",
+    "quirks": "free response",
+    "battery_name": "expert covariates",
+    "type": "text"
+  }
+]

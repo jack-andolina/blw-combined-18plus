@@ -311,17 +311,28 @@ The `psql` command-line tool uses a pager (like `less`) that switches to an alte
    - VS Code PostgreSQL extension provides MCP (Model Context Protocol) tools
    - Best for interactive database exploration and one-off queries
    - Provides automatic schema validation and query planning
-   - **One-time setup required:**
-     1. List profiles: `mcp_postgresql_mc_pgsql_list_connection_profiles`
-     2. Connect: `mcp_postgresql_mc_pgsql_connect` with the profile ID
-     3. Once connected, use for all queries in the session
+   - **Per-session workflow (Copilot does this automatically):**
+     1. Load tools: `tool_search` with query "postgresql mcp" (only needed if tools not already loaded)
+     2. List profiles: `mcp_pgsql-tools_pgsql_list_connection_profiles`
+     3. Connect: `mcp_pgsql-tools_pgsql_connect` with the profile ID
+     4. Once connected, use for all queries in the session
    - **Available tools:**
-     - `mcp_postgresql_mc_pgsql_query`: Run SELECT queries with automatic validation
-     - `mcp_postgresql_mc_pgsql_db_context`: Get complete database schema
-     - `mcp_postgresql_mc_pgsql_query_plan`: Analyze query performance
-   - **Example:**
+     - `mcp_pgsql-tools_pgsql_query`: Run SELECT queries with automatic validation
+     - `mcp_pgsql-tools_pgsql_db_context`: Get complete database schema
+     - `mcp_pgsql-tools_pgsql_query_plan`: Analyze query performance
+     - `mcp_pgsql-tools_pgsql_modify`: Run INSERT/UPDATE/DELETE/DDL statements
+     - `mcp_pgsql-tools_pgsql_list_databases`: List available databases
+     - `mcp_pgsql-tools_pgsql_disconnect`: Close connection
+   - **Example workflow:**
      ```
-     Query: SELECT variable_name, question_text FROM variables WHERE battery_name = 'partisanship and ideology'
+     1. tool_search("postgresql mcp")  # Load deferred tools
+     2. mcp_pgsql-tools_pgsql_list_connection_profiles()
+     3. mcp_pgsql-tools_pgsql_connect(profileId="...")
+     4. mcp_pgsql-tools_pgsql_query(
+          connectionId="mcp://...",
+          query="SELECT variable_name, question_text FROM variables WHERE battery_name = 'partisanship and ideology'",
+          ...
+        )
      ```
 
 2. **Python with `db_utils.py`** (RECOMMENDED for scripting):

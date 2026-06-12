@@ -1,0 +1,37 @@
+[
+{
+  "battery_name": "normality and importance of events july 2023",
+  "description": "asks respondents about the normality and importance of recent events and patterns",
+  "question_prefix": "statements of recent events",
+  "description_prefix": "On the following screens you will see a list of 6 recent events that have taken place since our last expert survey (randomly selected from a list of 21 events; the full list will be available at the end of the survey). We ask that you please rate these events using the following two scales. Normal or Abnormal, where 1 is business as usual for a presidential administration, like vetoing a bill or appointing a cabinet, and 5 is highly unusual for American democracy, like Iran-Contra or ordering newspapers to halt the publication of the Pentagon Papers. Unimportant or Important, where 1 has limited or no consequences for the federal government, like the first family's pets or the menu for a state dinner, and 5 creates a significant or lasting change, like the establishment of Social Security or the Voting Rights Act. We also welcome any comments you may have that explain your evaluation."
+},
+
+{
+  "battery_name": "assessing recent events as threats to democracy",
+  "description": "asks respondents whether and to what extent recent events are threats to democracy",
+  "question_prefix": "What impact (if any) has each had on American democracy?",
+  "description_prefix": "In this section of the survey, we ask you to assess a series of events that recently occurred."
+},
+
+{
+  "battery_name": "biden liability and accountability",
+  "description": "asks respondents whether Biden committed crimes and what their punishment should be",
+  "question_prefix": "do you think he committed a crime, or not?",
+  "description_prefix": "In thinking about Joe Biden's handling of classified documents upon leaving the White House in 2017 at the end of his term as Vice President..."
+},
+
+{
+  "battery_name": "trump docs crime",
+  "description": "asks respondents whether they believe allegations in Trump's indictment and what the punishment should hypothetically be for them",
+  "question_prefix": "The indictment alleges that former president Trump...",
+  "description_prefix": "Former president Trump was indicted in June by federal prosecutors over his handling of classified documents after leaving the White House. In the indictment, prosecutors made a series of specific claims regarding Trump’s behavior. In the next section, we will ask you some questions about these claims."
+},
+
+{
+  "battery_name": "media coverage of trump candidacy",
+  "description": "asks respondents how the news media should cover Trump's 2024 presidential candidacy",
+  "question_prefix": "As you may know, there have been debates about the best approach to covering Donald Trump’s candidacy in the 2024 presidential election.",
+  "description_prefix": "In this section, we ask respondents how the news media should approach coverage of Donald Trump's 2024 presidential candidacy."
+}
+
+]

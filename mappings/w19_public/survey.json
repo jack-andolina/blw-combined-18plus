@@ -1,0 +1,1806 @@
+{
+  "path_to_raw_data": "raw-data/w19_public.sav",
+  "population": "public",
+  "wave": 19,
+  "raw_data_transform": null,
+  "recode": null,
+  "rows_to_drop": null,
+  "survey_type": "standard",
+  "column_map": [
+    {
+      "column_name": "caseid",
+      "description": "Case ID",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "weight",
+      "description": "Gen Pop Weight",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "consent",
+      "description": "Consent to take survey",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "statments_US_1",
+      "description": "perf_battery -- Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_election_fraud",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+          "full_description": "How well the following statement describes the United States as of today Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+          "similarity_score": 0.612
+        },
+        {
+          "variable_name": "imp_election_fraud",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+          "full_description": "Importance of the following principle or value to democracy in general Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation",
+          "similarity_score": 0.589
+        },
+        {
+          "variable_name": "antidemo_in_election_fraud",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [own party] say the following principle is important or essential for democratic goverment.  If you think every member of the [own party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation.",
+          "full_description": "Guess about what percentage of [own party] say the following principle is important or essential for democratic goverment. Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation.",
+          "similarity_score": 0.492
+        },
+        {
+          "variable_name": "antidemo_out_election_fraud",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [opposition party] say the following principle is important or essential for democratic goverment.  If you think every member of the [opposition party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation.",
+          "full_description": "Guess about what percentage of [opposition party] say the following principle is important or essential for democratic goverment. Elections are conducted, ballots counted, and winners determined without pervasive fraud or manipulation.",
+          "similarity_score": 0.482
+        }
+      ],
+      "matched_variable": "perf_election_fraud",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_2",
+      "description": "perf_battery -- Citizens have access to information about candidates that is relevant to how they would govern",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_candidates_disclose",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Citizens have access to information about candidates that is relevant to how they would govern.",
+          "full_description": "How well the following statement describes the United States as of today Citizens have access to information about candidates that is relevant to how they would govern.",
+          "similarity_score": 0.582
+        },
+        {
+          "variable_name": "imp_candidates_disclose",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Citizens have access to information about candidates that is relevant to how they would govern.",
+          "full_description": "Importance of the following principle or value to democracy in general Citizens have access to information about candidates that is relevant to how they would govern.",
+          "similarity_score": 0.555
+        }
+      ],
+      "matched_variable": "perf_candidates_disclose",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_3",
+      "description": "perf_battery -- The geographic boundaries of electoral districts do not systematically advantage any particular political party",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_districts",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today The geographic boundaries of electoral districts do not systematically advantage any particular political party.",
+          "full_description": "How well the following statement describes the United States as of today The geographic boundaries of electoral districts do not systematically advantage any particular political party.",
+          "similarity_score": 0.621
+        },
+        {
+          "variable_name": "imp_districts",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general The geographic boundaries of electoral districts do not systematically advantage any particular political party.",
+          "full_description": "Importance of the following principle or value to democracy in general The geographic boundaries of electoral districts do not systematically advantage any particular political party.",
+          "similarity_score": 0.602
+        }
+      ],
+      "matched_variable": "perf_districts",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_4",
+      "description": "perf_battery -- Information about the sources of campaign funding is available to the public",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_funds_transparent",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Information about the sources of campaign funding is available to the public.",
+          "full_description": "How well the following statement describes the United States as of today Information about the sources of campaign funding is available to the public.",
+          "similarity_score": 0.538
+        },
+        {
+          "variable_name": "imp_funds_transparent",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Information about the sources of campaign funding is available to the public.",
+          "full_description": "Importance of the following principle or value to democracy in general Information about the sources of campaign funding is available to the public.",
+          "similarity_score": 0.522
+        }
+      ],
+      "matched_variable": "perf_funds_transparent",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_5",
+      "description": "perf_battery -- Public policy is not determined by large campaign contributions",
+      "suggested_matches": [],
+      "matched_variable": "perf_contributions",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_6",
+      "description": "perf_battery -- Elections are free from foreign influence",
+      "suggested_matches": [],
+      "matched_variable": "perf_foreign_influence",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_7",
+      "description": "perf_battery -- $statement7_pipe",
+      "suggested_matches": [],
+      "matched_variable": "perf_concede_defeat",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_8",
+      "description": "perf_battery -- All adult citizens have equal opportunity to vote",
+      "suggested_matches": [],
+      "matched_variable": "perf_voting_rights",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_9",
+      "description": "perf_battery -- All votes have equal impact on election outcomes",
+      "suggested_matches": [],
+      "matched_variable": "perf_votes_impact",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_10",
+      "description": "perf_battery -- Voter participation in elections is generally high",
+      "suggested_matches": [],
+      "matched_variable": "perf_participation",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_11",
+      "description": "perf_battery -- All adult citizens enjoy the same legal and political rights",
+      "suggested_matches": [],
+      "matched_variable": "perf_equal_rights",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_12",
+      "description": "perf_battery -- Parties and candidates are not barred due to their political beliefs and ideologies",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_ban_ideology",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Parties and candidates are not barred due to their political beliefs and ideologies",
+          "full_description": "How well the following statement describes the United States as of today Parties and candidates are not barred due to their political beliefs and ideologies",
+          "similarity_score": 0.537
+        },
+        {
+          "variable_name": "imp_ban_ideology",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Parties and candidates are not barred due to their political beliefs and ideologies",
+          "full_description": "Importance of the following principle or value to democracy in general Parties and candidates are not barred due to their political beliefs and ideologies",
+          "similarity_score": 0.514
+        }
+      ],
+      "matched_variable": "perf_ban_ideology",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_13",
+      "description": "perf_battery -- Government protects individuals' right to engage in unpopular speech or expression",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_free_speech",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government protects individuals' right to engage in unpopular speech or expression",
+          "full_description": "How well the following statement describes the United States as of today Government protects individuals' right to engage in unpopular speech or expression",
+          "similarity_score": 0.549
+        },
+        {
+          "variable_name": "imp_free_speech",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government protects individuals' right to engage in unpopular speech or expression",
+          "full_description": "Importance of the following principle or value to democracy in general Government protects individuals' right to engage in unpopular speech or expression",
+          "similarity_score": 0.537
+        },
+        {
+          "variable_name": "perf_protest",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government protects individuals\u2019 right to engage in peaceful protest.",
+          "full_description": "How well the following statement describes the United States as of today Government protects individuals\u2019 right to engage in peaceful protest",
+          "similarity_score": 0.353
+        }
+      ],
+      "matched_variable": "perf_free_speech",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_14",
+      "description": "perf_battery -- Government protects individuals' right to engage in peaceful protest",
+      "suggested_matches": [],
+      "matched_variable": "perf_protest",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_15",
+      "description": "perf_battery -- Citizens can make their opinions heard in open debate about policies that are under consideration",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_opinions",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Citizens can make their opinions heard in open debate about policies that are under consideration.",
+          "full_description": "How well the following statement describes the United States as of today Citizens can make their opinions heard in open debate about policies that are under consideration.",
+          "similarity_score": 0.588
+        },
+        {
+          "variable_name": "imp_opinions",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Citizens can make their opinions heard in open debate about policies that are under consideration.",
+          "full_description": "Importance of the following principle or value to democracy in general Citizens can make their opinions heard in open debate about policies that are under consideration.",
+          "similarity_score": 0.561
+        }
+      ],
+      "matched_variable": "perf_opinions",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_16",
+      "description": "perf_battery -- The law is enforced equally for all persons",
+      "suggested_matches": [],
+      "matched_variable": "perf_equal_enforce",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_17",
+      "description": "perf_battery -- Government does not interfere with journalists or news organizations",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_journalists",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government does not interfere with journalists or news organizations",
+          "full_description": "How well the following statement describes the United States as of today Government does not interfere with journalists or news organizations",
+          "similarity_score": 0.5
+        },
+        {
+          "variable_name": "imp_journalists",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government does not interfere with journalists or news organizations",
+          "full_description": "Importance of the following principle or value to democracy in general Government does not interfere with journalists or news organizations",
+          "similarity_score": 0.489
+        }
+      ],
+      "matched_variable": "perf_journalists",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_18",
+      "description": "perf_battery -- Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_private_violence",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+          "full_description": "How well the following statement describes the United States as of today Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+          "similarity_score": 0.611
+        },
+        {
+          "variable_name": "imp_private_violence",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+          "full_description": "Importance of the following principle or value to democracy in general Government effectively prevents private actors from engaging in politically-motivated violence or intimidation",
+          "similarity_score": 0.607
+        }
+      ],
+      "matched_variable": "perf_private_violence",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_19",
+      "description": "perf_battery -- Government agencies are not used to monitor, attack, or punish political opponents",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_monitor_opponents",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government agencies are not used to monitor, attack, or punish political opponents",
+          "full_description": "How well the following statement describes the United States as of today Government agencies are not used to monitor, attack, or punish political opponents",
+          "similarity_score": 0.551
+        },
+        {
+          "variable_name": "imp_monitor_opponents",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government agencies are not used to monitor, attack, or punish political opponents",
+          "full_description": "Importance of the following principle or value to democracy in general Government agencies are not used to monitor, attack, or punish political opponents",
+          "similarity_score": 0.524
+        },
+        {
+          "variable_name": "antidemo_in_monitor_opponents",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [own party] say the following principle is important or essential for democratic goverment.  If you think every member of the [own party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Government agencies are not used to monitor, attack, or punish political opponents.",
+          "full_description": "Guess about what percentage of [own party] say the following principle is important or essential for democratic goverment. Government agencies are not used to monitor, attack, or punish political opponents.",
+          "similarity_score": 0.445
+        },
+        {
+          "variable_name": "antidemo_out_monitor_opponents",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [opposition party] say the following principle is important or essential for democratic goverment.  If you think every member of the [opposition party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Government agencies are not used to monitor, attack, or punish political opponents.",
+          "full_description": "Guess about what percentage of [opposition party] say the following principle is important or essential for democratic goverment. Government agencies are not used to monitor, attack, or punish political opponents.",
+          "similarity_score": 0.438
+        }
+      ],
+      "matched_variable": "perf_monitor_opponents",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_20",
+      "description": "perf_battery -- Government officials are legally sanctioned for misconduct",
+      "suggested_matches": [],
+      "matched_variable": "perf_misconduct",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_21",
+      "description": "perf_battery -- Government officials do not use public office for private gain",
+      "suggested_matches": [],
+      "matched_variable": "perf_private_gain",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_22",
+      "description": "perf_battery -- Law enforcement investigations of public officials or their associates are free from political influence or interference",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_investigations",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "full_description": "How well the following statement describes the United States as of today Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "similarity_score": 0.648
+        },
+        {
+          "variable_name": "imp_investigations",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "full_description": "Importance of the following principle or value to democracy in general Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "similarity_score": 0.624
+        },
+        {
+          "variable_name": "opinion__apoliticaljustice_post-Garland",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today In light of this information, how well does the following statement describe the United States as of today? Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "full_description": "How well the following statement describes the United States as of today Investigation of Trump - opinion on U.S. - Post election",
+          "similarity_score": 0.579
+        },
+        {
+          "variable_name": "antidemo_in_investigations",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [own party] say the following principle is important or essential for democratic goverment.  If you think every member of the [own party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "full_description": "Guess about what percentage of [own party] say the following principle is important or essential for democratic goverment. Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "similarity_score": 0.538
+        },
+        {
+          "variable_name": "antidemo_out_investigations",
+          "battery_name": "outpartisan views and support for antidemocratic practices experiment",
+          "full_question": "We'd now like you to guess what percentage of [opposition party] say the following principle is important or essential for democratic goverment.  If you think every member of the [opposition party] would rate the principle as important or essential to democratic government, please answer 100. If you think half would rate the principle as important or essential and half would not, please answer 50. If you think none would rate the principle as important or essential, please answer 0: Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "full_description": "Guess about what percentage of [opposition party] say the following principle is important or essential for democratic goverment. Law enforcement investigations of public officials or their associates are free from political influence or interference.",
+          "similarity_score": 0.528
+        }
+      ],
+      "matched_variable": "perf_investigations",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_23",
+      "description": "perf_battery -- Government statistics and data are produced by experts who are not influenced by political considerations",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_gov_stats",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Government statistics and data are produced by experts who are not influenced by political considerations.",
+          "full_description": "How well the following statement describes the United States as of today Government statistics and data are produced by experts who are not influenced by political considerations.",
+          "similarity_score": 0.601
+        },
+        {
+          "variable_name": "imp_gov_stats",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Government statistics and data are produced by experts who are not influenced by political considerations.",
+          "full_description": "Importance of the following principle or value to democracy in general Government statistics and data are produced by experts who are not influenced by political considerations.",
+          "similarity_score": 0.575
+        }
+      ],
+      "matched_variable": "perf_gov_stats",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_24",
+      "description": "perf_battery -- Executive authority cannot be expanded beyond constitutional limits",
+      "suggested_matches": [],
+      "matched_variable": "perf_expand_executive",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_25",
+      "description": "perf_battery -- The legislature is able to effectively limit executive power",
+      "suggested_matches": [],
+      "matched_variable": "perf_legislature_check",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_26",
+      "description": "perf_battery -- The judiciary is able to effectively limit executive power",
+      "suggested_matches": [],
+      "matched_variable": "perf_judiciary_check",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_27",
+      "description": "perf_battery -- The elected branches respect judicial independence",
+      "suggested_matches": [],
+      "matched_variable": "perf_judicial_ind",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_28",
+      "description": "perf_battery -- Even when there are disagreements about ideology or policy, political leaders generally share a common understanding of relevant facts",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_common_und",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Even when there are disagreements about ideology or policy, political leaders generally share a common understanding of relevant facts",
+          "full_description": "How well the following statement describes the United States as of today Even when there are disagreements about ideology or policy, political leaders generally share a common understanding of relevant facts",
+          "similarity_score": 0.69
+        },
+        {
+          "variable_name": "imp_common_und",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Even when there are disagreements about ideology or policy, poltical leaders generally share a common understanding of relevant facts.",
+          "full_description": "Importance of the following principle or value to democracy in general Even when there are disagreements about ideology or policy, poltical leaders generally share a common understanding of relevant facts.",
+          "similarity_score": 0.663
+        }
+      ],
+      "matched_variable": "perf_common_und",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_29",
+      "description": "perf_battery -- Elected officials seek compromise with political opponents",
+      "suggested_matches": [],
+      "matched_variable": "perf_compromise",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statments_US_30",
+      "description": "perf_battery -- Political competition occurs without criticism of opponents' loyalty or patriotism",
+      "suggested_matches": [
+        {
+          "variable_name": "perf_patriotism",
+          "battery_name": "assessing US performance on multiple characteristics of democracy",
+          "full_question": "How well do the following statements describe the United States as of today Political competition occurs without criticism of opponents' loyalty or patriotism",
+          "full_description": "How well the following statement describes the United States as of today Political competition occurs without criticism of opponents' loyalty or patriotism",
+          "similarity_score": 0.514
+        },
+        {
+          "variable_name": "imp_patriotism",
+          "battery_name": "democratic characteristics: importance",
+          "full_question": "How important are the following principles or values to democracy in general Political competition occurs without criticism of opponents' loyalty or patriotism",
+          "full_description": "Importance of the following principle or value to democracy in general Political competition occurs without criticism of opponents' loyalty or patriotism",
+          "similarity_score": 0.497
+        }
+      ],
+      "matched_variable": "perf_patriotism",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "rating_USA",
+      "description": "Rating of how democratic US political system is",
+      "suggested_matches": [],
+      "matched_variable": "USRating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_a",
+      "description": "Rating of how democratic US political system is in 2027",
+      "suggested_matches": [
+        {
+          "variable_name": "US_2027_Rating100",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "You rated the political system of the United States today as [QID714-ChoiceNumericEntryValue-1].\n\nUsing the same 0 to 100 scale, what rating would you expect to give the political system of the United States in 2027? - United States in 2027",
+          "full_description": "Rating of the political system of the United States in 2027.",
+          "similarity_score": 0.529
+        },
+        {
+          "variable_name": "US_5y_Rating100_DeSantis2024",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "Assuming that Ron DeSantis wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 5 years? You rated the US now as [QID714-ChoiceNumericEntryValue-1]. - United States in 5 years under DeSantis",
+          "full_description": "Rating the political system of the US in 5 years if DeSantis wins in 2024",
+          "similarity_score": 0.494
+        },
+        {
+          "variable_name": "US_2032_Rating100",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "And still using the 0 to 100 scale, what rating would you expect to give the political system of the United States in 2032? - United States in 2032",
+          "full_description": "Rating of the political system of the United States in 2032.",
+          "similarity_score": 0.465
+        },
+        {
+          "variable_name": "US_5y_Rating100_Trump2024",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "Assuming that Donald Trump wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 5 years? You rated the US now as [QID714-ChoiceNumericEntryValue-1] - United States in 5 years under Trump",
+          "full_description": "Rating the political system of the US in 5 years if Trump wins in 2024",
+          "similarity_score": 0.462
+        },
+        {
+          "variable_name": "US_5y_Rating100_Biden2024",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "Assuming that Joe Biden wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 5 years? You rated the US now as [QID714-ChoiceNumericEntryValue-1]. - United States in 5 years under Biden",
+          "full_description": "Rating the political system of the US in 5 years if Biden wins in 2024",
+          "similarity_score": 0.456
+        }
+      ],
+      "matched_variable": "US_2027_Rating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Q5_b",
+      "description": "Rating of how democratic US political system is in 2032",
+      "suggested_matches": [
+        {
+          "variable_name": "US_2032_Rating100",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "And still using the 0 to 100 scale, what rating would you expect to give the political system of the United States in 2032? - United States in 2032",
+          "full_description": "Rating of the political system of the United States in 2032.",
+          "similarity_score": 0.529
+        },
+        {
+          "variable_name": "US_5y_Rating100_DeSantis2024",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "Assuming that Ron DeSantis wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 5 years? You rated the US now as [QID714-ChoiceNumericEntryValue-1]. - United States in 5 years under DeSantis",
+          "full_description": "Rating the political system of the US in 5 years if DeSantis wins in 2024",
+          "similarity_score": 0.475
+        },
+        {
+          "variable_name": "US_2027_Rating100",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "You rated the political system of the United States today as [QID714-ChoiceNumericEntryValue-1].\n\nUsing the same 0 to 100 scale, what rating would you expect to give the political system of the United States in 2027? - United States in 2027",
+          "full_description": "Rating of the political system of the United States in 2027.",
+          "similarity_score": 0.465
+        },
+        {
+          "variable_name": "US_5y_Rating100_Trump2024",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "Assuming that Donald Trump wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 5 years? You rated the US now as [QID714-ChoiceNumericEntryValue-1] - United States in 5 years under Trump",
+          "full_description": "Rating the political system of the US in 5 years if Trump wins in 2024",
+          "similarity_score": 0.443
+        },
+        {
+          "variable_name": "US_5y_Rating100_Biden2024",
+          "battery_name": "democracy ratings for the us, us states, and other nations",
+          "full_question": "Assuming that Joe Biden wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 5 years? You rated the US now as [QID714-ChoiceNumericEntryValue-1]. - United States in 5 years under Biden",
+          "full_description": "Rating the political system of the US in 5 years if Biden wins in 2024",
+          "similarity_score": 0.438
+        }
+      ],
+      "matched_variable": "US_2032_Rating100",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "biden_winner",
+      "description": "Biden rightful winner",
+      "suggested_matches": [],
+      "matched_variable": "biden_rightful_winner_2020",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "fraud_claims_1",
+      "description": "Fraud claims - 2016 election - Russia",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "2016_fraud_russia",
+      "exclude": false
+    },
+    {
+      "column_name": "fraud_claims_2",
+      "description": "Fraud claims - 2016 election - Millions of illegal votes",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "2016_fraud_illegal_votes",
+      "exclude": false
+    },
+    {
+      "column_name": "January_6th_a",
+      "description": "January 6 - a legitimate protest",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "Jan_6th_legit_protest",
+      "exclude": false
+    },
+    {
+      "column_name": "January_6th_b",
+      "description": "January 6 - a riot",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "Jan_6th_riot",
+      "exclude": false
+    },
+    {
+      "column_name": "January_6th_c",
+      "description": "January 6 - an insurrection",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "Jan_6th_insurrection",
+      "exclude": false
+    },
+    {
+      "column_name": "Biden_investigation",
+      "description": "Investigations and indictments",
+      "suggested_matches": [],
+      "matched_variable": "biden_crime",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Biden_investigation_a",
+      "description": "Investigations and indictments - crime follow-up",
+      "suggested_matches": [],
+      "matched_variable": "biden_crime_yes",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "Biden_investigation_b",
+      "description": "Investigations and indictments - not crime follow-up",
+      "suggested_matches": [],
+      "matched_variable": "biden_crime_no",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_a",
+      "description": "Trump - efforts to change the result of the 2020 presidential election",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_overturn_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his efforts to change the result of the 2020 presidential election?",
+          "full_description": "Whether Trump should be prosecuted for his efforts to change the result of the 2020 election.",
+          "similarity_score": 0.575
+        },
+        {
+          "variable_name": "trump_overturn_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump\u2019s efforts to change the result of the 2020 presidential election, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his efforts to change the result of the 2020 election.",
+          "similarity_score": 0.538
+        },
+        {
+          "variable_name": "won_true_2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "Based on what you know or have heard, what is the true result of the recent presidential election?",
+          "full_description": "Respondent's belief about the true result of the 2020 presidential election.",
+          "similarity_score": 0.5
+        },
+        {
+          "variable_name": "trump_overturn_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's efforts to change the result of the 2020 presidential election is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.442
+        },
+        {
+          "variable_name": "trump_overturn_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's efforts to change the result of the 2020 presidential election is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's attempt to overturn the 2020 election",
+          "similarity_score": 0.424
+        }
+      ],
+      "matched_variable": "trump_overturn_crime",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_a_1",
+      "description": "Trump - efforts to change the result of the 2020 presidential election - crime follow-up",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_overturn_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump\u2019s efforts to change the result of the 2020 presidential election, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his efforts to change the result of the 2020 election.",
+          "similarity_score": 0.544
+        },
+        {
+          "variable_name": "trump_overturn_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his efforts to change the result of the 2020 presidential election?",
+          "full_description": "Whether Trump should be prosecuted for his efforts to change the result of the 2020 election.",
+          "similarity_score": 0.529
+        },
+        {
+          "variable_name": "trump_overturn_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's efforts to change the result of the 2020 presidential election is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.507
+        },
+        {
+          "variable_name": "trump_overturn_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's efforts to change the result of the 2020 presidential election is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's attempt to overturn the 2020 election",
+          "similarity_score": 0.447
+        },
+        {
+          "variable_name": "won_true_2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "Based on what you know or have heard, what is the true result of the recent presidential election?",
+          "full_description": "Respondent's belief about the true result of the 2020 presidential election.",
+          "similarity_score": 0.424
+        }
+      ],
+      "matched_variable": "trump_overturn_punishment",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_a_2",
+      "description": "Trump - efforts to change the result of the 2020 presidential election - not crime follow-up",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_overturn_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump\u2019s efforts to change the result of the 2020 presidential election, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his efforts to change the result of the 2020 election.",
+          "similarity_score": 0.576
+        },
+        {
+          "variable_name": "trump_overturn_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's efforts to change the result of the 2020 presidential election is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.535
+        },
+        {
+          "variable_name": "trump_overturn_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his efforts to change the result of the 2020 presidential election?",
+          "full_description": "Whether Trump should be prosecuted for his efforts to change the result of the 2020 election.",
+          "similarity_score": 0.512
+        },
+        {
+          "variable_name": "trump_overturn_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's efforts to change the result of the 2020 presidential election is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's attempt to overturn the 2020 election",
+          "similarity_score": 0.436
+        },
+        {
+          "variable_name": "won_true_2020",
+          "battery_name": "election confidence and legitimacy",
+          "full_question": "Based on what you know or have heard, what is the true result of the recent presidential election?",
+          "full_description": "Respondent's belief about the true result of the 2020 presidential election.",
+          "similarity_score": 0.408
+        }
+      ],
+      "matched_variable": "trump_overturn_no",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_b",
+      "description": "Trump - role in the events of January 6, 2021",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_jan6_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's role in the events of January 6, 2021, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his role in the events of January 6.",
+          "similarity_score": 0.529
+        },
+        {
+          "variable_name": "trump_jan6_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his role in the events of January 6, 2021?",
+          "full_description": "Whether Trump should be prosecuted  for his role in the events of January 6.",
+          "similarity_score": 0.474
+        }
+      ],
+      "matched_variable": "trump_jan6_crime",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_b_1",
+      "description": "Trump - role in the events of January 6, 2021 - crime follow-up",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_jan6_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's role in the events of January 6, 2021, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his role in the events of January 6.",
+          "similarity_score": 0.537
+        },
+        {
+          "variable_name": "trump_jan6_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his role in the events of January 6, 2021?",
+          "full_description": "Whether Trump should be prosecuted  for his role in the events of January 6.",
+          "similarity_score": 0.424
+        },
+        {
+          "variable_name": "trump_j6_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's role in the events of January 6, 2021 is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.403
+        },
+        {
+          "variable_name": "trump_j6_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's role in the events of January 6, 2021 is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's involvement in jan 6",
+          "similarity_score": 0.357
+        }
+      ],
+      "matched_variable": "trump_j6_punishment",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_b_2",
+      "description": "Trump - role in the events of January 6, 2021 - not crime follow-up",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_jan6_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's role in the events of January 6, 2021, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his role in the events of January 6.",
+          "similarity_score": 0.512
+        },
+        {
+          "variable_name": "trump_j6_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's role in the events of January 6, 2021 is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.433
+        },
+        {
+          "variable_name": "trump_jan6_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his role in the events of January 6, 2021?",
+          "full_description": "Whether Trump should be prosecuted  for his role in the events of January 6.",
+          "similarity_score": 0.406
+        },
+        {
+          "variable_name": "trump_j6_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's role in the events of January 6, 2021 is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's involvement in jan 6",
+          "similarity_score": 0.347
+        },
+        {
+          "variable_name": "nightmares_1120_trump_sworn_in",
+          "battery_name": "nightmare scenarios, November 2020, coming weeks or months",
+          "full_question": "The goal of this portion of the survey is to understand how respondents assess the likelihood of some events that could occur in the coming weeks or months.  We will ask you to assess the chances that each one will occur.  For example, we might ask you what are the chances that a faithless elector decides who wins the presidency.  We ask you to provide your answers using numeric percentages.  If you think the scenario will occur with near certainty, then you would give an answer close to 100 percent.  If you think there is only a remote change that the scenario will occur, then you would give an answer close to 0 percent. And if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50 percent. President Trump is sworn in as president on January 20, 2021.",
+          "full_description": "Assessment of how likely the following is to occur. President Trump is sworn in as president on January 20, 2021.",
+          "similarity_score": 0.319
+        }
+      ],
+      "matched_variable": "trump_j6_no",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_c",
+      "description": "Trump - payment of hush money to an adult film actress",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_crime_stormy",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's payment of hush money to an adult film actress, do you think he committed a crime, or not?",
+          "full_description": "whether Trump committed a crime when paying hush money to an adult film actress",
+          "similarity_score": 0.525
+        },
+        {
+          "variable_name": "trump_crime_stormy_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's payment of hush money to an adult film actress is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's alleged crime when paying hush money to an adult film actress",
+          "similarity_score": 0.474
+        },
+        {
+          "variable_name": "trump_crime_stormy_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's payment of hush money to an adult film actress is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.365
+        },
+        {
+          "variable_name": "normality_Trump_hushmoney",
+          "battery_name": "normality and importance of events july 2023",
+          "full_question": "statements of recent events President Trump makes hush money payments just before the 2016 election to an adult film star. Is this normal or abnormal?",
+          "full_description": "On the following screens you will see a list of 6 recent events that have taken place since our last expert survey (randomly selected from a list of 21 events; the full list will be available at the end of the survey). We ask that you please rate these events using the following two scales. Normal or Abnormal, where 1 is business as usual for a presidential administration, like vetoing a bill or appointing a cabinet, and 5 is highly unusual for American democracy, like Iran-Contra or ordering newspapers to halt the publication of the Pentagon Papers. Unimportant or Important, where 1 has limited or no consequences for the federal government, like the first family's pets or the menu for a state dinner, and 5 creates a significant or lasting change, like the establishment of Social Security or the Voting Rights Act. We also welcome any comments you may have that explain your evaluation. normality of Trump paying hush money to an adult film star before the 2016 election",
+          "similarity_score": 0.349
+        },
+        {
+          "variable_name": "importance_Trump_hushmoney",
+          "battery_name": "normality and importance of events july 2023",
+          "full_question": "statements of recent events President Trump makes hush money payments just before the 2016 election to an adult film star. Is this unimportant or important?",
+          "full_description": "On the following screens you will see a list of 6 recent events that have taken place since our last expert survey (randomly selected from a list of 21 events; the full list will be available at the end of the survey). We ask that you please rate these events using the following two scales. Normal or Abnormal, where 1 is business as usual for a presidential administration, like vetoing a bill or appointing a cabinet, and 5 is highly unusual for American democracy, like Iran-Contra or ordering newspapers to halt the publication of the Pentagon Papers. Unimportant or Important, where 1 has limited or no consequences for the federal government, like the first family's pets or the menu for a state dinner, and 5 creates a significant or lasting change, like the establishment of Social Security or the Voting Rights Act. We also welcome any comments you may have that explain your evaluation. importance of Trump paying hush money to an adult film star before the 2016 election",
+          "similarity_score": 0.344
+        }
+      ],
+      "matched_variable": "trump_crime_stormy",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_c_1",
+      "description": "Trump - payment of hush money to an adult film actress - crime follow-up",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_crime_stormy",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's payment of hush money to an adult film actress, do you think he committed a crime, or not?",
+          "full_description": "whether Trump committed a crime when paying hush money to an adult film actress",
+          "similarity_score": 0.539
+        },
+        {
+          "variable_name": "trump_crime_stormy_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's payment of hush money to an adult film actress is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's alleged crime when paying hush money to an adult film actress",
+          "similarity_score": 0.505
+        },
+        {
+          "variable_name": "trump_crime_stormy_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's payment of hush money to an adult film actress is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.433
+        }
+      ],
+      "matched_variable": "trump_crime_stormy_punishment",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_c_2",
+      "description": "Trump - payment of hush money to an adult film actress - not crime follow-up",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_crime_stormy",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's payment of hush money to an adult film actress, do you think he committed a crime, or not?",
+          "full_description": "whether Trump committed a crime when paying hush money to an adult film actress",
+          "similarity_score": 0.516
+        },
+        {
+          "variable_name": "trump_crime_stormy_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's payment of hush money to an adult film actress is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's alleged crime when paying hush money to an adult film actress",
+          "similarity_score": 0.486
+        },
+        {
+          "variable_name": "trump_crime_stormy_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's payment of hush money to an adult film actress is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.461
+        },
+        {
+          "variable_name": "trump_crime_stormy_indict",
+          "battery_name": "trump liability and accountability",
+          "full_question": "How much do you agree or disagree with the following statement? Trump would not have been prosecuted for paying hush money to an adult film actress if he were someone else.",
+          "full_description": "whether Trump would be prosecuted for his hush money payments if he were someone else",
+          "similarity_score": 0.354
+        },
+        {
+          "variable_name": "normality_Trump_hushmoney",
+          "battery_name": "normality and importance of events july 2023",
+          "full_question": "statements of recent events President Trump makes hush money payments just before the 2016 election to an adult film star. Is this normal or abnormal?",
+          "full_description": "On the following screens you will see a list of 6 recent events that have taken place since our last expert survey (randomly selected from a list of 21 events; the full list will be available at the end of the survey). We ask that you please rate these events using the following two scales. Normal or Abnormal, where 1 is business as usual for a presidential administration, like vetoing a bill or appointing a cabinet, and 5 is highly unusual for American democracy, like Iran-Contra or ordering newspapers to halt the publication of the Pentagon Papers. Unimportant or Important, where 1 has limited or no consequences for the federal government, like the first family's pets or the menu for a state dinner, and 5 creates a significant or lasting change, like the establishment of Social Security or the Voting Rights Act. We also welcome any comments you may have that explain your evaluation. normality of Trump paying hush money to an adult film star before the 2016 election",
+          "similarity_score": 0.322
+        }
+      ],
+      "matched_variable": "trump_crime_stormy_no",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_c_3",
+      "description": "Trump - payment of hush money to an adult film actress - agree/disagree",
+      "suggested_matches": [],
+      "matched_variable": "trump_crime_stormy_indict",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_d",
+      "description": "Trump - handling of classified documents after leaving the White House",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_docs_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's handling of classified documents after leaving the White House, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his handling of classified documents after leaving the White House.",
+          "similarity_score": 0.73
+        },
+        {
+          "variable_name": "trump_docs_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his handling of classified documents after leaving the White House?",
+          "full_description": "Whether Trump should be prosecuted for his handling of classified documents after leaving the White House.",
+          "similarity_score": 0.684
+        }
+      ],
+      "matched_variable": "trump_docs_crime",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_d_1",
+      "description": "Trump - handling of classified documents after leaving the White House - crime follow-up",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_docs_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's handling of classified documents after leaving the White House, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his handling of classified documents after leaving the White House.",
+          "similarity_score": 0.707
+        },
+        {
+          "variable_name": "trump_docs_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his handling of classified documents after leaving the White House?",
+          "full_description": "Whether Trump should be prosecuted for his handling of classified documents after leaving the White House.",
+          "similarity_score": 0.62
+        },
+        {
+          "variable_name": "trump_crime_docs_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's handling of classified documents after leaving the White House is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's alleged crime when handling classifieds after leaving the White House",
+          "similarity_score": 0.535
+        },
+        {
+          "variable_name": "trump_crime_docs_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's handling of classified documents after leaving the White House is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.514
+        }
+      ],
+      "matched_variable": "trump_crime_docs_punishment",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_d_2",
+      "description": "Trump - handling of classified documents after leaving the White House - not crime follow-up",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_docs_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's handling of classified documents after leaving the White House, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his handling of classified documents after leaving the White House.",
+          "similarity_score": 0.68
+        },
+        {
+          "variable_name": "trump_docs_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his handling of classified documents after leaving the White House?",
+          "full_description": "Whether Trump should be prosecuted for his handling of classified documents after leaving the White House.",
+          "similarity_score": 0.598
+        },
+        {
+          "variable_name": "trump_crime_docs_no",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's handling of classified documents after leaving the White House is not a crime. Which of the following best describes your view of these allegations?",
+          "full_description": "whether Trump committed the alleged actions or not, regardless of their criminal status",
+          "similarity_score": 0.541
+        },
+        {
+          "variable_name": "trump_crime_docs_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's handling of classified documents after leaving the White House is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's alleged crime when handling classifieds after leaving the White House",
+          "similarity_score": 0.517
+        }
+      ],
+      "matched_variable": "trump_crime_docs_no",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "crime_d_3",
+      "description": "Trump - handling of classified documents after leaving the White House - agree/disagree",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_docs_crime",
+          "battery_name": "trump liability and accountability",
+          "full_question": "In thinking about former President Trump's handling of classified documents after leaving the White House, do you think he committed a crime, or not?",
+          "full_description": "Whether Trump committed a crime in his handling of classified documents after leaving the White House.",
+          "similarity_score": 0.663
+        },
+        {
+          "variable_name": "trump_docs_prosecuted",
+          "battery_name": "trump liability and accountability",
+          "full_question": "Do you think that former President Trump should be prosecuted for his handling of classified documents after leaving the White House?",
+          "full_description": "Whether Trump should be prosecuted for his handling of classified documents after leaving the White House.",
+          "similarity_score": 0.625
+        },
+        {
+          "variable_name": "trump_crime_docs_punishment",
+          "battery_name": "trump liability and accountability",
+          "full_question": "You said former president Trump's handling of classified documents after leaving the White House is a crime. In your view, what is the appropriate punishment for this conduct if Trump were convicted?",
+          "full_description": "appropriate punishment for Trump's alleged crime when handling classifieds after leaving the White House",
+          "similarity_score": 0.47
+        }
+      ],
+      "matched_variable": "trump_crime_docs_indict",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "claim_a_1",
+      "description": "Appropriate punishment - claim a",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "trumpclaim_maralago_punish",
+      "exclude": false
+    },
+    {
+      "column_name": "claim_a_2",
+      "description": "Allegation is true or not - claim a",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "trumpclaim_maralago_truth",
+      "exclude": false
+    },
+    {
+      "column_name": "claim_b_1",
+      "description": "Appropriate punishment - claim b",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "trumpclaim_stored_punish",
+      "exclude": false
+    },
+    {
+      "column_name": "claim_b_2",
+      "description": "Allegation is true or not - claim b",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "trumpclaim_stored_truth",
+      "exclude": false
+    },
+    {
+      "column_name": "claim_c_1",
+      "description": "Appropriate punishment - claim c",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "trumpclaim_clearance_punish",
+      "exclude": false
+    },
+    {
+      "column_name": "claim_c_2",
+      "description": "Allegation is true or not - claim c",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "trumpclaim_clearance_truth",
+      "exclude": false
+    },
+    {
+      "column_name": "claim_d_1",
+      "description": "Appropriate punishment - claim d",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "trumpclaim_destroy_punish",
+      "exclude": false
+    },
+    {
+      "column_name": "claim_d_2",
+      "description": "Allegation is true or not - claim d",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "trumpclaim_destroy_truth",
+      "exclude": false
+    },
+    {
+      "column_name": "agree_biden_trump_reask",
+      "description": "agree/disagree - Joe Biden/Donald Trump - Republican president should bring criminal charges against Joe Biden",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "biden_charges",
+      "exclude": false
+    },
+    {
+      "column_name": "media",
+      "description": "Media - Donald Trump\u2019s candidacy",
+      "suggested_matches": [],
+      "matched_variable": "media_trump_candidacy_coverage",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "polinterest",
+      "description": "Level of interest in politics",
+      "suggested_matches": [
+        {
+          "variable_name": "polinterest",
+          "battery_name": "political interest and knowledge",
+          "full_question": "Generally, how interested are you in politics?",
+          "full_description": "Level of interest in politics",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "polinterest",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_a",
+      "description": "Attention check 2 -- People convicted of murder should be given the death penalty",
+      "suggested_matches": [
+        {
+          "variable_name": "attn_check_2_1",
+          "battery_name": "wave 16 and 17 public attention checks battery",
+          "full_question": "Please indicate whether you agree or disagree with each statement below: People convicted of murder should be given the death penalty.",
+          "full_description": "Whether respondent agrees or disagrees with the statement: People convicted of murder should be given the death penalty.",
+          "similarity_score": 0.535
+        }
+      ],
+      "matched_variable": "attn_check_2_1",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_b",
+      "description": "Attention check 2 -- World War I came after World War II",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "attncheck_ww1",
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_c",
+      "description": "Attention check 2 -- Gays and lesbians should have the right to legally marry",
+      "suggested_matches": [],
+      "matched_variable": "attn_check_2_3",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_d",
+      "description": "Attention check 2 -- In order to reduce the budget deficit, the federal government should raise taxes on people that make more than $250,000 per year",
+      "suggested_matches": [
+        {
+          "variable_name": "attn_check_2_4",
+          "battery_name": "wave 16 and 17 public attention checks battery",
+          "full_question": "Please indicate whether you agree or disagree with each statement below: In order to reduce the budget deficit, the federal government should raise taxes on people that make more than $250,000 per year.",
+          "full_description": "Whether respondent agrees or disagrees with the statement: In order to reduce the budget deficit, the federal government should raise taxes on people that make more than $250,000 per year.",
+          "similarity_score": 0.701
+        }
+      ],
+      "matched_variable": "attn_check_2_4",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "attention_check2_e",
+      "description": "Attention check 2 -- The Affordable Care Act passed by Congress in 2010 should be repealed",
+      "suggested_matches": [
+        {
+          "variable_name": "attn_check_2_5",
+          "battery_name": "wave 16 and 17 public attention checks battery",
+          "full_question": "Please indicate whether you agree or disagree with each statement below: The Affordable Care Act passed by Congress in 2010 should be repealed.",
+          "full_description": "Whether respondent agrees or disagrees with the statement: The Affordable Care Act passed by Congress in 2010 should be repealed.",
+          "similarity_score": 0.563
+        }
+      ],
+      "matched_variable": "attn_check_2_5",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "approve_biden",
+      "description": "Approval of President Biden",
+      "suggested_matches": [
+        {
+          "variable_name": "approve_trmp",
+          "battery_name": "partisanship and ideology",
+          "full_question": "Do you approve or disapprove of the way Donald Trump is handling his job as President",
+          "full_description": "Approval of President Trump",
+          "similarity_score": 0.688
+        }
+      ],
+      "matched_variable": "approve_biden",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "approve_trump",
+      "description": "Approval of President Trump",
+      "suggested_matches": [
+        {
+          "variable_name": "approve_trmp",
+          "battery_name": "partisanship and ideology",
+          "full_question": "Do you approve or disapprove of the way Donald Trump is handling his job as President",
+          "full_description": "Approval of President Trump",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "approve_trmp",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "more_supporter",
+      "description": "More of a supporter of Donald Trump or Republican Party",
+      "suggested_matches": [
+        {
+          "variable_name": "trump_or_rep_supporter",
+          "battery_name": "partisanship and ideology",
+          "full_question": "Do you consider yourself to be more of a supporter of Donald Trump or more of a supporter of the Republican Party?",
+          "full_description": "Whether respondent is more a supporter of Donald Trump or a supporter of the Republican Party.",
+          "similarity_score": 0.712
+        }
+      ],
+      "matched_variable": "trump_or_rep_supporter",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "validity",
+      "description": "Looked up information",
+      "suggested_matches": [],
+      "matched_variable": "answer_lookup",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "insincere",
+      "description": "How often give insincere responses",
+      "suggested_matches": [],
+      "matched_variable": "take_serious",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "survey_comments",
+      "description": "Survey comments",
+      "suggested_matches": [
+        {
+          "variable_name": "comments",
+          "battery_name": "response metadata",
+          "full_question": "Do you have any comments about this survey?",
+          "full_description": "Comments on the survey",
+          "similarity_score": 0.696
+        }
+      ],
+      "matched_variable": "comments",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "statement7_pipe",
+      "description": "statement7_pipe",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "statement7_pipe",
+      "exclude": false
+    },
+    {
+      "column_name": "fraud_claim_order",
+      "description": "fraud_claim_order",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "fraud_claim_order",
+      "exclude": false
+    },
+    {
+      "column_name": "intem8_order_treat",
+      "description": "intem8_order_treat",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": "intem8_order_treat",
+      "exclude": false
+    },
+    {
+      "column_name": "m_crime_mod_rnd",
+      "description": "Randomization spec for module crime_mod",
+      "suggested_matches": [],
+      "matched_variable": null,
+      "new_variable": null,
+      "exclude": true
+    },
+    {
+      "column_name": "birthyr",
+      "description": "Birth Year",
+      "suggested_matches": [
+        {
+          "variable_name": "birthyr",
+          "battery_name": "demographics",
+          "full_question": "no question",
+          "full_description": "Year of birth",
+          "similarity_score": 0.786
+        }
+      ],
+      "matched_variable": "birthyr",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "age9",
+      "description": "Age (categorical)",
+      "suggested_matches": [],
+      "matched_variable": "age9",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "gender_o",
+      "description": "Gender with other",
+      "suggested_matches": [],
+      "matched_variable": "gender3",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "ethnicity",
+      "description": "Race/Ethnicity",
+      "suggested_matches": [],
+      "matched_variable": "race_and_ethnicity",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "hispanic",
+      "description": "Hispanic",
+      "suggested_matches": [],
+      "matched_variable": "hispanic",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "educ7",
+      "description": "Highest level of education completed",
+      "suggested_matches": [
+        {
+          "variable_name": "educ",
+          "battery_name": "demographics",
+          "full_question": "What is the highest degree or level of school you have completed?",
+          "full_description": "Education measured as highest degree or level of school completed",
+          "similarity_score": 0.578
+        }
+      ],
+      "matched_variable": "educ",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "marstat",
+      "description": "Marital Status",
+      "suggested_matches": [
+        {
+          "variable_name": "marstat",
+          "battery_name": "marital and family status",
+          "full_question": "not provided",
+          "full_description": "Marital status",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "marstat",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "employ",
+      "description": "Employment Status",
+      "suggested_matches": [
+        {
+          "variable_name": "employ",
+          "battery_name": "employment and income",
+          "full_question": "not provided",
+          "full_description": "Employment status",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "employ",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "faminc_new",
+      "description": "Family income",
+      "suggested_matches": [
+        {
+          "variable_name": "faminc_new",
+          "battery_name": "employment and income",
+          "full_question": "not provided",
+          "full_description": "Family income",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "faminc_new",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "child18",
+      "description": "Children under age 18 in household",
+      "suggested_matches": [
+        {
+          "variable_name": "child18",
+          "battery_name": "marital and family status",
+          "full_question": "not provided",
+          "full_description": "Children under age 18 in household",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "child18",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pid3",
+      "description": "3 point party ID",
+      "suggested_matches": [],
+      "matched_variable": "pid3",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pid7",
+      "description": "7 point Party ID",
+      "suggested_matches": [],
+      "matched_variable": "pid7",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "presvote16post",
+      "description": "2016 President Vote Post Election",
+      "suggested_matches": [],
+      "matched_variable": "presvote16post",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "turnout20post",
+      "description": "2020 Turnout",
+      "suggested_matches": [],
+      "matched_variable": "turnout20post",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "presvote20post",
+      "description": "2020 President Vote Post Election",
+      "suggested_matches": [],
+      "matched_variable": "presvote20post_3",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "inputstate",
+      "description": "State of Residence",
+      "suggested_matches": [
+        {
+          "variable_name": "state_res",
+          "battery_name": "geography",
+          "full_question": "In what state do you currently reside?",
+          "full_description": "Current state of residence.",
+          "similarity_score": 0.704
+        }
+      ],
+      "matched_variable": "state_res",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "votereg",
+      "description": "Voter Registration Status",
+      "suggested_matches": [
+        {
+          "variable_name": "votereg",
+          "battery_name": "political interest and knowledge",
+          "full_question": "not provided",
+          "full_description": "Voter registration status",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "votereg",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "ideo7",
+      "description": "Politcal ideology",
+      "suggested_matches": [],
+      "matched_variable": "ideo7",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "newsint",
+      "description": "Political Interest",
+      "suggested_matches": [
+        {
+          "variable_name": "newsint",
+          "battery_name": "political interest and knowledge",
+          "full_question": "not provided",
+          "full_description": "Political interest",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "newsint",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "religpew",
+      "description": "Religion",
+      "suggested_matches": [
+        {
+          "variable_name": "religpew",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Religion",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "religpew",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pew_churatd",
+      "description": "Church attendance (Pew version)",
+      "suggested_matches": [
+        {
+          "variable_name": "pew_churatd",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Church attendance (Pew version)",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "pew_churatd",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pew_bornagain",
+      "description": "Born Again (Pew version)",
+      "suggested_matches": [
+        {
+          "variable_name": "pew_bornagain",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Born Again (Pew version)",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "pew_bornagain",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pew_religimp",
+      "description": "Importance of religion (Pew version)",
+      "suggested_matches": [
+        {
+          "variable_name": "pew_religimp",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Importance of religion (Pew version)",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "pew_religimp",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "pew_prayer",
+      "description": "Frequency of Prayer (Pew version)",
+      "suggested_matches": [
+        {
+          "variable_name": "pew_prayer",
+          "battery_name": "religion",
+          "full_question": "not provided",
+          "full_description": "Frequency of Prayer (Pew version)",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "pew_prayer",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "starttime",
+      "description": "Questionnaire Start Time",
+      "suggested_matches": [
+        {
+          "variable_name": "starttime",
+          "battery_name": "response metadata",
+          "full_question": "no question",
+          "full_description": "Questionnaire Start Time",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "starttime",
+      "new_variable": null,
+      "exclude": false
+    },
+    {
+      "column_name": "endtime",
+      "description": "Questionnaire End Time",
+      "suggested_matches": [
+        {
+          "variable_name": "endtime",
+          "battery_name": "response metadata",
+          "full_question": "no question",
+          "full_description": "Questionnaire End Time",
+          "similarity_score": 1.0
+        }
+      ],
+      "matched_variable": "endtime",
+      "new_variable": null,
+      "exclude": false
+    }
+  ]
+}

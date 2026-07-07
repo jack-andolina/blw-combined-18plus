@@ -1,0 +1,146 @@
+[
+{
+  "variable_name": "2016_fraud_russia",
+  "question_text": "Russia tampered with vote tallies during the 2016 election in order to get Donald Trump elected President.",
+  "description": "Do you think the following statement is true?",
+  "quirks": null,
+  "battery_name": "election confidence and legitimacy",
+  "type": "integer"
+},
+{
+  "variable_name": "2016_fraud_illegal_votes",
+  "question_text": "Millions of illegal votes were cast in the 2016 election.",
+  "description": "Do you think the following statement is true?",
+  "quirks": null,
+  "battery_name": "election confidence and legitimacy",
+  "type": "integer"
+},
+{
+  "variable_name": "fraud_claim_order",
+  "question_text": "no question",
+  "description": "Randomized order for the two 2016 fraud-claim items.",
+  "quirks": "Order metadata for 2016_fraud_russia and 2016_fraud_illegal_votes; preserve for order-effect checks and replication of the fraud-claims module.",
+  "battery_name": "election confidence and legitimacy",
+  "type": "integer"
+},
+{
+  "variable_name": "Jan_6th_legit_protest",
+  "question_text": "Is it appropriate or not appropriate to describe this incident as a legitimate protest?",
+  "description": "The following question regards January 6th",
+  "quirks": null,
+  "battery_name": "Jan_6th",
+  "type": "integer"
+},
+{
+  "variable_name": "Jan_6th_riot",
+  "question_text": "Is it appropriate or not appropriate to describe this incident as a riot?",
+  "description": "The following question regards January 6th",
+  "quirks": null,
+  "battery_name": "Jan_6th",
+  "type": "integer"
+},
+{
+  "variable_name": "Jan_6th_insurrection",
+  "question_text": "Is it appropriate or not appropriate to describe this incident as an insurrection?",
+  "description": "The following question regards January 6th",
+  "quirks": null,
+  "battery_name": "Jan_6th",
+  "type": "integer"
+},
+{
+  "variable_name": "intem8_order_treat",
+  "question_text": "no question",
+  "description": "Randomized display order treatment for the three January 6 label items.",
+  "quirks": "Order metadata for Jan_6th_legit_protest, Jan_6th_riot, and Jan_6th_insurrection; raw value labels encode permutations such as 0,1,2 and 2,1,0.",
+  "battery_name": "Jan_6th",
+  "type": "integer"
+},
+{
+  "variable_name": "trumpclaim_maralago_punish",
+  "question_text": "The indictment alleges that former president Trump... deliberately brought classified documents to his Mar-a-Lago resort upon leaving the White House in January 2021. If this allegation were true, what do you think would be the appropriate punishment?",
+  "description": "hypothetically, if the Mar-a-Lago claim is true, what should the punishment be",
+  "quirks": "hypothetical punishment and truth",
+  "battery_name": "trump docs crime",
+  "type": "integer"
+},
+{
+  "variable_name": "trumpclaim_maralago_truth",
+  "question_text": "The indictment alleges that former president Trump... deliberately brought classified documents to his Mar-a-Lago resort upon leaving the White House in January 2021. Do you believe that this allegation is true, or not?",
+  "description": "whether the Mar-a-Lago claim is true",
+  "quirks": "hypothetical punishment and truth",
+  "battery_name": "trump docs crime",
+  "type": "integer"
+},
+{
+  "variable_name": "trumpclaim_stored_punish",
+  "question_text": "The indictment alleges that former president Trump... stored classified documents in unsecured locations, including a ballroom and a bathroom at his Mar-a-Lago resort. If this allegation were true, what do you think would be the appropriate punishment?",
+  "description": "hypothetically, if the unsecured storage claim is true, what should the punishment be",
+  "quirks": "hypothetical punishment and truth",
+  "battery_name": "trump docs crime",
+  "type": "integer"
+},
+{
+  "variable_name": "trumpclaim_stored_truth",
+  "question_text": "The indictment alleges that former president Trump... stored classified documents in unsecured locations, including a ballroom and a bathroom at his Mar-a-Lago resort. Do you believe that this allegation is true, or not?",
+  "description": "whether the unsecured storage claim is true",
+  "quirks": "hypothetical punishment and truth",
+  "battery_name": "trump docs crime",
+  "type": "integer"
+},
+{
+  "variable_name": "trumpclaim_clearance_punish",
+  "question_text": "The indictment alleges that former president Trump... showed classified documents to people with no security clearance. If this allegation were true, what do you think would be the appropriate punishment?",
+  "description": "hypothetically, if the clearance claim is true, what should the punishment be",
+  "quirks": "hypothetical punishment and truth",
+  "battery_name": "trump docs crime",
+  "type": "integer"
+},
+{
+  "variable_name": "trumpclaim_clearance_truth",
+  "question_text": "The indictment alleges that former president Trump... showed classified documents to people with no security clearance. Do you believe that this allegation is true, or not?",
+  "description": "whether the clearance claim is true",
+  "quirks": "hypothetical punishment and truth",
+  "battery_name": "trump docs crime",
+  "type": "integer"
+},
+{
+  "variable_name": "trumpclaim_destroy_punish",
+  "question_text": "The indictment alleges that former president Trump... suggested that his attorney hide or destroy classified documents before federal authorities could recover them. If this allegation were true, what do you think would be the appropriate punishment?",
+  "description": "hypothetically, if the suggested destruction claim is true, what should the punishment be",
+  "quirks": "hypothetical punishment and truth",
+  "battery_name": "trump docs crime",
+  "type": "integer"
+},
+{
+  "variable_name": "trumpclaim_destroy_truth",
+  "question_text": "The indictment alleges that former president Trump... suggested that his attorney hide or destroy classified documents before federal authorities could recover them. Do you believe that this allegation is true, or not?",
+  "description": "whether the suggested destruction claim is true",
+  "quirks": "hypothetical punishment and truth",
+  "battery_name": "trump docs crime",
+  "type": "integer"
+},
+{
+  "variable_name": "biden_charges",
+  "question_text": "How much do you agree or disagree with the following statement? If elected in 2024, a Republican president should bring criminal charges against Joe Biden.",
+  "description": "agree/disagree - Joe Biden/Donald Trump - Republican president should bring criminal charges against Joe Biden",
+  "quirks": "whether a Republican president should bring charges against Biden",
+  "battery_name": "biden liability and accountability",
+  "type": "integer"
+},
+{
+  "variable_name": "attncheck_ww1",
+  "question_text": "Please indicate whether you agree or disagree with each statement below. World War I came after World War II",
+  "description": "Attention check 2 -- World War I came after World War II",
+  "quirks": "obvious attention check",
+  "battery_name": "attention and sincerity",
+  "type": "integer"
+},
+{
+  "variable_name": "statement7_pipe",
+  "question_text": "no question",
+  "description": "Randomized wording pipe for the concede-defeat PERF item.",
+  "quirks": "Pipe metadata for statments_US_7 / perf_concede_defeat. Values identify whether respondents saw 'Incumbent politicians who lose elections publicly concede defeat' or 'Politicians who lose free and fair elections will concede defeat.' Preserve for wording-difference replication; the existing perf_concede_defeat variable also needs a quirks note.",
+  "battery_name": "assessing US performance on multiple characteristics of democracy",
+  "type": "text"
+}
+]

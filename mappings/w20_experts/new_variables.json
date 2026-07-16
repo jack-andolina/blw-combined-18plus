@@ -1,0 +1,418 @@
+[
+  {
+    "variable_name": "threatsbinary_co14th",
+    "question_text": "The Colorado state Supreme Court rules that the 14th Amendment to the US Constitution prohibits Trump from appearing on Colorado ballots because of his actions on January 6, 2021",
+    "description": "threat or benefit status of CO Supreme Court ruling Trump can't appear on the ballot because of J6",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_bideninvestigation",
+    "question_text": "The House Oversight and Accountability Committee and House Judiciary Committee investigate  President Biden on financial corruption allegations",
+    "description": "threat or benefit status of Biden being investigated for financial corruption",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_gayplagiarism",
+    "question_text": "The House Committee on Education and the Workforce investigates allegations of scholarly plagiarism by Claudine Gay, the former president of Harvard University",
+    "description": "threat or benefit status of Claudine Gay being investigated for plagiarism",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_ukrainehearings",
+    "question_text": "The Senate Appropriations Committee holds hearings on U.S. military aid to Ukraine",
+    "description": "threat or benefit status of appropriations hearings on US military aid to Ukraine",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_collegeantisemitism",
+    "question_text": "The House Education and the Workforce Committee holds hearings on anti-semitism on college campuses",
+    "description": "threat or benefit status of hearings on college campus anti-semitism",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_ospreysafety",
+    "question_text": "The Senate Armed Services Committee and House Committee on Oversight and Accountability investigate the safety record of the military\u2019s V-22 tilt-rotor Osprey aircraft",
+    "description": "threat or benefit status of hearings on the safety of the Osprey military aircraft",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_mayorkasimpeachment",
+    "question_text": "The House of Representatives impeaches the Secretary of Homeland Security, Alejandro Mayorkas, on charges of refusal to enforce immigration laws at the southern border",
+    "description": "threat or benefit status of Mayorkas' impeachment",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_co14th",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The Colorado state Supreme Court rules that the 14th Amendment to the US Constitution prohibits Trump from appearing on Colorado ballots because of his actions on January 6, 2021",
+    "description": "benefit degreee of CO Supreme Court ruling Trump can't appear on the ballot because of J6",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_bideninvestigation",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The House Oversight and Accountability Committee and House Judiciary Committee investigate President Biden on financial corruption allegations",
+    "description": "benefit degree of Biden being investigated for financial corruption",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_gayplagiarism",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The House Committee on Education and the Workforce investigates allegations of scholarly plagiarism by Claudine Gay, the former president of Harvard University",
+    "description": "benefit degree of Claudine Gay being investigated for plagiarism",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_ukrainehearings",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The Senate Appropriations Committee holds hearings on U.S. military aid to Ukraine",
+    "description": "benefit degree of appropriations hearings on US military aid to Ukraine",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_collegeantisemitism",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The House Education and the Workforce Committee holds hearings on anti-semitism on college campuses",
+    "description": "benefit degree of hearings on college campus anti-semitism",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_ospreysafety",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The Senate Armed Services Committee and House Committee on Oversight and Accountability investigate the safety record of the military\u2019s V-22 tilt-rotor Osprey aircraft",
+    "description": "benefit degree of hearings on the safety of the Osprey military aircraft",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_mayorkasimpeachment",
+    "question_text": "You indicated that the following are benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The House of Representatives impeaches the Secretary of Homeland Security, Alejandro Mayorkas, on charges of refusal to enforce immigration laws at the southern border",
+    "description": "benefit degree of Mayorkas' impeachment",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_co14th",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The Colorado state Supreme Court rules that the 14th Amendment to the US Constitution prohibits Trump from appearing on Colorado ballots because of his actions on January 6, 2021",
+    "description": "threat degreee of CO Supreme Court ruling Trump can't appear on the ballot because of J6",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_bideninvestigation",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The House Oversight and Accountability Committee and House Judiciary Committee investigate  President Biden on financial corruption allegations",
+    "description": "threat degree of Biden being investigated for financial corruption",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_gayplagiarism",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The House Committee on Education and the Workforce investigates allegations of scholarly plagiarism by Claudine Gay, the former president of Harvard University",
+    "description": "threat degree of Claudine Gay being investigated for plagiarism",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_ukrainehearings",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The Senate Appropriations Committee holds hearings on U.S. military aid to Ukraine",
+    "description": "threat degree of appropriations hearings on US military aid to Ukraine",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_collegeantisemitism",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The House Education and the Workforce Committee holds hearings on anti-semitism on college campuses",
+    "description": "threat degree of hearings on college campus anti-semitism",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_ospreysafety",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The Senate Armed Services Committee and House Committee on Oversight and Accountability investigate the safety record of the military\u2019s V-22 tilt-rotor Osprey aircraft",
+    "description": "threat degree of hearings on the safety of the Osprey military aircraft",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_mayorkasimpeachment",
+    "question_text": "You indicated that the following are threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The House of Representatives impeaches the Secretary of Homeland Security, Alejandro Mayorkas, on charges of refusal to enforce immigration laws at the southern border",
+    "description": "threat degree of Mayorkas' impeachment",
+    "quirks": null,
+    "battery_name": "assessing events as threats to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_upholdco14th",
+    "question_text": "The U.S. Supreme Court upholds the Colorado decision that bars Donald Trump from appearing on the ballot.",
+    "description": "hypothetical threat or benefit status of the SCOTUS upholding the Colorado decision that bars Trump from the ballot",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_overturnco14th",
+    "question_text": "The U.S. Supreme Court overturns the Colorado decision that bars Donald Trump from appearing on the ballot.",
+    "description": "hypothetical threat or benefit status of the SCOTUS overturning the Colorado decision that bars Trump from the ballot",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_upholdsimmunity",
+    "question_text": "The U.S. Supreme Court upholds Donald Trump\u2019s claim of immunity from prosecution for former presidents",
+    "description": "hypothetical threat or benefit status of the SCOTUS upholding Trump's presidential immunity",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threatsbinary_rejectsimmunity",
+    "question_text": "The U.S. Supreme Court rejects the Colorado decision that bars Donald Trump from appearing on the ballot.",
+    "description": "hypothetical threat or benefit status of the SCOTUS rejecting Trump's presidential immunity",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_upholdsco14th",
+    "question_text": "You indicated that the following would be benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The U.S. Supreme Court upholds the decision by the Colorado state Supreme Court barring Donald Trump from that state\u2019s ballot for election to the presidency in 2024",
+    "description": "benefit degree of the SCOTUS upholding the Colorado decision that bars Trump from the ballot",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_overturnsco14th",
+    "question_text": "You indicated that the following would be benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The U.S. Supreme Court overturns the decision by the Colorado state Supreme Court barring Donald Trump from that state\u2019s ballot for election to the presidency in 2024, allowing Trump to appear on the ballot",
+    "description": "benefit degree of the SCOTUS overturning the Colorado decision that bars Trump from the ballot",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_upholdsimmunity",
+    "question_text": "You indicated that the following would be benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The U.S. Supreme Court upholds Donald Trump\u2019s claim of immunity from prosecution for former presidents",
+    "description": "benefit degree of the SCOTUS upholding Trump's presidential immunity",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "benefit_detail_rejectsimmunity",
+    "question_text": "You indicated that the following would be benefits to American democracy. We would now like you to rate the degree to which they are a benefit to democracy. - The U.S. Supreme Court rejects Donald Trump\u2019s claim of immunity from prosecution for former presidents",
+    "description": "benefit degree of the SCOTUS rejecting Trump's presidential immunity",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_upholdsco14th",
+    "question_text": "You indicated that the following would be threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The U.S. Supreme Court upholds the decision by the Colorado state Supreme Court barring Donald Trump from that state\u2019s ballot for election to the presidency in 2024",
+    "description": "threat degree of the SCOTUS upholding the Colorado decision that bars Trump from the ballot",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_overturnsco14th",
+    "question_text": "You indicated that the following would be threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The U.S. Supreme Court overturns the decision by the Colorado state Supreme Court barring Donald Trump from that state\u2019s ballot for election to the presidency in 2024, allowing Trump to appear on the ballot",
+    "description": "threat degree of the SCOTUS overturning the Colorado decision that bars Trump from the ballot",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_upholdsimmunity",
+    "question_text": "You indicated that the following would be threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The U.S. Supreme Court upholds Donald Trump\u2019s claim of immunity from prosecution for former presidents",
+    "description": "threat degree of the SCOTUS upholding Trump's presidential immunity",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "threat_detail_rejectsimmunity",
+    "question_text": "You indicated that the following would be threats to American democracy. We would now like you to rate the degree to which they are a threat to democracy. - The U.S. Supreme Court rejects Donald Trump\u2019s claim of immunity from prosecution for former presidents",
+    "description": "threat degree of the SCOTUS rejecting Trump's presidential immunity",
+    "quirks": null,
+    "battery_name": "assessing future events as threats or benefits to democracy",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_taxes",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Trump administration advocates for lower taxes.",
+    "description": "likelihood that the second Trump administration advocates lower taxes",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_environment",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Trump administration seeks to roll back environmental regulations enacted during the Biden administration.",
+    "description": "likelihood that the second Trump administration advocates rollback of Biden-era environmental law",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_aca",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Trump administration seeks to repeal and replace the Affordable Care Act (Obamacare).",
+    "description": "likelihood that the second Trump administration advocates repeal and replace of the ACA (Obamacare)",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_trade",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Trump administration places new trade restrictions on China.",
+    "description": "likelihood that the second Trump administration advocates new trade restrictions on China",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_nato",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Trump administration withdraws the U.S. from NATO.",
+    "description": "likelihood that the second Trump administration withdraws the US from NATO",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_doj",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Trump administration directs the Department of Justice to investigate Joe Biden or another leading Democrat.",
+    "description": "likelihood that the second Trump administration directs the DOJ to investigate a Democrat",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_military",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Trump administration invokes the Insurrection Act to deploy the military inside the United States for law enforcement and to quell domestic disturbances.",
+    "description": "likelihood that the second Trump administration invokes the Insurrection Act",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_suspend",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Trump administration directs the Department of Justice to suspend the prosecution of at least one person accused of crimes related to the 2020 election or the events of January 6, 2021.",
+    "description": "likelihood that the second Trump administration directs the DOJ to suspend at least one J6-related prosecution",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_fire",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - The Trump administration fires special counsel Jack Smith.",
+    "description": "likelihood that the second Trump administration fires Jack Smith",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_pardon",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Trump issues a pardon to himself for any federal crimes he's been convicted of or federal charges he faces.",
+    "description": "likelihood that the second Trump administration pardons Trump",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_power",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Trump attempts to stay in power beyond the end of his term in office in January 2029.",
+    "description": "likelihood that the second Trump administration attempts to outlast the end of its term",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "term2_pardon2",
+    "question_text": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\nWe ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%. - Trump pardons one or more individuals accused of crimes related to the 2020 election or the events of January 6, 2021.",
+    "description": "likelihood that the second Trump administration pardons at least one J6 protester",
+    "quirks": null,
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "type": "text"
+  },
+  {
+    "variable_name": "biden_indict",
+    "question_text": "How much do you agree or disagree with the following statement? \n\nBiden would have been prosecuted for his handling of classified documents if he were someone else.",
+    "description": "whether Biden would have been prosecuted for his handling of classifieds if he were another person",
+    "quirks": null,
+    "battery_name": "biden liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_crime_overturn",
+    "question_text": "How much do you agree or disagree with following statement?\nTrump would not have been prosecuted for his efforts to change the result of the 2020 presidential election if he were someone else.",
+    "description": "whether Trump would have been prosecuted for his efforts to overturn the 2020 election if he were another person",
+    "quirks": null,
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_crime_j6",
+    "question_text": "How much do you agree or disagree with following statement?\nTrump would not have been prosecuted for his role in the events of January 6, 2021 if he were someone else.",
+    "description": "whether Trump would have been prosecuted for his role in January 6th if he were another person",
+    "quirks": null,
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_trial_timing",
+    "question_text": "Former president Trump\u2019s trial in the federal election subversion case was initially scheduled to begin on March 4, 2024. However, due to ongoing legal proceedings initiated by Trump, legal experts now forecast that the trial is likely to begin between June 1 and August 1. The trial is expected to last multiple weeks. Which of the following best describes your view?",
+    "description": "when Trump's election subversion trial should occur relative to the election cycle",
+    "quirks": null,
+    "battery_name": "trump liability and accountability",
+    "type": "text"
+  },
+  {
+    "variable_name": "US_2027_Rating100_Trump2024",
+    "question_text": "Assuming that Donald Trump wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 2027?",
+    "description": "Expected rating of the political system of the United States in 2027 assuming Donald Trump wins the 2024 presidential election.",
+    "quirks": "rating under 2024 presidential election scenario",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "US_2027_Rating100_Biden2024",
+    "question_text": "Assuming that Joe Biden wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 2027?",
+    "description": "Expected rating of the political system of the United States in 2027 assuming Joe Biden wins the 2024 presidential election.",
+    "quirks": "rating under 2024 presidential election scenario",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  },
+  {
+    "variable_name": "US_2027_Rating100_Haley2024",
+    "question_text": "Assuming that Nikki Haley wins the 2024 presidential election, what rating would you expect to give the political system of the United States in 2027?",
+    "description": "Expected rating of the political system of the United States in 2027 assuming Nikki Haley wins the 2024 presidential election.",
+    "quirks": "rating under 2024 presidential election scenario",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "text"
+  }
+]

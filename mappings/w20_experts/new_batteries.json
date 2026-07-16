@@ -1,0 +1,8 @@
+[
+  {
+    "battery_name": "likelihood of scenarios if trump wins reelection",
+    "description": "asks respondents about the numerical probability of certain scenarios if trump wins the 2024 election",
+    "question_prefix": "We ask you to provide your answers using numeric percentages. If you think the scenario will occur with near certainty, then you would give an answer close to 100%. If you think there is only a remote chance that the scenario will occur, then you would give an answer close to 0%, and if you think the scenario is as likely to occur as not to occur, then you would give an answer close to 50%.",
+    "description_prefix": "As we approach the 2024 presidential election, observers have discussed possible actions that might be taken during a second Trump administration. In this portion of the survey, we will ask you to assess the likelihood of different scenarios assuming that Trump wins the 2024 election. \n\n \n\n"
+  }
+]

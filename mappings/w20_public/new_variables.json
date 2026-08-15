@@ -1,0 +1,234 @@
+[
+  {
+    "variable_name": "USA_Rating_100_2027_q4c_pipe_treat",
+    "question_text": "no question",
+    "description": "What question survey participants were shown in the experiment about what rating they would expect to give the political system of the United States on a 100 point scale if a randomized selection of one of the following politicians won the 2024 Presidential Election - Joe Biden, Donald Trump, Nikki Haley.",
+    "quirks": "Randomized treatment identifying whether Q4C asked about a 2027 U.S. political-system rating under a Donald Trump, Joe Biden, or Nikki Haley 2024 presidential win scenario.",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "integer"
+  },
+  {
+    "variable_name": "USA_Rating_100_2027_q4c_pipe_treat_q",
+    "question_text": "Based on the randomized Q4C treatment, respondents were asked what rating they would expect to give the political system of the United States on a 0 to 100 scale if Donald Trump, Joe Biden, or Nikki Haley won the 2024 presidential election.",
+    "description": "Based on their treatment group, survey participants are asked what rating they would expect to give the political system of the United States on a 100 point scale if a randomized selection of one of the following politicians won the 2024 Presidential Election - Joe Biden, Donald Trump, Nikki Haley.",
+    "quirks": "Dynamic-wording response. Interpret together with USA_Rating_100_2027_q4c_pipe_treat, which identifies the randomized candidate-win scenario shown to the respondent.",
+    "battery_name": "democracy ratings for the us, us states, and other nations",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_crime_treat",
+    "question_text": "no question",
+    "description": "What treatment survey participants were shown in the concession experiment about President Donald Trump's potential criminal activity and whether he committed a crime with respect to - his efforts to overturn the 2020 Presidential Election, the events of January 6th, hush money payments to an adult film actress, and his handling of classified documents after leaving the White House.",
+    "quirks": "Randomized treatment identifying which pair of Trump crime/liability items respondents were assigned to see.",
+    "battery_name": "trump liability and accountability",
+    "type": "integer"
+  },
+  {
+    "variable_name": "electconf_able_prospective2024",
+    "question_text": "How confident are you that everyone who is legally entitled to vote and seeks to do so will be able to successfully cast a ballot in the November 2024 election?",
+    "description": "Confidence that respondent and everyone who is legally entitled to vote and seeks to do so will be able to successfully cast a ballot in the November 2024 election.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "integer"
+  },
+  {
+    "variable_name": "electconf_general_prospective2024",
+    "question_text": "How confident are you that your vote in the general election will be counted as you intended?",
+    "description": "Confidence that respondent's vote in the November 2024 election will be counted as respondent indended.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "integer"
+  },
+  {
+    "variable_name": "electconf_state_prospective2024",
+    "question_text": "How confident are you that votes in your state in the general election will be counted as intended?",
+    "description": "Confidence that votes in respondent's state in the November 2024 election will be counted as voters indended.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "integer"
+  },
+  {
+    "variable_name": "electconf_nation_prospective2024",
+    "question_text": "How confident are you that votes nationwide in the general election will be counted as intended?",
+    "description": "Confidence that votes in nationwide in the November 2024 election will be counted as voters indended.",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "integer"
+  },
+  {
+    "variable_name": "why_biden_2020_not_winner",
+    "question_text": "You said Joe Biden was not the rightful winner of the presidential election in 2020. In a few sentences, please explain why you think Biden was not the rightful winner in 2020.",
+    "description": "Open answer explanation of those who responded that Biden was not the rightful winner of the presidential election in 2020",
+    "quirks": "Only displayed to those who responded that Joe Biden was not the rightful winner of the presidential election in 2020",
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "trump_2016_rightful_winner",
+    "question_text": "Do you consider Donald Trump to be the rightful winner of the presidential election in November 2016 or not the rightful winner?",
+    "description": "Whether Donald Trump was the rightful winner of the 2016 Presidential Election",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "integer"
+  },
+  {
+    "variable_name": "why_trump_2016_not_winner",
+    "question_text": "You said Donald Trump was not the rightful winner of the presidential election in 2016. In a few sentences, please explain why you think Trump was not the rightful winner in 2016. said Joe Biden was not the rightful winner of the presidential election in 2020. In a few sentences, please explain why you think Biden was not the rightful winner in 2020.",
+    "description": "Open answer explanation of those who responded that Trump was not the rightful winner of the presidential election in 2016",
+    "quirks": "Only displayed to those who responded that Donald Trump was not the rightful winner of the presidential election in 2016",
+    "battery_name": "election confidence and legitimacy",
+    "type": "text"
+  },
+  {
+    "variable_name": "obama_2012_rightful_winner",
+    "question_text": "Do you consider Barack Obama to be the rightful winner of the presidential election in November 2012 or not the rightful winner?",
+    "description": "Whether Barrack Obama was the rightful winner of the 2012 Presidential Election",
+    "quirks": null,
+    "battery_name": "election confidence and legitimacy",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_immunity",
+    "question_text": "As you may have heard, Donald Trump's lawyers have argued in court that former presidents should be immune from criminal prosecution for actions taken while in office. Do you think Donald Trump should have immunity from criminal prosecution for actions he took while he was president?",
+    "description": "whether Trump should have immunity from actions taken while in office",
+    "quirks": null,
+    "battery_name": "trump liability and accountability",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_disqualify",
+    "question_text": "In your judgment, should Donald Trump be disqualified from the ballot for engaging in insurrection?",
+    "description": "whether Trump should be disqualified from the 2024 ballot for j6",
+    "quirks": "context about CO Supreme Court and SCOTUS deliberations",
+    "battery_name": "trump liability and accountability",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_eligibilitydecision",
+    "question_text": "How confident are you that the U.S. Supreme Court will make impartial decisions in legal cases regarding Donald Trump?",
+    "description": "whether the Supreme court can be trusted to decide trump eligibility",
+    "quirks": null,
+    "battery_name": "trump liability and accountability",
+    "type": "integer"
+  },
+  {
+    "variable_name": "biden_disqualify",
+    "question_text": "How much do you agree or disagree with the following statement? Republican officials should seek to disqualify Joe Biden from the 2024 ballot in response to similar efforts against Donald Trump.",
+    "description": "whether Republicans should try to disqualify Biden in response to him attempting such actions against Trump",
+    "quirks": null,
+    "battery_name": "biden liability and accountability",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_natowithdrawal",
+    "question_text": "The Trump administration withdraws the U.S. from NATO.",
+    "description": "whether respondents would approve or disapprove of nato withdrawal",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_suspendsj6doj",
+    "question_text": "The Trump administration directs the Department of Justice to suspend the prosecution of at least one person accused of crimes related to the 2020 election or the events of January 6, 2021.",
+    "description": "whether respondents would approve or disapprove of trump telling the doj to suspend at least one j6 prosecution",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_insurrectionact",
+    "question_text": "The Trump administration invokes the Insurrection Act to deploy the military inside the United States for law enforcement and to quell domestic disturbances.",
+    "description": "whether respondents would approve or disapprove of trump invoking the insurrection act to domestically deploy military",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_firessmith",
+    "question_text": "The Trump administration fires special counsel Jack Smith.",
+    "description": "whether respondents would approve or disapprove of firing Jack Smith",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_pardonj6orelection",
+    "question_text": "Trump pardons one or more individuals accused of crimes related to the 2020 election or the events of January 6, 2021.",
+    "description": "whether respondents would approve or disapprove of trump pardoning at least one individual accused of 2020 election of j6 crimes",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_selfpardon",
+    "question_text": "Trump issues a pardon to himself for any federal crimes he's been convicted of or federal charges he faces.",
+    "description": "whether respondents would approve or disapprove of trump pardoning himself",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_stays2029",
+    "question_text": "Trump attempts to stay in power beyond the end of his term in office in January 2029.",
+    "description": "whether respondents would approve or disapprove of trump attempting to overstay his term",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_chinatariffs",
+    "question_text": "The Trump administration places new trade restrictions on China.",
+    "description": "whether respondents would approve or disapprove of trump issuing China tariffs",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_lowertaxes",
+    "question_text": "The Trump administration advocates for lower taxes.",
+    "description": "whether respondents would approve or disapprove of trump advocating lower taxes",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_ACArepeal",
+    "question_text": "The Trump administration seeks to repeal and replace the Affordable Care Act (Obamacare).",
+    "description": "whether respondents would approve or disapprove of trump seeking to repeal the ACA",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_envrollback",
+    "question_text": "The Trump administration seeks to roll back environmental regulations enacted during the Biden administration.",
+    "description": "whether respondents would approve or disapprove of trump rolling back Biden-era environmental regulations",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trump_approveif_dojdems",
+    "question_text": "The Trump administration directs the Department of Justice to investigate Joe Biden or another leading Democrat.",
+    "description": "whether respondents would approve or disapprove of trump using the doj to investigate a leading Democrat",
+    "quirks": null,
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trumpopinion_yescomment",
+    "question_text": "As you may know, former President Donald Trump has repeatedly stated that undocumented immigrants are 'poisoning the blood of our country.' Do you have a favorable or unfavorable opinion of Donald Trump?",
+    "description": "opinion on trump given his immigration comments",
+    "quirks": null,
+    "battery_name": "opinions of trump given immigration comments",
+    "type": "integer"
+  },
+  {
+    "variable_name": "trumpopinion_nocomment",
+    "question_text": "Suppose you had not heard about Trump's comments that undocumented immigrants are 'poisoning the blood of our country.' How would you have answered the following question: Do you have a favorable or unfavorable opinion of Donald Trump?",
+    "description": "opinion on trump without considering his immigration comments",
+    "quirks": null,
+    "battery_name": "opinions of trump given immigration comments",
+    "type": "integer"
+  }
+]

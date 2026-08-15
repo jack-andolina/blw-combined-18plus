@@ -1,0 +1,14 @@
+[
+  {
+    "battery_name": "approval of potential Trump actions if he wins 2024",
+    "description": "Asks respondents whether they would approve or disapprove of potential actions during a second Trump administration if Donald Trump wins the 2024 presidential election.",
+    "question_prefix": "Would you approve or disapprove of each of the following actions if Donald Trump wins the 2024 presidential election?",
+    "description_prefix": "Potential actions during a second Trump administration if Donald Trump wins the 2024 presidential election."
+  },
+  {
+    "battery_name": "opinions of trump given immigration comments",
+    "description": "Asks respondents about favorability toward Donald Trump with and without reference to his comments that undocumented immigrants are poisoning the blood of the country.",
+    "question_prefix": "Do you have a favorable or unfavorable opinion of Donald Trump?",
+    "description_prefix": "Respondent opinions of Donald Trump in an immigration-comments wording experiment."
+  }
+]

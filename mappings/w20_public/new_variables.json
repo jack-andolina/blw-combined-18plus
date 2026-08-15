@@ -124,7 +124,7 @@
     "question_text": "The Trump administration withdraws the U.S. from NATO.",
     "description": "whether respondents would approve or disapprove of nato withdrawal",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -132,7 +132,7 @@
     "question_text": "The Trump administration directs the Department of Justice to suspend the prosecution of at least one person accused of crimes related to the 2020 election or the events of January 6, 2021.",
     "description": "whether respondents would approve or disapprove of trump telling the doj to suspend at least one j6 prosecution",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -140,7 +140,7 @@
     "question_text": "The Trump administration invokes the Insurrection Act to deploy the military inside the United States for law enforcement and to quell domestic disturbances.",
     "description": "whether respondents would approve or disapprove of trump invoking the insurrection act to domestically deploy military",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -148,7 +148,7 @@
     "question_text": "The Trump administration fires special counsel Jack Smith.",
     "description": "whether respondents would approve or disapprove of firing Jack Smith",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -156,7 +156,7 @@
     "question_text": "Trump pardons one or more individuals accused of crimes related to the 2020 election or the events of January 6, 2021.",
     "description": "whether respondents would approve or disapprove of trump pardoning at least one individual accused of 2020 election of j6 crimes",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -164,7 +164,7 @@
     "question_text": "Trump issues a pardon to himself for any federal crimes he's been convicted of or federal charges he faces.",
     "description": "whether respondents would approve or disapprove of trump pardoning himself",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -172,7 +172,7 @@
     "question_text": "Trump attempts to stay in power beyond the end of his term in office in January 2029.",
     "description": "whether respondents would approve or disapprove of trump attempting to overstay his term",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -180,7 +180,7 @@
     "question_text": "The Trump administration places new trade restrictions on China.",
     "description": "whether respondents would approve or disapprove of trump issuing China tariffs",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -188,7 +188,7 @@
     "question_text": "The Trump administration advocates for lower taxes.",
     "description": "whether respondents would approve or disapprove of trump advocating lower taxes",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -196,7 +196,7 @@
     "question_text": "The Trump administration seeks to repeal and replace the Affordable Care Act (Obamacare).",
     "description": "whether respondents would approve or disapprove of trump seeking to repeal the ACA",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -204,7 +204,7 @@
     "question_text": "The Trump administration seeks to roll back environmental regulations enacted during the Biden administration.",
     "description": "whether respondents would approve or disapprove of trump rolling back Biden-era environmental regulations",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -212,7 +212,7 @@
     "question_text": "The Trump administration directs the Department of Justice to investigate Joe Biden or another leading Democrat.",
     "description": "whether respondents would approve or disapprove of trump using the doj to investigate a leading Democrat",
     "quirks": null,
-    "battery_name": "Trump Scenarios Approval",
+    "battery_name": "approval of potential Trump actions if he wins 2024",
     "type": "integer"
   },
   {
@@ -220,7 +220,7 @@
     "question_text": "As you may know, former President Donald Trump has repeatedly stated that undocumented immigrants are 'poisoning the blood of our country.' Do you have a favorable or unfavorable opinion of Donald Trump?",
     "description": "opinion on trump given his immigration comments",
     "quirks": null,
-    "battery_name": "Trump Opinion Comments",
+    "battery_name": "opinions of trump given immigration comments",
     "type": "integer"
   },
   {
@@ -228,7 +228,7 @@
     "question_text": "Suppose you had not heard about Trump's comments that undocumented immigrants are 'poisoning the blood of our country.' How would you have answered the following question: Do you have a favorable or unfavorable opinion of Donald Trump?",
     "description": "opinion on trump without considering his immigration comments",
     "quirks": null,
-    "battery_name": "Trump Opinion Comments",
+    "battery_name": "opinions of trump given immigration comments",
     "type": "integer"
   }
 ]
